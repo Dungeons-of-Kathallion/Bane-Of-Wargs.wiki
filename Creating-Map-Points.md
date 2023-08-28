@@ -19,3 +19,22 @@ x-1 W <     > E x+1
          S           y: -1 // means it is 1 time to the south
         y-1         
 ```
+
+[Map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) are content that are stored in the [`zone.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/zone.yaml) file. It is used in the map legend, but also to define if the zone/map point is a generic zone (river, plains, forest, fields...) or a village, an hostel, a stable...
+
+## Full Explanation
+Here is a full example of a map point definition:
+
+![Snap(6)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/efc6f3c4-74e5-4f59-a22d-89d595f10d7d)
+
+Full explanation of all attributes:
+  * `x` // Here you will enter the x coordinates.
+  * `y` // Here you will enter the x coordinates.
+    // X and Y coordinates must be specific to only one map point.
+  * `map zone` // Here you will put the name of the map point [zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones).
+  * `blocked` // Here you will list all blocked directions at this location of the map.
+  * `items` // Here you will list all items that the player will found on the ground and will be able to pick them up.
+  * `enemy` // The number of enemy the player will encounter when going on this location for the first time. This attribute requires the `enemy type` attribute to work
+  * `enemy type` // What is the type of the enemies that will spawn here. ([Enemy Categories](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories))
+  * `dialog` // The dialog that will be shown when entering this location if the player has the right conditions.
+  * `npc` // Here you will list the npcs that the player will encounter at this location.
