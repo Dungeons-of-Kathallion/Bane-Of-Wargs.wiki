@@ -12,3 +12,5 @@ MOD/PLUGIN CREATION:
 
 These pages generally describe the game syntax in accordance with the [yaml syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
+* [Writing Dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs)
+* [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
