@@ -7,4 +7,10 @@ Running the game is very simple, you just need to install required modules and r
 4. Make sure all python scripts are executable (for safety)
 5. Run the `map.py` script
 
-![Snap(1)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/410e111e-7bc2-4307-8d5c-1b073cca3def)
+```
+git clone git@github.com:Dungeons-of-Kathallion/Bane-Of-Wargs.git
+cd Bane-Of-Wargs/
+pip install -r requirements.txt
+chmod +x main.py battle.py colors.py
+python main.py
+```
