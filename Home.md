@@ -5,5 +5,5 @@ It is free, and open-source, you can fork the game engine and tweak as you would
 
 You have the ability to create mods/plugins, that you can load in the main menu and the mod content will overwrite the vanilla content, which make you able to totally modify the story of the base game.
 
-PAGES:
+HELP PAGES:
 * [Running The Game](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Running-The-Game)
