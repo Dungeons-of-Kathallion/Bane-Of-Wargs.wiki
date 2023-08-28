@@ -7,3 +7,8 @@ You have the ability to create mods/plugins, that you can load in the main menu 
 
 HELP PAGES:
 * [Running The Game](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Running-The-Game)
+
+MOD/PLUGIN CREATION:
+
+These pages generally describe the game syntax in accordance with the [yaml syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
+* [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
