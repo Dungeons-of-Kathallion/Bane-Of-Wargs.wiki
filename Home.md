@@ -7,6 +7,7 @@ You have the ability to create mods/plugins, that you can load in the main menu 
 
 HELP PAGES:
 * [Running The Game](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Running-The-Game)
+* [Player Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Guide)
 
 MOD/PLUGIN CREATION:
 
