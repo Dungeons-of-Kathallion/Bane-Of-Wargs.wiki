@@ -1,0 +1,9 @@
+Welcome to the Bane-Of-Wargs wiki!
+
+Bane Of Wargs is at first a game engine, that you can use to create any story, item, mount, weapon, villages or anything you'd imagine.
+It is free, and open-source, you can fork the game engine and tweak as you would like, to make it like you'd like!
+
+You have the ability to create mods/plugins, that you can load in the main menu and the mod content will overwrite the vanilla content, which make you able to totally modify the story of the base game.
+
+PAGES:
+* [Running The Game]()
