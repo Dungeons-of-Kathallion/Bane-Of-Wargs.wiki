@@ -15,5 +15,5 @@ These pages generally describe the game syntax in accordance with the [yaml synt
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
 * [Writing Dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs)
 * [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
-* [Creating Enemies Categories](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
+* [Creating Enemies Categories](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories)
 * [Creating Map Zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones)
