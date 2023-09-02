@@ -19,4 +19,4 @@ Here is how to game [`preferences.yaml`](https://github.com/Dungeons-of-Kathalli
 * `speed up` // If it is set to True, all text with speech text effects will not have speech text effects and the game loading screen will not appear. It has been made for contributors.
 * `theme` // It's which [fade](https://pypi.org/project/fade/) to use for the game title in the main menu. You can find all possibilities here : https://pypi.org/project/fade/
 * `title style` // This parameter is deprecated and should not be modified. If you're wondering what it is for; if the `title style` key as a value of 3 as example, then it will use the `imgs/Title3` for the game title in the main menu.
-* `autoupdate` // If set to true, the game will always try to update from the git remote every time it starts out.
+* `auto update` // If set to true, the game will always try to update from the git remote every time it starts out.
