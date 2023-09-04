@@ -7,6 +7,7 @@ Running the game is very simple, you just need to install required modules and r
 4. Make sure all python scripts are executable (for safety)
 5. Run the `map.py` script
 
+#### Bash Shell
 ```
 git clone git@github.com:Dungeons-of-Kathallion/Bane-Of-Wargs.git
 cd Bane-Of-Wargs/
