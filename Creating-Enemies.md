@@ -4,4 +4,20 @@ An enemy is an entity that can be encountered in any map point. Note that by cre
 
 An example of an enemy definition:
 
-![Screenshot from 2023-12-21 15-33-11](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/a938d76a-af8f-4e72-b15f-ed7eceb017e1)
+![Screenshot from 2023-12-21 15-41-39](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/f2b86160-8574-4402-a259-68470c236117)
+
+Full explanation of all attributes:
+
+* `plural` // The plural of the enemy name to show when your encounter multiple of this enemy
+* damage.
+  * `min damage` // the minimum amount of damage that this enemy can deal to the player.
+  * `max damage` // the maximum amount of damage that this enemy can deal to the player.
+  * `critical chance` // more it's higher, the more the enemy has a chance to deal a critical hit (2x the max damage he can deal). You often see values around .1/.4 for small enemies and up to .7 for greater.
+* health
+  * `min spawning health` // the minimum amount of health this enemy can have when spawning.
+  * `max spawning health` // the maximum amount of health this enemy can have when spawning.
+  * `max health level` // similar to player max health.
+* `agility` // the more it's higher, the more the enemy has a chance to dodge the player attack. You often see values around .6/.8 for small enemies, around .4/.1 for big enemies and bosses and around 1/1.2 for fast enemies like Wargs or ghosts-like enemies.
+* `inventory` // the items that this enemy has a chance to drop when it is defeated.
+* `description` // a small description of the enemy that is shown on the player diary.
+  * `min spawning health` // the minimum amount of health this enemy can have when spawning
