@@ -10,7 +10,7 @@
 - [x] Add keys functionalities
 - [ ] Add every raw materials
 - [ ] Vanilla plot
-- [ ] Make the map item work
+- [x] Make the map item work
 - [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
 
 ## Smaller long-term goals
