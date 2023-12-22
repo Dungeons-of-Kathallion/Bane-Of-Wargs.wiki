@@ -8,7 +8,7 @@ In your save, you'll find basic attributes like your exp, your gold, your elapse
 
 [1- Getting to editing a save](#Getting-to-editing-a-save)
 
-[2- Editing the save](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#editing-a-save)
+[2- Editing a save](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#editing-a-save)
 
 ## Getting to editing a save
 
