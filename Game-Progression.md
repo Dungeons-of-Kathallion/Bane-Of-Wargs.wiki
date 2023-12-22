@@ -1,13 +1,13 @@
 ## Goals for v0.0.1 (first non-beta planned release)
 
-- [ ] Complete all items functionalities
-- [ ] Complete mounts functionalities
-- [ ] Complete blacksmiths functionalities
-- [ ] Complete forges functionalities
+- [x] Complete all items functionalities
+- [x] Complete mounts functionalities
+- [x] Complete blacksmiths functionalities
+- [x] Complete forges functionalities
 - [ ] Complete hostel functionalities
-- [ ] Complete plot functionalities
+- [x] Complete plot functionalities
 - [ ] Complete church & exp functionalities
-- [ ] Add keys functionalities
+- [x] Add keys functionalities
 - [ ] Add every raw materials
 - [ ] Vanilla plot
 - [ ] Make the map item work
