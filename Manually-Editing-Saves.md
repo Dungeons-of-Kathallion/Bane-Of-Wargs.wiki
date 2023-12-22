@@ -6,8 +6,8 @@ In your save, you'll find basic attributes like your exp, your gold, your elapse
 
 ## Summary:
 
-[1- Getting to editing a save](Getting-to-editing-a-save)
-[2- Editing the save](editing-the-save)
+[1- Getting to editing a save](#Getting-to-editing-a-save)
+[2- Editing the save](#editing-the-save)
 
 ## Getting to editing a save
 
