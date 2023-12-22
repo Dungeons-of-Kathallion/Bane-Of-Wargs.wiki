@@ -17,3 +17,4 @@
 - [ ] Enhance battle fights
 - [ ] Enhance mounts
 - [ ] Enhance map
+- [ ] Enhance general GUI
