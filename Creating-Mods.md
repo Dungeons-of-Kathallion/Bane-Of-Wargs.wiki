@@ -6,3 +6,10 @@ You can find examples of mod data in the [`data/`](https://github.com/Dungeons-o
 
 Each mod requires the following file to work:
 ![Snap](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/97adf4b1-8447-491c-b8de-236d43f6cedc)
+
+You will find information about every of these files in the following wiki pages:
+* [Writing Dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs)
+* [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
+* [Creating Enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies)
+* [Creating Enemies Categories](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories)
+* [Creating Map Zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones)
