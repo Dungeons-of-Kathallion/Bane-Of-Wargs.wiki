@@ -34,7 +34,7 @@ Test Dialog:
   - "Paragraph 1"
   - "Paragraph 2"
   ...
-  scene image: <image name>
+  scene: <image name>
   use actions: <true | false>
   actions:
     add attributes:
