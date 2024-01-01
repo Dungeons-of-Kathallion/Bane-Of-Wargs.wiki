@@ -25,7 +25,25 @@ x-1 W <     > E x+1
 ## Full Explanation
 Here is a full example of a map point definition:
 
-![Snap(6)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/efc6f3c4-74e5-4f59-a22d-89d595f10d7d)
+```
+point<number>:
+  x: <x coordinates>
+  y: <y coordinates>
+  map zone: <zone name>
+  blocked
+  - South | North | West | East
+  item:
+  - None
+  key:
+    remove key: <true | false>
+    required keys:
+    - None
+  enemy: 0
+  enemy category: <enemy type>
+  dialog: <dialog name>
+  npc:
+  - None
+```
 
 Full explanation of all attributes:
   * `x` // Here you will enter the x coordinates.
@@ -35,6 +53,9 @@ Full explanation of all attributes:
   * `blocked` // Here you will list all blocked directions at this location of the map.
   * `items` // Here you will list all items that the player will found on the ground and will be able to pick them up.
   * `enemy` // The number of enemy the player will encounter when going on this location for the first time. This attribute requires the `enemy type` attribute to work
+  * key
+    * `remove key` // Here you will enter either `true` or `false`, depending on if you want the key to be removed from the player inventory after using it.
+    * `required keys` // Here you will list every key that are required to enter this location
   * `enemy type` // What is the type of the enemies that will spawn here. ([Enemy Categories](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories))
   * `dialog` // The dialog that will be shown when entering this location if the player has the right conditions.
   * `npc` // Here you will list the npcs that the player will encounter at this location.
