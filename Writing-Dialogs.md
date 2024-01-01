@@ -19,11 +19,63 @@ And the player will have the `Kathallion Palace Butler Guy` npc added to its dia
 ## Full Explanation
 Here is a full example of a dialog definition:
 
-![Snap(5)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/8f13706a-0773-4a9e-89d9-9d51a13cb6c6)
+```
+Test Dialog:
+  to display:
+    player attributes:
+    - None
+    visited locations:
+    - None
+    known enemies:
+    - None
+    known npcs:
+    - None
+  phrases:
+  - "Paragraph 1"
+  - "Paragraph 2"
+  ...
+  scene image: <image name>
+  use actions: <true | false>
+  actions:
+    add attributes:
+    - None
+    give item:
+    - None
+    health modification:
+      diminution: 0
+      augmentation: 0
+      max health:
+        diminution: 0
+        augmentation: 0
+    gold modification:
+      augmentation: 0
+      diminution: 0
+    remove item:
+    - None
+    add to diary:
+      known zones:
+      - None
+      known enemies:
+      - None
+      known npcs:
+      - None
+    remove to diary:
+      known zones:
+      - None
+      known enemies:
+      - None
+      known npcs:
+      - None
+    use drink:
+    - None
+```
 
 Full explanation of all attributes:
 * to display:
   * `player attributes` // Here you will list all required custom attributes for this dialog to display.
+  * `visited locations` // Here you will list all required map point id (the number) for the player to have visited for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#visited-points) list)
+  * `known enemies` // Here you will list all required enemies that the player have to already encountered for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#enemies-list) list)
+  * `known npcs` // Here you will list all required npcs that the player have already encountered for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#met-npcs) list)
 * `phrases` // Here you will list all paragraphs to be displayed in the display order. Note that all paragraphs are separated with a line break and a space. Note also that you can use the line-break escape `\n` to break the line without leaving the paragraph.
 * `scene` // Here you will write the <name> of the scene ASCII thumbnail. Ex: imgs/Example Scene.txt. # Here you write Example Scene.
 * `use actions` true | false // Here you will put `false` or `true` whether you want the dialog to use actions or not.
