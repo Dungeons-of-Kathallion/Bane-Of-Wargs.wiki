@@ -18,3 +18,4 @@
 - [ ] Enhance mounts
 - [ ] Enhance map
 - [ ] Enhance general GUI
+- [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
