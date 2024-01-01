@@ -74,8 +74,8 @@ Full explanation of all attributes:
 * to display:
   * `player attributes` // Here you will list all required custom attributes for this dialog to display.
   * `visited locations` // Here you will list all required map point id (the number) for the player to have visited for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#visited-points) list)
-  * `known enemies` // Here you will list all required enemies that the player have to already encountered for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#enemies-list) list)
-  * `known npcs` // Here you will list all required npcs that the player have already encountered for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#met-npcs) list)
+  * `known enemies` // Here you will list all required enemies that the player have to already encountered for the dialog to display. (it will look in the save [`enemies list`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#enemies-list) list)
+  * `known npcs` // Here you will list all required npcs that the player have already encountered for the dialog to display. (it will look in the save [`met npcs`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#met-npcs) list)
 * `phrases` // Here you will list all paragraphs to be displayed in the display order. Note that all paragraphs are separated with a line break and a space. Note also that you can use the line-break escape `\n` to break the line without leaving the paragraph.
 * `scene` // Here you will write the <name> of the scene ASCII thumbnail. Ex: imgs/Example Scene.txt. # Here you write Example Scene.
 * `use actions` true | false // Here you will put `false` or `true` whether you want the dialog to use actions or not.
