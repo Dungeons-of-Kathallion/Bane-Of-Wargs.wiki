@@ -110,10 +110,7 @@ It is used by the game to know which dialog to execute on your start and if the 
 #### Taken Items
 The map points where you have collected items. Useful if you forgot an item.
 
-### Used Keys
-The map points where you have used a key to unlock this place.
-
-### Visited Points
+#### Visited Points
 Every map points that the player have been.
 
 #### Visited Zones
