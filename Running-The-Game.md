@@ -23,3 +23,5 @@ pip3 install -r requirements.txt
 chmod +x main.py battle.py colors.py train.py check_yaml.py map_item.py
 python3 main.py
 ```
+
+If you have any problems, check the full documentation on how to run the game fron nothing at [`docs/PLAYING.MD`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/PLAYING.md).
