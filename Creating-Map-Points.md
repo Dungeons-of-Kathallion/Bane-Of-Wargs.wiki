@@ -39,7 +39,7 @@ point<number>:
     required keys:
     - None
   enemy: 0
-  enemy category: <enemy type>
+  enemy type: <enemy type>
   dialog: <dialog name>
   npc:
   - None
