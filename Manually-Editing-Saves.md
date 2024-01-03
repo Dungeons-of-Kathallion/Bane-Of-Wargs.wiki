@@ -12,7 +12,7 @@ In your save, you'll find basic attributes like your exp, your gold, your elapse
 
 ## Getting to editing a save
 
-There is 2 ways to manually editing a save. The first way is to simply go to your save file located in the `save/` directory in your cloned repository. The second way is to go through the main menu to after open your save in your default terminal text editor.
+There is 2 ways to manually editing a save. The first way is to simply go to your save file located in the `save/` directory in your game config directory. The second way is to go through the main menu to after open your save in your default terminal text editor.
 
 Here I'll not explain how to do it the first way but I'll explain how to do it the second way:
 
