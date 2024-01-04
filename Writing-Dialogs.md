@@ -19,7 +19,7 @@ And the player will have the `Kathallion Palace Butler Guy` npc added to its dia
 ## Full Explanation
 Here is a full example of a dialog definition:
 
-```
+```yaml
 Test Dialog:
   to display:
     player attributes:
