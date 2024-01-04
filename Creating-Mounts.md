@@ -6,7 +6,30 @@ You can view your mount stats by using the `Y` key in-game. Since mounts are a c
 
 Example of a mount definition:
 
-![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/f7fb3780-87ca-4737-8334-7674865f2ce5)
+```yaml
+Warg:
+  name: Warg
+  plural: Wargs
+  gold: 59.36
+  feed:
+    food:
+    - Beef
+    - Porkchop
+    - Chicken
+    feed needs: 3
+  stable:
+    required stable: Warg Stable
+    stable slot usage: 3
+  stats:
+    agility addition: .35
+    resistance addition: .15
+  levels:
+    max level: 25
+    level stat additions:
+      agility addition: .025
+      resistance addition: .015
+  description: "Wargs are at first Yrch mounts but they can be tamed and then used to fight against Yrch. Wargs are fast and agile mounts."
+```
 
 Full explanation of all attributes:
 
