@@ -4,7 +4,24 @@ An enemy is an entity that can be encountered in any map point. Note that by cre
 
 An example of an enemy definition:
 
-![Screenshot from 2023-12-21 15-41-39](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/f2b86160-8574-4402-a259-68470c236117)
+```yaml
+Cromha Minion:
+  plural: Cromha Minions
+  damage:
+    min damage: 2
+    max damage: 4
+    critical chance: .14
+  health:
+    min spawning health: 6
+    max spawning health: 9
+  agility: .87
+  inventory:
+  - Wooden Stick
+  - Raw Wood
+  - Knife
+  - Healing Potion
+  description: "Fast and agile, the definition of a Cromha's Minion"
+```
 
 Full explanation of all attributes:
 
