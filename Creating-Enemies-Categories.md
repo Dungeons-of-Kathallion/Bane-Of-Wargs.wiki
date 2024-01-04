@@ -6,4 +6,9 @@ So, an enemy category definition has only 2 attributes: a name and a list of str
 
 An example of an enemy category definition:
 
-![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/38f018e8-a0f5-4df2-8ee1-9c010784f9f6)
+```yaml
+Flying Bosses:
+- Kathallion Flying Terror
+- Balrog
+- Shire Flying Beast
+```
