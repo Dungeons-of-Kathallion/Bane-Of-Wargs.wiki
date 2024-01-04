@@ -22,3 +22,6 @@ python3 source/main.py
 ```
 
 If you have any problems, check the full documentation on how to run the game fron nothing at [`docs/PLAYING.MD`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/PLAYING.md).
+
+#### Additional: Compiling & Building The Game
+Want to take the game to a next level? Check the [`docs/BUILDING.md`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/BUILDING.md) documentation to compile your game!
