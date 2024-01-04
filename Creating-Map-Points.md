@@ -8,7 +8,7 @@ A generic map point:
 
 Map points should be named `point<number>` otherwise, it will not work, where number is an integer. All points in the `map.yaml` file should be store by numerical order (starting from 0 to any number). Two map points shouldn't be named the same.
 
-```
+```python
         y+1
          N           x: 1 // means it is 1 time to the east
          ^
@@ -25,7 +25,7 @@ x-1 W <     > E x+1
 ## Full Explanation
 Here is a full example of a map point definition:
 
-```
+```yaml
 point<number>:
   x: <x coordinates>
   y: <y coordinates>
