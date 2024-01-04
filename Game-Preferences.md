@@ -5,12 +5,25 @@ If you're in any linux distro, it should open with [`nano`](https://www.nano-edi
 
 ### Opening within the game/terminal:
 
+---
+
 ![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/2738fbd4-4014-4484-9f39-3b8048976c51)
+
+---
 
 ## Preferences
 Here is how to game [`preferences.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/preferences.yaml) configuration should look:
 
-![Snap](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/fa04500b-54ca-4565-9aed-4879b2491140)
+```yaml
+latest preset:
+  plugin: <plugin name | none>
+  save: <save name>
+  type: <vanilla | plugin>
+speed up: <false | true>
+theme: <fade theme>
+title style: <digit (x<2 and x>3)
+auto update: <true | false>
+```
 
 * The `latest preset` dictionary shall not be modified. It is automatically updated every time you launch the game. But if you're wondering how it works:
   * `plugin` // The latest plugin you used. If the `type` key is set to `vanilla`, it will be ignored
