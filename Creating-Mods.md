@@ -2,7 +2,7 @@ As you may know, the engine of Bane Of Wargs is a variant of the original Dungeo
 
 Your mod should be placed in the [`plugins/`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/plugins) directory, which is located in your game config folder. To get your game config folder, while in the game menu, select the `Preferences` button and it will open your preferences which are located in your game config folder.
 
-For linux users it should be in the `~.config/` folder.
+For linux users it should be in the `~/.config/` folder.
 
 You can find examples of mod data in the [`data/`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/data) directory. It's the vanilla content of the game.
 
