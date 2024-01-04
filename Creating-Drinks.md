@@ -6,7 +6,12 @@ Note that you can modify the price of an drink but depending on the hostel, it c
 
 An example of a drink definition:
 
-![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/4fe70b2f-b52c-4ea7-8808-6d0254ed685d)
+```yaml
+Purple Elixir:
+  gold: 6.2
+  healing level: 12
+  description: "Purple Elixirs are expensive drinks but all great adventurers use them to get health back." 
+```
 
 Full explanation of all attributes:
 
