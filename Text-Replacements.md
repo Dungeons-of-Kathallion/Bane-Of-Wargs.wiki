@@ -16,7 +16,7 @@ Note that text replacements can only be used in dialogs and missions.
 | $coord_x       | The `x` coordinates of the player                                  | Anywhere |
 | $coord_y       | The `y` coordinates of the player                                  | Anywhere |
 | $location_zone | The current map zone where is the player                           | Anywhere |
-| $name          | The name of the mission                                            | Missions |
+| $name_mission  | The name of the mission                                            | Missions |
 | $description   | The description of the mission                                     | Missions |
 | $payment       | The payment for completing the mission                             | Missions |
 | $destination   | The destination where the player has to go to complete the mission | Mission  |
