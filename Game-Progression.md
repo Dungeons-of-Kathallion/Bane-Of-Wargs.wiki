@@ -21,4 +21,5 @@
 - [ ] Enhance mounts
 - [ ] Enhance map
 - [ ] Enhance general GUI
+- [ ] Create log system
 - [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
