@@ -38,6 +38,9 @@ If it does not work, use the first method.
 
 We'll go in the alphabetical order to explain every attributes.
 
+#### Active Mission
+This is the list of active missions the player has.
+
 #### Agility
 This is the player agility stat. There is no need to change that value because it is constantly re-calculated during the game loop.
 
@@ -55,6 +58,9 @@ This is the uuid of your current riding mount. There is no specific need to chan
 
 #### Defeated Enemies
 This is every map point that you have been, fighting enemies. This is used by the game to know if enemies should not be spawned. You can change this list to bypass some annoying enemies for example.
+
+#### Done Missions
+This is the list of missions the player has done.
 
 #### Elapsed Time Game Days
 This is the time in the game days you have spent playing on this save. There is no need to change that.
@@ -100,6 +106,9 @@ The name of the NPCS you have encountered during your journey. It is used by the
 
 #### Mounts
 This is where you will find every of your mounts and their attributes. You will find attributes like their deposited day if they have been deposited, their level, their location, their mount type, their name, and their stats.
+
+#### Offered Missions
+This is the list of missions that have been offered to the player.
 
 #### Orders
 This is where you will find every orders you currently have collected yet. Useful if you want an order to be ready right now.
