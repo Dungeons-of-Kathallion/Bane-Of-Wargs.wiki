@@ -11,6 +11,7 @@
 - [ ] Add every raw materials
 - [ ] Vanilla plot
 - [ ] Create missions data type
+- [ ] Add text replacements to dialog and mission data type.
 - [x] Move all game data to a game directory located on the user default system config folder for apps
 - [x] Make the map item work
 - [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
