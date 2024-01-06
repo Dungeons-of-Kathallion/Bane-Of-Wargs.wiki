@@ -19,7 +19,7 @@
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
-- [ ] Make buying multiple metals at once possible
+- [ ] Make buying multiple metals at once possible in forges
 - [ ] Enhance mounts
 - [ ] Enhance map
 - [ ] Enhance general GUI
