@@ -14,6 +14,7 @@
 - [ ] Add text replacements to dialog and mission data type.
 - [x] Move all game data to a game directory located on the user default system config folder for apps
 - [x] Make the map item work
+- [ ] Add compiled program for each Linux, Windows and MacOS
 - [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
 
 ## Smaller long-term goals
@@ -21,5 +22,5 @@
 - [ ] Enhance mounts
 - [ ] Enhance map
 - [ ] Enhance general GUI
-- [ ] Create log system
+- [ ] Create logging system
 - [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
