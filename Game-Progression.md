@@ -1,4 +1,4 @@
-## Goals for v0.0.1 (first non-beta planned release)
+## Goals for v0.0.1 (first stable planned release)
 
 - [x] Complete all items functionalities
 - [x] Complete mounts functionalities
