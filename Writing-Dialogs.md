@@ -1,6 +1,7 @@
 ## Introduction
 
 A 'dialog' is an game event stored in the [`dialog.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/dialog.yaml) file that displays text by paragraphs with a hand writing effect, which can be disabled in the game `preferences.yaml`. As well as displaying text, a dialog can modify some of the player attributes, add new ones, remove other ones. A dialog can also add custom attributes. For a dialog to be displayed, it has to be in a [point definition](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points). A dialog can also be set so it is only activated if the player has or has not a custom attributes. The custom attributes are in the player save file.
+Note that you can use [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements) in the dialog data type.
 
 An example of a map point that displays a dialog:
 
