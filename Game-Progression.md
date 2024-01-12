@@ -4,7 +4,7 @@
 - [x] Complete mounts functionalities
 - [x] Complete blacksmiths functionalities
 - [x] Complete forges functionalities
-- [ ] Complete hostel functionalities
+- [x] Complete hostel functionalities
 - [x] Complete plot functionalities
 - [ ] Complete church & exp functionalities
 - [x] Add keys functionalities
