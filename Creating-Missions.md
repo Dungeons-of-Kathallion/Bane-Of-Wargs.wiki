@@ -4,12 +4,15 @@
 * [Text Replacements](#text-replacements)
 * [Basic Mission Characteristics](#basic-mission-characteristics)
 * [Conditions](#conditions)
+* [Mission Enemies](#mission-enemies)
 * [Triggers](#triggers)
 
 ## Introduction
 
 Missions are a key part of Bane Of Wargs. They're used to make the plot progress and enhance role-playing opportunities for the player. Missions are located in the `source/mission.yaml` data file. You can find examples of mission [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/mission.yaml). Missions are simple: they have a name, a description (that are displayed in the player 'tasks' diary section) but also optionally deadlines or stopovers. Missions can be set to be triggered only if the player has certain conditions.
 They can also display dialog, give/remove gold or add experience to the player on certain missions conditions. You can check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide) wiki page to understand the mission functionalities.
+
+Mission are also often used to spawn specific enemies at specific locations when the mission is active. Which is useful to make enemies spawn only in a specific condition. Missions can also be set to an 'invisible' mission by adding a `invisible: true` key, so it doesn't get displayed on the player's diary.
 
 Missions can have 1 of these three states: offered, active or done. Every missions are unique but can be named the same, because of the `name` attribute. The simplest possible mission is as follow:
 
@@ -72,22 +75,199 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
   name: <real name>
   description: <description>
   deadline: <number of days>
-  stopover: <stopover point>
+  stopovers: <stopover points list>
   source: <source point>
   destination: <destination point>
+  invisible: <true | false>
   to <offer | complete | fail>
     player attributes: <list of custom attributes>
     visited locations: <list of map points>
     known enemies: <list of enemies>
     known zones: <list of zones>
     known npcs: <list of npcs>
+    has items: <list of items>
   on <offer | complete | fail>
     dialog: <dialog to display>
     payment: <gold payment>
     fine: <gold fine>
     exp addition: <experience addition>
+  enemies:
+    <enemy 1>:
+      enemy number: <number of enemies>
+      enemy category: <the category of enemies to be spawned>
+      location: <map point where it spawns>
+      dialog: <dialog to be displayed on death>
+      to <spawn | despawn>:
+        player attributes: list(str(), required=False)
+        visited locations: list(int(), required=False)
+        known enemies: list(str(), required=False)
+        known zones: list(str(), required=False)
+        known npcs: list(str(), required=False)
+        has items: list(str(), required=False)
 ```
 
 ## Text Replacements
 
-[Text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements) are special tags, beginning by a `$` character. These tags are used in dialogs phrases and mission descriptions. Once a dialog phrase or a mission description is displayed, each of these tags will be replaced by its corresponding value. You can find every text replacements at the [text
+[Text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements) are special tags, beginning by a `$` character. These tags are used in dialogs phrases and mission descriptions. Once a dialog phrase or a mission description is displayed, each of these tags will be replaced by its corresponding value. You can find every text replacements at the [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements) wiki page.
+But here are the text replacements for missions-only:
+
+| Placeholder | Signification|
+|-------------|--------------|
+| $name_mission | the name of the mission |
+| $description | the description of the mission |
+$payment | the payment for completing the mission
+$destination | the destination where the player has to go to complete the mission using format 'x, y'
+$deadline | the deadline of the mission
+$stopovers | the stopover locations of the mission
+
+# Basic Mission Characteristics
+
+The mission must be unique. Each missions have an identifier and no mission should have the same. While offering missions or loading mission events, missions are stored in alphabetical order (more specifically, ASCII lexical ordering), meaning that missions events that have the same location for an event will be triggered by alphabetical order.
+
+```html
+name: <name>
+```
+While missions id must be unique, the name (displayed name) of the mission can be the same for as many mission as you want. It can be useful if for example you want that two missions have the same name so they look like to be the same (in the plot) but they aren't the same technically (in the game data).
+
+```html
+description: <description>
+```
+This is a short description of the mission that can contain [text replacements](#text-replacements). It is displayed when the player look for tasks in his diary.
+
+```html
+deadline: <days number>
+```
+The number of days you have to complete the mission. If the player goes through the maximum by at least `.5` of a day, the mission will be set as failed and the 'fail' [trigger](#triggers) will be ran.
+
+```html
+stopovers:
+- <map point>
+- <another map point>
+...
+```
+This attributes lists all locations that the player has to go to be able to complete the mission if he completed all other conditions. You will list map points using a single integer, which is the map point number. So it will look like this:
+```yaml
+stopovers:
+- 8 # for map point 'point8'
+- 2 # for map point 'point2'
+```
+With a definition like this, the player will have to go to map points `point8` and `point2` before completing the mission.
+
+```html
+source: <map point>
+```
+This is the map point where the player has to be to offer the mission if the the player has all other required conditions. Where `<map point>` is the $ in `point$`.
+
+```html
+destination: <map point>
+```
+This is the map point where the player has to be to complete the mission if the the player has all other required conditions. Where `<map point>` is the $ in `point$`.
+
+```html
+invisible: <true | false>
+```
+This determine whether the mission get displayed on the player's diary or not. Useful for missions that are not tasks but here to activate events or spawn enemies at specific conditions.
+
+# Conditions
+
+Conditions are values stored in the player save that can be set to be required for offering/failing/completing a mission. These values are things like visited locations, custom attributes added/removed by [dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs), met enemies, owned items etc...
+
+Conditions can be checked at several times during a mission: when the mission is supposed to be offered, when the mission is supposed to be completed and when the mission is supposed to be failed. Here are the 6 checks that can be ran:
+| Name                | Signification                                                                                     |
+|---------------------|---------------------------------------------------------------------------------------------------|
+| `player attributes` | // the custom attributes added the player that are required                                       |
+| `visited locations` | // the locations that needs to be visited, where you only specify one by one the map point number |
+| `known enemies`     | // the enemies that are required to be in the player diary                                        |
+| `known zones`       | // the map zones that are required to be in the player diary                                      |
+| `known npcs`        | // the npcs that are required to be in the player diary                                           |
+| `has items`         | // the items that are required                                                                    |
+
+# Mission Enemies
+
+Mission enemies are enemies that are spawned by a mission at a specific condition.
+
+```html
+<enemy mission id>
+  enemy number: <number of enemies>
+  enemy category: <the category of enemies to be spawned>
+  location: <map point where it spawns>
+  dialog: <dialog to be displayed on death>
+  to <spawn | despawn>:
+    player attributes: list(str(), required=False)
+    visited locations: list(int(), required=False)
+    known enemies: list(str(), required=False)
+    known zones: list(str(), required=False)
+    known npcs: list(str(), required=False)
+    has items: list(str(), required=False)
+```
+
+```html
+enemy number: <number of enemies>
+```
+This is how many enemies the player will have to fight. It must be an integer.
+
+```html
+enemy category: <enemy category>
+```
+This is which [enemy category](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) that will be used to choose a random enemy from that category.
+
+```html
+location: <map point>
+```
+This is the map point number where the mission enemy will be spawned if spawn conditions are all good.
+
+```html
+dialog: <dialog name>
+```
+This is the name of the dialog that will be triggered and displayed when defeating the mission enemy.
+
+```html
+to <spawm | despawn>:
+  player attributes: <player custom attributes>
+  visited locations: <player visited map points>
+  known enemies: <player known enemies>
+  known zones: <player known map zones>
+  known npcs: <player known npcs>
+  has items: <player owned items>
+```
+All the attributes that are required to make that mission enemy spawn or despawn. Check the [Conditions](#conditions) heading for conditions explanation.
+
+# Triggers
+
+A mission can also specify what happens at various key parts of the mission:
+
+```html
+on <offer | complete | fail>
+  dialog: <dialog name>
+  payment: <payment gold>
+  fine: <fine gold>
+  exp addition: <experience addition>
+```
+
+There are 3 different events that can trigger a response of some sort:
+* `offer` // this is triggered when the mission gets offered
+* `complete` // this is triggered when the mission gets completed
+* `fail` // this is triggered when the mission gets failed
+
+Some of the events below usually only make sense for certain triggers. In particular, dialogs and payment can be shown when a mission is offered, but not in response to it being failed.
+
+```html
+dialog: <dialog name>
+```
+The dialog to be displayed and triggered when the trigger is activated.
+
+```html
+payment: <payment gold>
+```
+This is how many gold will be added to the player when it gets triggered.
+
+
+```html
+fine: <fine gold>
+```
+This is how many gold will be removed from the player when it gets triggered.
+
+```html
+exp addition: <experience addition>
+```
+This is how many experience will be added to the player when it gets triggered.
