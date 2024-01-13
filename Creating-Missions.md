@@ -193,12 +193,12 @@ Mission enemies are enemies that are spawned by a mission at a specific conditio
   location: <map point where it spawns>
   dialog: <dialog to be displayed on death>
   to <spawn | despawn>:
-    player attributes: list(str(), required=False)
-    visited locations: list(int(), required=False)
-    known enemies: list(str(), required=False)
-    known zones: list(str(), required=False)
-    known npcs: list(str(), required=False)
-    has items: list(str(), required=False)
+    player attributes: <list of custom attributes>
+    visited locations: <list of map points>
+    known enemies: <list of enemies>
+    known zones: <list of zones>
+    known npcs: <list of npcs>
+    has items: <list of items>
 ```
 
 ```html
