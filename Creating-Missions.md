@@ -146,7 +146,7 @@ stopovers:
 ...
 ```
 This attributes lists all locations that the player has to go to be able to complete the mission if he completed all other conditions. You will list map points using a single integer, which is the map point number. So it will look like this:
-```yaml
+```html
 stopovers:
 - 8 # for map point 'point8'
 - 2 # for map point 'point2'
