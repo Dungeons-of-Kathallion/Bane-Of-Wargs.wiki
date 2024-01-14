@@ -9,7 +9,7 @@
 
 ## Introduction
 
-Missions are a key part of Bane Of Wargs. They're used to make the plot progress and enhance role-playing opportunities for the player. Missions are located in the `source/mission.yaml` data file. You can find examples of mission [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/mission.yaml). Missions are simple: they have a name, a description (that are displayed in the player 'tasks' diary section) but also optionally deadlines or stopovers. Missions can be set to be triggered only if the player has certain conditions.
+Missions are a key part of Bane Of Wargs. They're used to make the plot progress and enhance role-playing opportunities for the player. Missions are located in the `source/mission.yaml` data file. You can find examples of mission [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/mission.yaml). Missions are simple: they have a name, a description (that are displayed in the player 'tasks' diary section) but also optionally stopovers. Missions can be set to be triggered only if the player has certain conditions.
 They can also display dialog, give/remove gold or add experience to the player on certain missions conditions. You can check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide) wiki page to understand the mission functionalities.
 
 Mission are also often used to spawn specific enemies at specific locations when the mission is active. Which is useful to make enemies spawn only in a specific condition. Missions can also be set to an 'invisible' mission by adding a `invisible: true` key, so it doesn't get displayed on the player's diary.
@@ -74,7 +74,6 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
 <name>:
   name: <real name>
   description: <description>
-  deadline: <number of days>
   stopovers: <stopover points list>
   source: <source point>
   destination: <destination point>
@@ -117,7 +116,6 @@ But here are the text replacements for missions-only:
 | $description | the description of the mission |
 $payment | the payment for completing the mission
 $destination | the destination where the player has to go to complete the mission using format 'x, y'
-$deadline | the deadline of the mission
 $stopovers | the stopover locations of the mission
 
 # Basic Mission Characteristics
@@ -133,11 +131,6 @@ While missions id must be unique, the name (displayed name) of the mission can b
 description: <description>
 ```
 This is a short description of the mission that can contain [text replacements](#text-replacements). It is displayed when the player look for tasks in his diary.
-
-```html
-deadline: <days number>
-```
-The number of days you have to complete the mission. If the player goes through the maximum by at least `.5` of a day, the mission will be set as failed and the 'fail' [trigger](#triggers) will be ran.
 
 ```html
 stopovers:
