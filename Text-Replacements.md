@@ -21,7 +21,6 @@ Note that text replacements can only be used in dialogs and missions.
 | $payment       | The payment for completing the mission                             | Missions |
 | $destination   | The destination where the player has to go to complete the mission | Missions |
 | $deadline      | The deadline of the mission                                        | Missions |
-| $stopovers     | The stopovers locations of the mission                             | Missions |
 | $mount         | The current player mount type                                      | Anywhere |
 | $mount_nick    | The current player mount name                                      | Anywhere |
 | $weapon        | The current player equipped weapon                                 | Anywhere |
