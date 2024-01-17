@@ -35,7 +35,7 @@ Full explanation of all attributes:
 
 * `name` // the name of this mount type.
 * `plural` // the plural name of this mount type.
-* `gold` // the base price in gold of this mount type. Can vary depending on the stable cost value where it is bought.
+* `gold` // the base price in gold of this mount type. Can vary depending on the stable [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) where it is bought.
 * feed
   * `food` // the list of items that the player can use to feed this mount.
   * `feed needs` // usually values between 1 and 5. 1-2 being small mounts and 3-5 carnivore mounts. The more its higher, the more the player will have to feed them to gain exp.
