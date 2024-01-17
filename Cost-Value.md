@@ -24,7 +24,7 @@ If we choose to apply a cost value of for example `1.3` to the item gold:
 ```math
 f(3.56; 1.3) = 3.56 * 1.3
              = 4.628
-             = 4.63
+             ≈ 4.63
 ```
 Note that the game always round gold values to 2 digits after the period. Also note that the cost value apply to both buy and sell gold.
 
