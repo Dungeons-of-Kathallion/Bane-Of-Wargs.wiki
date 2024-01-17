@@ -4,6 +4,8 @@ A mount is an animal that the player rides. Mounts are bought from stables. Each
 
 You can view your mount stats by using the `Y` key in-game. Since mounts are a complicated mechanic, it's recommended to check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide) to understand better.
 
+In order to make the mount display correctly on the `Y` command menu, you'll need to create a `<mount_name>.txt` file where <mount_name> is the id name of the mount in the `imgs/` directory of the plugin/data. In this file, you'll put the ascii art of that mount with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+
 Example of a mount definition:
 
 ```yaml
