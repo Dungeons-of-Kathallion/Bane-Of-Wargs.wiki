@@ -15,6 +15,7 @@ HELP PAGES:
 MOD/PLUGIN CREATION:
 
 These pages generally describe the game syntax in accordance with the [yaml syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html). They may be possibility to choose either [`yaml`](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) or [`toml`](https://toml.io/en/) in the future.
+**Data Types Knowledge**
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
 * [Creating Starts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Starts)
 * [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
@@ -27,4 +28,6 @@ These pages generally describe the game syntax in accordance with the [yaml synt
 * [Creating Missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions)
 * [Creating NPCS](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS)
 * [Creating Mounts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
+**Additional Knowledge**
 * [Text Replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
+* [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
