@@ -78,7 +78,7 @@ Full explanation of all attributes:
   * `known enemies` // Here you will list all required enemies that the player have to already encountered for the dialog to display. (it will look in the save [`enemies list`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#enemies-list) list)
   * `known npcs` // Here you will list all required npcs that the player have already encountered for the dialog to display. (it will look in the save [`met npcs names`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#met-npcs-names) list)
 * `phrases` // Here you will list all paragraphs to be displayed in the display order. Note that all paragraphs are separated with a line break and a space. Note also that you can use the line-break escape `\n` to break the line without leaving the paragraph.
-* `scene` // Here you will write the <name> of the scene ASCII thumbnail. Ex: imgs/Example Scene.txt. # Here you write Example Scene.
+* `scene` // Here you will write the name of the scene ASCII thumbnail. Ex: imgs/Example Scene.txt. You can use the [yaml data color code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) # Here you write Example Scene.
 * `use actions` true | false // Here you will put `false` or `true` whether you want the dialog to use actions or not.
 * actions:
   * `add attributes` // Here you will list all custom attributes that will be added the player if this dialog appears to him.
