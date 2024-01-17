@@ -4,6 +4,8 @@ Drinks are consumables that you can buy in hostels only. Once you buy them, you 
 
 Not that the price of drinks can vary depending on the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) attribute from where you bought it.
 
+## Explanation
+
 An example of a drink definition:
 
 ```yaml
