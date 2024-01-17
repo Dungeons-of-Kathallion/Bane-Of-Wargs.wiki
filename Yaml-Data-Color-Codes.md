@@ -1,0 +1,23 @@
+## Introduction
+
+The Yaml Data Color Code is a list of special text code, similar to the [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements).
+
+The difference with the [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements), is that the yaml data color codes are not associated with values, but with [ANSI escape codes](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797). They are used in [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) illustrations, [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) scenes or [npcs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS), [mounts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts) and [enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) thumbnails.
+
+
+These special text code all begin with a `$` character, followed by a color name; that will be replaced when displayed by a color, which is not visible. When using a color code, it will be applied to every following characters, even ones on next lines, until you use an other code. Note that depending on the player's terminal theme/colors, colors won't be displayed the same as you.
+
+## Color Codes
+
+| Text Code | Corresponding ANSI Escape Code |
+|-----------|--------------------------------|
+| `$RED`    | \033[0;31m                     |
+| `$GREEN`  | \033[0;32m                     |
+| `$YELLOW` | \033[0;33m                     |
+| `$BLUE`   | \033[0;34m                     |
+| `$PURPLE` | \033[0;34m                     |
+| `$CYAN`   | \033[0;36m                     |
+| `$WHITE`  | \033[0;37m                     |
+| `$BLACK`  | \033[0;30m                     |
+| `$BROWN`  | \033[0;33m                     |
+| `$GRAY`   | \033[1;30m                     |
