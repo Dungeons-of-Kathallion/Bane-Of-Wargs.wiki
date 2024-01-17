@@ -2,6 +2,10 @@
 
 An enemy is an entity that can be encountered in any map point. Note that by creating an enemy, you're not creating an specific enemy, you're just creating a type of enemy. Enemies are found in the [`enemies.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/enemies.yaml) file. Enemies are categorized in lists in the [`lists.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/lists.yaml) file. To make enemies spawn, you'll need to specify in a map point the number of enemies that spawns and what category of enemies spawns. So technically, you can't make a specific enemy, unless this enemy has his own category, like for bosses in the vanilla data. Find more information about creating map points under the [Creating Map Point](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points) page.
 
+# Extra Data
+In order to make the enemy display correctly on the player's diary, you'll need to create a `<enemy_name>.txt` file where <enemy_name> is the id name of the enemy; in the `imgs/` directory of the plugin. In this file, you'll put the ascii art of that enemy with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+
+## Explanation
 An example of an enemy definition:
 
 ```yaml
