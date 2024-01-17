@@ -6,7 +6,7 @@ You can view your mount stats by using the `Y` key in-game. Since mounts are a c
 
 
 ## Extra Data
-In order to make the mount display correctly on the `Y` command menu, you'll need to create a `<mount_name>.txt` file where <mount_name> is the id name of the mount; in the `imgs/` directory of the plugin/data. In this file, you'll put the ascii art of that mount with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+In order to make the mount display correctly on the `Y` command menu, you'll need to create a `<mount_name>.txt` file where <mount_name> is the id name of the mount; in the `imgs/` directory of the plugin. In this file, you'll put the ascii art of that mount with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
 
 
 ## Explanation
