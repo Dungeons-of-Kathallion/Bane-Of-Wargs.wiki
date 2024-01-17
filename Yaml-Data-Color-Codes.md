@@ -21,3 +21,11 @@ These special text code all begin with a `$` character, followed by a color name
 | `$BLACK`  | \033[0;30m                     |
 | `$BROWN`  | \033[0;33m                     |
 | `$GRAY`   | \033[1;30m                     |
+
+## Testing
+
+You can test the color codes yourself by running the following command in a terminal:
+```bash
+$ echo "<ANSI escape code> Test123"
+```
+This will output on your console a 'Test123' text in the color of the chosen ANSI escape code.
