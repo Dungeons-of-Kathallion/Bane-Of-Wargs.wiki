@@ -18,7 +18,7 @@ Old Rusted Dagger:
 
 As you can see, this item has a value of `3.56 gold`. As said sooner, the goal of a cost value is to modify an item, drink etc... gold value. We could display that as a math function:
 ```math
-f(gold; cost-value) = gold * cost-value 
+f(gold; costvalue) = gold * costvalue 
 ```
 If we choose to apply a cost value of for example `1.3` to the item gold:
 ```math
