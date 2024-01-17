@@ -15,6 +15,6 @@ Purple Elixir:
 
 Full explanation of all attributes:
 
-* `gold` // this determine the base price in gold of the drink. Can vary following the hostel cost value.
+* `gold` // this determine the base price in gold of the drink. Can vary following the hostel/NPC [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value).
 * `healing level` // the number of hp that this drink restores when con consumed/bought. Can go up to 999, when this value is set to 999, it will set the player health to its maximum health.
 * `description` // the description of the drink. It is never shown anywhere unless in the code. You do not have to write this attribute for the drink to work.
