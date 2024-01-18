@@ -30,4 +30,4 @@ Note that the game always round gold values to 2 digits after the period. Also n
 
 ## Where Is It Used
 
-Cost values can be defined in [map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) or [NPCS](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS), anywhere you can buy/sold stuff. The cost value will be applied to items, drinks and mounts.
+Cost values can be defined in [map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) or [NPCS](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS), anywhere you can buy/sell stuff. The cost value will be applied to items, drinks and mounts.
