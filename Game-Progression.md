@@ -10,7 +10,7 @@
 - [x] Add keys functionalities
 - [ ] Add every raw materials
 - [ ] Vanilla plot
-- [ ] Create missions data type
+- [x] Create missions data type
 - [x] Add text replacements to dialog and mission data type.
 - [x] Move all game data to a game directory located on the user default system config folder for apps
 - [x] Make the map item work
