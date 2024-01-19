@@ -1,5 +1,5 @@
 ## Introduction
-As mods, preferences are a [YAML](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) file. There are a few options at this time of development, but they're will be more in the future. You can either edit the preferences by opening the [`preferences.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/preferences.yaml) in the game root with your favorite text editor; or edit it within your terminal/game by choosing the `Preferences` option in the game main menu. It should open your default terminal text editor.
+As mods, preferences are a [YAML](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) file. There are a few options at this time of development, but they're will be more in the future. You can either edit the preferences by opening the `preferences.yaml` in the game root with your favorite text editor; or edit it within your terminal/game by choosing the `Preferences` option in the game main menu. It should open your default terminal text editor.
 
 If you're in any linux distro, it should open with [`nano`](https://www.nano-editor.org/). If it don't work for you, edit it manually.
 
