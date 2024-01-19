@@ -24,7 +24,7 @@
 - [ ] Enhance map
 - [ ] Enhance general GUI (with python [rich](https://rich.readthedocs.io/en/stable/introduction.html) module)
 - [x] Split `main.py` into different parts in the source/ directory
-- [ ] Fix python code style
+- [x] Fix python code style
 - [x] Add github workflows to check things like spelling or syntax
 - [x] Create logging system
 - [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
