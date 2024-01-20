@@ -16,6 +16,7 @@
 - [x] Make the map item work
 - [x] Add compiled program for each Linux, Windows and MacOS
 - [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
+- [ ] Make creating custom utilities items possible
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
