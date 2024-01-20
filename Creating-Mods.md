@@ -7,7 +7,24 @@ For linux users it should be in the `~/.config/` folder.
 You can find examples of mod data in the [`data/`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/data) directory. It's the vanilla content of the game.
 
 Each mod requires the following file to work:
-![Snap](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/97adf4b1-8447-491c-b8de-236d43f6cedc)
+
+```
+plugins/
+|-- Expample Plugin/
+|   |-- imgs/ # where you find all '.txt' files, for in-game ascii thumbnails
+|   |   |-- ...
+|   |-- dialog.yaml # where you find all dialogs definitions
+|   |-- drinks.yaml # where you find all drinks definitions
+|   |-- enemies.yaml # where you find all enemies definitions
+|   |-- items.yaml # where you find all items definitions
+|   |-- lists.yaml # where you find all enemy categories definitions
+|   |-- map.yaml # where you find all map points definitions
+|   |-- mission.yaml # where you find all missions definitions
+|   |-- mounts.yaml # where you find all mounts definitions
+|   |-- npcs.yaml # where you find all npcs definitions
+|   |-- start.yaml # where you find the default save definition
+|   |-- zone.yaml # where you find all the map zones definitions
+```
 
 You will find information about every of these files in the following wiki pages:
 
