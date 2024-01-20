@@ -8,7 +8,7 @@ You can find examples of mod data in the [`data/`](https://github.com/Dungeons-o
 
 Each mod requires the following file to work:
 
-```
+```html
 plugins/
 |-- Expample Plugin/
 |   |-- imgs/ # where you find all '.txt' files, for in-game ascii thumbnails
