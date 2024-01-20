@@ -86,7 +86,7 @@ defend: <integer>
 ```
 This defines the maximum amount of health you can gain when defending in a fight. When defending in a fight, the player's health get added a certain amount of health, defined by this formula:
 ```python
-defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_fake_agility
+defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_agility
 ```
 
 ---
@@ -94,7 +94,23 @@ defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_f
 ```html
 agility: <floating number>
 ```
-This is how many agility this item adds. You often see values around `.1` to `.2` for generic swords, `.04` for heavy weapons and `.35` for agile and light weapons. The agility defines how much well you can defend and how much well you can dodge an enemy attack or run away.
+This is how many agility this item adds. You often see values around `.1` to `.2` for generic swords, `.04` for heavy weapons and `.35` for agile and light weapons. The agility defines how much well you can defend and how much well you can dodge an enemy attack or run away. Here is the used formulas:
+
+- defend formula
+```python
+defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_agility
+```
+- dodge formula
+```python
+if round(random.uniform(.30, enemy_agility), 2) > enemy_agility / 1.15:
+  player_dodged = True
+```
+- run away formula
+```python
+if player["agility"] / round(random.uniform(1.10, 1.25), 2) > enemy_agility:
+  print("You succeeded in running away from your enemy!")
+  fighting = False
+```
 
 ---
 
@@ -123,3 +139,315 @@ player_critical_hit_chance = round(
 description: <string>
 ```
 A clear and concise description for the item. Will be displayed on the player's inventory management UI.
+
+---
+
+```html
+for this upgrade: <list of items>
+- item1
+- item2
+[...]
+```
+This is the list of the required items to upgrade up to the current weapon upgrade tier defined.
+
+## Armor Pieces
+
+Armor pieces are items that are equipped to add protection stats, that lower the damages taken by the player. There is 4 different sub-categories of armor pieces:
+- Armor Piece: Chestplate
+- Armor Piece: Leggings
+- Armor Piece: Boots
+- Armor Piece: Shield
+
+Like weapons, armor pieces are upgrade-able and they often use ['yaml templates'](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Templates). We'll go through every attributes armor pieces can have and should have.
+
+```html
+display name: <string>
+```
+The visual name of the item. Is displayed on the player's inventory management UI.
+
+---
+
+```html
+upgrade tier: <integer>
+```
+This integer can go up to any number. You'll still need to have this key if your armor piece is not upgrade-able, just leave it at 0.
+
+---
+
+```html
+type: <Armor Piece: <Chestplate | Leggings | Boots | Shield>>
+```
+This basically defines which equipment slot this armor piece will use.
+
+---
+
+```html
+armor protection: <floating number>
+```
+This attributes lower the player's taken damage. Here is the formula used:
+
+```python
+damage = random.randint(enemy_min_damage, enemy_max_damage) - player_defend * (
+  player_armor_protection * round(
+    random.uniform(.50, .90), 1
+  )
+)
+```
+
+---
+
+```html
+agility: <floating number>
+```
+This is how many agility this item adds. You often see values around `.1` to `.2` for generic swords, `.04` for heavy weapons and `.35` for agile and light weapons. The agility defines how much well you can defend and how much well you can dodge an enemy attack or run away. Here is the used formulas:
+
+- defend formula
+```python
+defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_agility
+```
+- dodge formula
+```python
+if round(random.uniform(.30, enemy_agility), 2) > enemy_agility / 1.15:
+  player_dodged = True
+```
+- run away formula
+```python
+if player["agility"] / round(random.uniform(1.10, 1.25), 2) > enemy_agility:
+  print("You succeeded in running away from your enemy!")
+  fighting = False
+```
+
+---
+
+```html
+gold: <floating number>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+for this upgrade: <list of items>
+- item1
+- item2
+[...]
+```
+This is the list of the required items to upgrade up to the current weapon upgrade tier defined.
+
+## Consumables
+
+Consumables are items that are consumed to gain health and sometimes, to gain extra max health bonuses. Even if consumables are often potions in the vanilla game data, you could also make a cooked beef item be a consumable, even if it should be more in the [foods](#foods) category. Note consumables visual name are the dictionary id, unlike [weapons](#weapons) and [armor pieces](#armor-pieces). Here are all the attributes that a consumable can have and should have:
+
+```html
+type: "Consumable"
+```
+Tells the game this is a item part of the 'Consumable' category.
+
+---
+
+```html
+max bonus: <integer>
+```
+This is how much max health the player will gain after consuming the item, either from the player's inventory management UI or in a battle. This field is not required.
+
+---
+
+```html
+healing level: <integer>
+```
+This defines how much health will be gained after consuming this item. Can go through negatives values (why not?) to 999. When set to 999, it will set the player's health to its max health value.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the consumable. Is displayed on the player's inventory management UI.
+
+## Utilities
+
+For now, utilities items can be created, but you cannot specify what action they'll be doing when activated. But it's planned in the [Game Goals (Progression)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression) wiki page, and it'll be implemented soon.
+
+There are only the `type` and `description` keys for now.
+
+## Bags
+
+Bags are special items that add additional inventory space to the player's inventory. They are basic items but also very important. Here are all the attributes that a bag item can have and should have:
+
+```html
+type: "Bag"
+```
+This tells the game it's a bag item.
+
+---
+
+```html
+inventory slots: <integer>
+```
+This is how much inventory slots will be added when having this item in the inventory. Note that because of the game engine, the bag itself takes an inventory slot. So if a bag have a key `inventory slots` of a value of 6, it will actually only add 5 inventory slots, so keep that in mind.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the item. Is displayed on the player's inventory management UI.
+
+## Foods
+
+Foods items are crucial to the player, restoring his health for a small cost, compared to [consumables](#consumables). Foods items have basically the same attributes as [consumables](#consumables), the only difference being is that foods item are not named 'consumables'. Here are all the attributes a food item can have and should have:
+
+```html
+type: "Food"
+```
+This tells the game it's a food item
+
+---
+
+```html
+max bonus: <integer>
+```
+This is how much max health the player will gain after eating the item, either from the player's inventory management UI or in a battle. This field is not required.
+
+---
+
+```html
+healing level: <integer>
+```
+This defines how much health will be gained after eating this item. Can go through negatives values (why not?) to 999. When set to 999, it will set the player's health to its max health value.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the food. Is displayed on the player's inventory management UI.
+
+## Keys
+
+Keys are required items to access certain [map point](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points), making them crucial to the gameplay. Keys have the most basic definition but at the same time very important. Here are all the attributes a key item can have and should have:
+
+```html
+type: "Key"
+```
+This tells the game it's a key item.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the key. Is displayed on the player's inventory management UI.
+
+## Notes
+
+Notes are useless items, but are used at papers found on the ground, that have text on it. This text in the description of the item, that can be read on the player's inventory management UI. Here are all attributes a note item can have and should have:
+
+```html
+type: "Key"
+```
+This tells the game it's a key item.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the note. Is displayed on the player's inventory management UI.
+
+## Metals
+
+Metals are items bought from forges, that are used to upgrade equipment, making them very valuable. Here are all attributes a metal item can have and should have:
+
+```html:
+type: "Metal"
+```
+This tells the game it's a metal item.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the metal. Is displayed on the player's inventory management UI.
+
+## Primary Materials
+
+Primary materials are similar to [metals](#metals) item, the only difference being is they're not metals. The other difference is that primary materials are not bought from forges but more often from blacksmiths or found on enemies. Here are all attributes a primary material item can have and should have:
+
+```html:
+type: "Primary Material"
+```
+This tells the game it's a primary material item.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the primary material. Is displayed on the player's inventory management UI.
+
+## Misc
+
+Misc items are items that don't fit into any categories, like bones or wooden sticks for example. Here are all attributes a misc item can have and should have:
+
+```html:
+type: "Misc"
+```
+This tells the game it's a primary misc item.
+
+---
+
+```html
+gold: <integer>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <string>
+```
+A clear and concise description of the misc item. Is displayed on the player's inventory management UI.
