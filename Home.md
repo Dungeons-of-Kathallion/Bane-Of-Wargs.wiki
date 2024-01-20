@@ -5,19 +5,20 @@ It is free, and open-source, you can fork the game engine and tweak as you would
 
 You have the ability to create mods/plugins, that you can load in the main menu and the mod content will overwrite the vanilla content, which make you able to totally modify the story of the base game.
 
-HELP PAGES:
+## HELP PAGES:
 * [Running The Game](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Running-The-Game)
 * [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide)
 * [Game Preferences](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Preferences)
 * [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
 * [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
 
-MOD/PLUGIN CREATION:
+## MOD/PLUGIN CREATION:
 
 These pages generally describe the game syntax in accordance with the [yaml syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html). They may be possibility to choose either [`yaml`](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) or [`toml`](https://toml.io/en/) in the future.
 
-**Data Types Knowledge**
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
+
+**Data Types Knowledge**
 * [Creating Starts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Starts)
 * [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
 * [Creating Enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies)
