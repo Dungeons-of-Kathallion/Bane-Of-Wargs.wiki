@@ -21,7 +21,7 @@ generic weapon upgrade 2:
   [...]
 ```
 
-Now like this, the 'generic weapon upgrade 2' key will have a key 'new attribute' but it will also inherit the 'generic_weapon' template keys. So the 'generic weapon upgrade 2' dictionary actually looks like this for the parses:
+Now like this, the 'generic weapon upgrade 2' key will have a key 'new attribute' but it will also inherit the 'generic_weapon' template keys. So the 'generic weapon upgrade 2' dictionary actually looks like this for the parser:
 
 ```python
 generic_weapon_upgrade_2 = {
