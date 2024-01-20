@@ -29,3 +29,4 @@ You will find information about every of these files in the following wiki pages
 * [Text Replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
+* [Yaml Templates](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Templates)
