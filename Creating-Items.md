@@ -54,15 +54,21 @@ display name: <string>
 ```
 This defines the visual in-game name of the weapon.
 
+---
+
 ```html
 upgrade tier: <integer>
 ```
 This integer can go up to any number. You'll still need to have this key if your weapon is not upgrade-able, just leave it at 0.
 
+---
+
 ```html
 type: "Weapon"
 ```
 This just tells the game it's a weapon.
+
+---
 
 ```html
 damage: <integer>
@@ -73,6 +79,8 @@ player_damage = random.randint(1, int(item[player["held item"]]["damage"]))
 ```
 so the damage is randomized from 1 to the damage defined in the weapon dictionary.
 
+---
+
 ```html
 defend: <integer>
 ```
@@ -81,15 +89,21 @@ This defines the maximum amount of health you can gain when defending in a fight
 defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_fake_agility
 ```
 
+---
+
 ```html
 agility: <floating number>
 ```
 This is how many agility this item adds. You often see values around `.1` to `.2` for generic swords, `.04` for heavy weapons and `.35` for agile and light weapons. The agility defines how much well you can defend and how much well you can dodge an enemy attack or run away.
 
+---
+
 ```html
 gold: <floating number>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
 
 ```html
 critical hit chance: <floating number>
@@ -102,6 +116,8 @@ player_critical_hit_chance = round(
   ), 2
 )
 ```
+
+---
 
 ```html
 description: <string>
