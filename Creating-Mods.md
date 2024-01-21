@@ -12,7 +12,9 @@ Each mod requires the following file to work:
 plugins/
 |-- Expample Plugin/
 |   |-- imgs/ # where you find all '.txt' files, for in-game ascii thumbnails
-|   |   |-- ...
+|   |   |-- [...]
+|   |-- scripts/ # where you find all python scripts for utilities items
+|   |   |-- [...]
 |   |-- dialog.yaml # where you find all dialogs definitions
 |   |-- drinks.yaml # where you find all drinks definitions
 |   |-- enemies.yaml # where you find all enemies definitions
