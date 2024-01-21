@@ -273,9 +273,33 @@ A clear and concise description of the consumable. Is displayed on the player's 
 
 ## Utilities
 
-For now, utilities items can be created, but you cannot specify what action they'll be doing when activated. But it's planned in the [Game Goals (Progression)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression) wiki page, and it'll be implemented soon.
+Utilities are probably the most interesting items to develop. Utilities items are items that defines a special key, that when used in the main game loop, execute **your** custom scripts, making you able to really interact with the game's engine. Plus, you can ask for the game the yaml data files variables and the player' save variable, letting you really create cool stuff. Unlike other items explanations, here we'll do a step-to-step guide on how to create utilities items.
 
-There are only the `type` and `description` keys for now.
+### Item Definition
+
+First, like others items you'll create a new dictionary in the `item.yaml` file:
+
+```html
+type: "Utility:
+key: <string of the text to enter to run the script>
+script name: <the name of the script we'll create later> # use '<name>.py'
+arguments: <the list of arguments that you want>
+```
+Note: you can find the possible arguments at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables).
+
+### Script
+
+```python
+def run(<arguments>):
+  [...] # here you do all your code
+
+# make the function run
+run(<arguments>)
+```
+
+### Example
+
+You can find an example of use case [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pull/30).
 
 ## Bags
 
