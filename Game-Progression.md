@@ -17,6 +17,7 @@
 - [x] Add compiled program for each Linux, Windows and MacOS
 - [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
 - [x] Make creating custom utilities items possible (with custom python scripts in plugins)
+- [ ] Make Windows compatible
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
