@@ -23,9 +23,13 @@ speed up: <false | true>
 theme: <fade theme>
 title style: <digit (x<2 and x>3)
 auto update: <true | false>
+game data download:
+  branch: <commit | branch name | tag name>
+  org: <github account/organization name>
+  repository: <repository name>
 ```
 
-* The `latest preset` dictionary shall not be modified. It is automatically updated every time you launch the game. But if you're wondering how it works:
+* The `latest preset` dictionary should not be modified. It is automatically updated every time you launch the game. But if you're wondering how it works:
   * `plugin` // The latest plugin you used. If the `type` key is set to `vanilla`, it will be ignored
   * `save` // The name of the latest save opened. If the save is save_Cromha.yaml, then here it will be written only Cromha.
   * `type` // It's whether you opened the game with vanilla of plugin data.
@@ -33,3 +37,7 @@ auto update: <true | false>
 * `theme` // It's which [fade](https://pypi.org/project/fade/) to use for the game title in the main menu. You can find all possibilities here : https://pypi.org/project/fade/
 * `title style` // This parameter is deprecated and should not be modified. If you're wondering what it is for; if the `title style` key as a value of 3 as example, then it will use the `imgs/Title3` for the game title in the main menu.
 * `auto update` // If set to true, the game will always try to update your game config folder.
+* `game data download` // this defines from which branch/commit/tag, repository and github account the game data will be downloading at the beginning of the program, if `auto update` is set to true.
+  * `branch` // the github commit or branch/tag name
+  * `org` // the github account or organization name
+  * `repository` // the github repository name
