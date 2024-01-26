@@ -30,4 +30,4 @@
 - [x] Add github workflows to check things like spelling or syntax
 - [x] Create logging system
 - [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
-- [ ] Make custom term_menu function to make the program available on windows
+- [x] Make custom term_menu function to make the program available on windows
