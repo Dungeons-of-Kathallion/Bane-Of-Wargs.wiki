@@ -24,10 +24,12 @@
 - [x] Make buying multiple metals at once possible in forges
 - [ ] Enhance mounts
 - [ ] Enhance map
-- [ ] Enhance general GUI (with python [rich](https://rich.readthedocs.io/en/stable/introduction.html) module)
+- [ ] Enhance general GUI (with python [rich](https://rich.readthedocs.io/en/stable/introduction.html) module perhaps?)
 - [x] Split `main.py` into different parts in the source/ directory
 - [x] Fix python code style
 - [x] Add github workflows to check things like spelling or syntax
 - [x] Create logging system
 - [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
 - [x] Make custom term_menu function to make the program available on windows
+- [x] Add a way to display gameplay documentation from game
+- [ ] Fix game yaml data warnings checks
