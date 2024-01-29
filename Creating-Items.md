@@ -18,8 +18,11 @@
 ## Introduction
 
 Items are the key part of the gameplay. With no items, nothing would be really interesting when playing. There are many different type of times, which are called category, and each of these categories have different required and optional attributes that are defined in the item yaml data.
+
 Items are found in the [`data/items.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/data/items.yaml) file, and are stored by category order. The item category also explicitly tells what is the items for and how to should be used. Some items like [weapons](#weapons) or [armor pieces](#armor-pieces) can modify the player stats/attributes but other items like [utilities](#utilities) can be used to do such actions like displaying the map. So, items are very varied and it'll take some time to learn them all.
 You can check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide) for more information about gameplay uses of different items.
+
+Note that you can find further information at the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page.
 
 # Items Category
 
