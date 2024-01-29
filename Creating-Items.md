@@ -124,14 +124,7 @@ This is the price in gold of the item. Note that this price vary following the [
 ```html
 critical hit chance: <floating number>
 ```
-This defines the chance of dealing a critical hit to your enemy. Here is the formula used to calculate the critical hit chance:
-```python
-player_critical_hit_chance = round(
-  player_critical_hit_chance / random.uniform(
-    .03, player_critical_hit_chance * 2.8
-  ), 2
-)
-```
+This defines the chance of dealing a critical hit to your enemy. This is a value between 0 and 1, being a percentage.
 
 ---
 
