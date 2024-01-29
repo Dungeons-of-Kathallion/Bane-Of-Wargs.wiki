@@ -33,7 +33,7 @@ Full explanation of all attributes:
 * damage.
   * `min damage` // the minimum amount of damage that this enemy can deal to the player.
   * `max damage` // the maximum amount of damage that this enemy can deal to the player.
-  * `critical chance` // more it's higher, the more the enemy has a chance to deal a critical hit (2x the max damage he can deal). You often see values around .1/.4 for small enemies and up to .7 for greater.
+  * `critical chance` // the percentage of chance the enemy has to deal a critical hit
 * health
   * `min spawning health` // the minimum amount of health this enemy can have when spawning.
   * `max spawning health` // the maximum amount of health this enemy can have when spawning.
@@ -42,3 +42,5 @@ Full explanation of all attributes:
 * `inventory` // the items that this enemy has a chance to drop when it is defeated.
 * `description` // a small description of the enemy that is shown on the player diary.
   * `min spawning health` // the minimum amount of health this enemy can have when spawning
+
+For more battle fights statistics explanation, check the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page.
