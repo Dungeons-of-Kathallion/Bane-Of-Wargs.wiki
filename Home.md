@@ -32,7 +32,7 @@ These pages generally describe the game syntax in accordance with the [yaml synt
 * [Creating Mounts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
 
 **Additional Knowledge**
-* [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
+* [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats)
 * [Text Replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
