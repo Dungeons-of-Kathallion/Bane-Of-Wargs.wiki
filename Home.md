@@ -37,5 +37,5 @@ These pages generally describe the game syntax in accordance with the [yaml synt
 * [Text Replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
-* [Yaml Templates](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Templates)
+* [Yaml Anchors](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors)
 * [Game Re-Usable Variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
