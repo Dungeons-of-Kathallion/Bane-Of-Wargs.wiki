@@ -135,7 +135,7 @@ If we had other equations with other defend and armor protection values, it will
 
 ![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/f837524c-d928-42ea-8189-acfccdc8480c)
 
-Here, you can see that with negative defend values, the player will actually lose more health, so it could interesting to make a very weak weapon with a negative defend value, that will handicap the player.
+Here, you can see that with the green arrow, with negative defend values, the player will actually loose more health, so it could interesting to make a very weak weapon with a negative defend value, that will handicap the player.
 
 # Defend Formulas
 
