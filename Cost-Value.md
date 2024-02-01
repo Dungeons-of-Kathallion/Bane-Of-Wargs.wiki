@@ -28,6 +28,13 @@ f(3.56; 1.3) = 3.56 * 1.3
 ```
 Note that the game always round gold values to 2 digits after the period. Also note that the cost value apply to both buy and sell gold.
 
+---
+
+Also note that the more an item as a base value that is high, the more the cost value will affects the output price.
+
+![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/c8792066-c73a-4a93-a345-b88e76065fcb)
+
+In this graph, the cost value is represented by the X value. You can see 3 items: one with a base value of `3.56`, one with a base value of `7.56` and one with a base value of `29.8`. As you can see, the more the base cost is high, the more the cost value affects the output price.
 ## Where Is It Used
 
 Cost values can be defined in [map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) or [NPCS](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS), anywhere you can buy/sell stuff. The cost value will be applied to items, drinks and mounts.
