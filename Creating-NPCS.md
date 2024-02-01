@@ -2,7 +2,7 @@
 
 A NPC (Non-Playable-Character), in Bane Of Wargs, is an entity that is encountered on multiple specifics [map points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points). When encountering a NPC, a dialog phrases will appear on the game's UI, the same way a [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) appears; the principal goal of NPCs is to buy and sell items and drinks to the player. Note that NPCs can be re-used in different map points, and that a map point can have multiple NPCs at once.
 
-NPCs definitions are located in the [`data/npcs.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/npcs.yaml) yaml file.
+NPCs definitions are located in the [`npcs.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/npcs.yaml) yaml file.
 
 ## Extra Data
 
