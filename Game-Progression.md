@@ -10,7 +10,6 @@
 - [x] Add keys functionalities
 - [ ] Add every raw materials
 - [ ] Basic vanilla plot
-- [ ] Make so that items can take more than 1 inventory slot
 - [x] Create missions data type
 - [x] Add text replacements to dialog and mission data type.
 - [x] Move all game data to a game directory located on the user default system config folder for apps
@@ -19,6 +18,7 @@
 - [x] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
 - [x] Make creating custom utilities items possible (with custom python scripts in plugins)
 - [x] Make Windows compatible
+- [ ] Make so that items can take more than 1 inventory slot
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
