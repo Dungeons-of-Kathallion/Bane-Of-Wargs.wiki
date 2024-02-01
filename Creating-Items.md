@@ -50,7 +50,7 @@ There are currently 13 different categories of items in the game:
 
 ## Weapons
 
-There's two main type of weapons: generic weapons and upgrade-able weapons. Upgrade-able weapons often use a special yaml attribute called ['yaml templates'](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Templates). We will go trough one by one every attributes that an weapon can have and should have.
+There's two main type of weapons: generic weapons and upgrade-able weapons. Upgrade-able weapons often use a special yaml attribute called ['yaml anchors'](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors). We will go trough one by one every attributes that an weapon can have and should have.
 
 ```html
 display name: <string>
