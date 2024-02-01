@@ -32,5 +32,5 @@
 - [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
 - [x] Make custom term_menu function to make the program available on windows
 - [x] Add a way to display gameplay documentation from game
-- [ ] Fix game yaml data warnings checks
+- [x] Fix game yaml data warnings checks
 - [x] Illustrate fights stats with graphics and functions in a new wiki page (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies, https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items, https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
