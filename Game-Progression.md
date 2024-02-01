@@ -9,7 +9,7 @@
 - [ ] Complete church & exp functionalities
 - [x] Add keys functionalities
 - [ ] Add every raw materials
-- [ ] Vanilla plot
+- [ ] Basic vanilla plot
 - [x] Create missions data type
 - [x] Add text replacements to dialog and mission data type.
 - [x] Move all game data to a game directory located on the user default system config folder for apps
