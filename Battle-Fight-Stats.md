@@ -109,7 +109,7 @@ You can find this formula at `l.452`[`source/battle.py`](https://github.com/Dung
 
 The armor protection stats is the most complex stats. This stats will reduce the [damage formula](#damage-formulas) from the enemy, making the player getting less damage. Here is the formula where the armor protection stats is used:
 
-```pyton
+```python
 damage = random.randint(
     enemy_min_damage, enemy_max_damage
 ) - defend * (
@@ -126,6 +126,16 @@ This shows every damage value if the enemy base damage is 7, the enemy defend va
 If we had other equations with other defend and armor protection values, it will clearly make a difference:
 
 ![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/cb67f374-2b6c-4c10-a96f-08199312baed)
+
+---
+
+![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/9a387f17-a0de-4650-accf-3a9dcd925e0d)
+
+---
+
+![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/f837524c-d928-42ea-8189-acfccdc8480c)
+
+Here, you can see that with negative defend values, the player will actually lose more health, so it could interesting to make a very weak weapon with a negative defend value, that will handicap the player.
 
 # Defend Formulas
 
