@@ -59,3 +59,34 @@ When checking for active [missions](#tasks-&-mission), it'll print out the missi
 When executing that command, it'll at first print out the player's stats: its armor protection, its agility and its critical hit chance. Below that, you'll see what are your currents equipment: your held weapon, worn chestplate, worn leggings, worn boots and held shield. It'll after print all the items you currently own. You can checkout every item one by one by writing the item name as a command. Checkout the [inventory management part](#inventory-management) part of this guide to know more about what you can do in this menu.
 
 ## (Z) Map Zone Interaction
+
+This command lets you interact with the current zone you're in. Only the following zones are interactive:
+
+```
+- hostel
+- stable
+- blacksmith
+- forge
+```
+
+This commands lets you buy, sell items or drinks, but it also lets you train or deposit mounts in the case of the stable and sleep in the case of the hostel.
+
+## (Y) Mounts
+
+The 'Y' command lets you checkout all your current mounts statistics and location. When executing this command, it will at first print out your current ridded mount name and mount type (if you have one). It will after print out every mount you current own. You can write the name of one of your mount to examine it; by doing that, you'll see your mount ascii art, its given name, its mount type, its map location (x, y), its stats (level, agility addition and resistance addition), its feeding items (the items that can be used to feed that mount) and finally its description. In that menu, you can also rename or abandon the selected mount if you wish.
+
+## (M) Map
+
+Firs thing you need to know about this command, is that while the map item is present in most plugins, it is an utility item, that uses a custom script provided by the vanilla data. What all that means if that the 'M' may be common but it's not always in a plugin.
+
+To use that command, you'll need need to have a `Map` item. When executing this command, it will print a map with all map points in the game data. The player's current map point is represented by a `¶` character, any other map points by a `█, ▓ or ▒` character, depending on the map zone. Not visited map points will be represented by a `#` character.
+
+## (Q) Quit
+
+This command simply close the game and export and backup your game to a save.
+
+## Utilities Items Commands
+
+Note that plugins have the ability to create [utilities items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#utilities), that uses custom game commands to run custom actions. So if you're using a plugin, there may be more command than that available.
+
+# Player Stats
