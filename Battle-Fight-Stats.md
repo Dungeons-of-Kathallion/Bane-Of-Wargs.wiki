@@ -139,4 +139,4 @@ Here, you can see that with the green arrow, with negative defend values, the pl
 
 # Defend Formulas
 
-The defend stats act on 2 cases: while the player is choosing to defend, and while the player is taking damage. You can look [here](#armor-protection-formula) to see how the defend stats affect on the second case. For the first case, look at the first act of the [agility formulas](#agility-formulas) heading.
+The defend stats act on 2 cases: while the player is choosing to defend, and while the player is taking damage. You can look [here](#armor-protection-formula) to see how the defend stats affect on the second case. For the first case, look at the third act of the [agility formulas](#agility-formulas) heading.
