@@ -9,6 +9,31 @@
 * [Combat](#combat)
 * [Upgrading Your Equipment](#upgrading-your-equipment)
 
-In this gameplay guide, I'll go over how to start a new game and creating saves, loading plugins etc... Then what commands you can run while in a map point, the some traveling tips & tricks. After, I'll go over inventory and mount management, then some explanation of the diary and finally, the combat functionment and how to upgrade equipment.
+In this gameplay guide, I'll go over how to start a new game and creating saves, loading plugins etc... Then what commands you can run while in a map point, the some traveling tips & tricks. After, I'll go over inventory and mount management, then some explanation of the diary and finally, the combat system and how to upgrade equipment.
 
 # Starting A New Game
+
+To start a new game, you'll need to create a new save. In order to do that, you need to first select the `Play Game` option on the game menu, then, select either `Play Plugin` or `Play Vanilla`, if you choose the `Play Plugin` option, you'll need to select a [plugin](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods). Then it will ask you what action you want to do, you can load a save if you've already created one, if you don't, then create a new save.
+
+In the current version of Bane Of Wargs, the game is not saved automatically. Your save will be saved when exiting the game properly with the ['Q' command](#q-quit). The game also contains a backup of your save in case, in your save folder, located in your user's config folder. For linux users it's in the `~/.config/Bane-Of-Wargs/` directory.
+
+# Things To Do On A Map Point
+
+A [map point](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points) is a specific point of the map, defined by `x, y` coordinates, letting the possibility to maps up to 128x128 wide (so up to 16,384 places to explore), and more in the future of the engine development. When you're in a map point, you have different things to do. Each map points have a particular map zone, and each map zone fits in a map zone type. To check if your current map zone is interactive (an hostel, a stable, a blacksmith, a forge etc...), you can check in the GUI if there is a `NEWS` tab. If there is one, it means your map zone is interactive and that you can do special actions on it.
+
+While being at any map point, you can checkout the UI to get information about the place you're in (coordinates, map zone) but also your gold currency, your health, the current day time and also the directions you can go (north, south, east, west). Note that when at night, enemies will spawn upon you and may attack you, so be aware at night. Monsters will not spawn in interactive places like hostels for example.
+
+To do any action on a map point, you'll enter what is called 'commands', which are a single capital key like 'Q', 'Y' for example. In this header, we'll go over every commands you can run and what is does. Note that when running commands, only the first letter you enter is taken in count, meaning that if you print 'East' instead of just 'E', it will still work.
+
+## (N) North
+
+If possible, this will move you one time to the north from your current coordinates. When moving northward you're going one time upper on the y coordinates: `x, y = x, y + 1`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
+
+
+## (S) South
+
+If possible, this will move you one time to the south from your current coordinates. When moving southward you're going one time lower on the y coordinates: `x, y = x, y - 1`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
+
+## (E) East
+
+If possible, this will move you one time to the east from your current coordinates. When moving eastward you're going one time upper on the x coordinates: `x, y = x + 1, y`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
