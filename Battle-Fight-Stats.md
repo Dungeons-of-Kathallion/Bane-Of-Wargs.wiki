@@ -93,7 +93,18 @@ if round(random.uniform(.30, player_agility), 2) > enemy_agility / 1.15:
     print("You dodged your enemy attack!")
 ```
 
-You can find this formula at `l.519`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). This formula will output a `True` boolean value if the random generated number from .30 to the player's current agility stats is greater than the enemy agility split by 1.15 .
+You can find this formula at `l.519`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). This formula will output a `True` boolean value if the random generated number from .30 to the player's current agility stats is greater than the enemy's agility split by 1.15 .
+
+This formula also exists in a second way, but for the enemy (determine if the enemy can dodge your attack:
+
+
+```python
+if round(random.uniform(.30, enemy_agility), 2) > player_agility / 1.15:
+    enemy_dodged = True
+    print("Your enemy dodged your attack!")
+```
+
+You can find this formula at `l.435`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). This formula will output a `True` boolean value if the random generated number from .30 to the enemy's current agility stats is greater than the player's agility split by 1.15 .
 
 ---
 
