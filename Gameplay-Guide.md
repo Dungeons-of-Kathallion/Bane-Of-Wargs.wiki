@@ -62,12 +62,10 @@ When executing that command, it'll at first print out the player's stats: its ar
 
 This command lets you interact with the current zone you're in. Only the following zones are interactive:
 
-```
-- hostel
-- stable
-- blacksmith
-- forge
-```
+1. hostel
+2. stable
+3. blacksmith
+4. forge
 
 This commands lets you buy, sell items or drinks, but it also lets you train or deposit mounts in the case of the stable and sleep in the case of the hostel.
 
@@ -90,3 +88,50 @@ This command simply close the game and export and backup your game to a save.
 Note that plugins have the ability to create [utilities items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#utilities), that uses custom game commands to run custom actions. So if you're using a plugin, there may be more command than that available.
 
 # Player Stats
+
+As a player, you have many statistics, that you want to keep a track on. These statistics will mainly affect how you do in [combats](#combat). There are up to 8 different statistics. In this part of the gameplay guide, we'll go over every statistics: what they're for, what they affect the player's gameplay and how they work. Each different stats can be checked out from different places, so at each stat description, you'll find a small paragraph on where to get this stat.
+
+Note that each combat stats have a special page, detailed with code and graphs. Checkout the [Battle Fight Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page.
+
+1. agility
+2. armor protection
+3. critical hit chance
+4. elapsed time
+5. gold
+6. health
+7. inventory slots
+8. inventory slots remaining
+9. EXP (experience)
+
+## Agility
+
+This first stats is part of the [battle fight stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats), being the stats that will affect how you do in [combats](#combats). What you need to memorize as a player, is that the more this stat is high (this stat being usually from `.01` to `1.7`), the more you'll have a chance to be able to run away at the start of a [fight](#combats) and also the more you'll have a chance to dodge your enemy's attack, and the more your enemy will have trouble trying to dodge your attacks. Each equipped equipment has an agility stats will be used to calculated your global agility. Therefore, to modify your agility stat, you'll need to modify some of your equipment.
+
+If you want to know the actual formulas of this stats, you can check [this page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats#agility-formulas). To check your agility statistic, you can use the [(I) Inventory command](#i-inventory).
+
+## Armor Protection
+
+The armor protection, also known as 'resistance', is a stat that is here to reduce your damage taken in fights. It is usually a value between `.03` and `2.1`. Like the [agility[(#agility) statistic, the armor protection is calculated from every equipment you're equipped with, except that weapons don't have an armor protection stat.
+
+The armor protection is a very complex stat and you should checkout [this page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats#armor-protection-formula) if you want to know more about it. To check your armor protection statistic, you can use the [(I) Inventory command](#i-inventory).
+
+## Critical Hit Chance
+
+A critical hit is a a hit that will deal the double amount of damage than an entity would normally deal. The critical hit chance is therefore a value from `.0` to `1`, making it a percentage. The critical hit chance value is stored in your held weapon.
+
+To check your critical hit chance statistic, you can use the [(I) Inventory command](#i-inventory).
+
+## Elapsed Time
+
+The elapsed time is a floating number that determines the number of game days you've been playing this game from the creation of your save. The formula used to calculate the elapsed time in game days is the following one:
+
+```python
+game_elapsed_time = .001389 * elapsed_time  # 180 seconds irl = .25 days in-game
+game_elapsed_time = round(game_elapsed_time, 2)
+```
+
+You can check the elapsed time from the main UI and from the [(D) Diary command](#d-diary).
+
+## Gold
+
+This how your richness. Your gold value can go from a value of `0.00` to an infinite value. The gold value have up to 2 decimals after the point. You can check your gold value from the main UI.
