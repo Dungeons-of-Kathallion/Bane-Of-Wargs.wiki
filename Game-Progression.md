@@ -15,7 +15,7 @@
 - [x] Move all game data to a game directory located on the user default system config folder for apps
 - [x] Make the map item work
 - [x] Add compiled program for each Linux, Windows and MacOS
-- [x] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
+- [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
 - [x] Make creating custom utilities items possible (with custom python scripts in plugins)
 - [x] Make Windows compatible
 - [ ] Make so that items can take more than 1 inventory slot
