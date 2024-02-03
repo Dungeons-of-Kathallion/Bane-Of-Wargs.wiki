@@ -281,7 +281,7 @@ key: <string of the text to enter to run the script>
 script name: <the name of the script we'll create later> # use '<name>.py'
 arguments: <the list of arguments that you want>
 ```
-Note: you can find the possible arguments at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables).
+Note: you can find the possible arguments at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables). Note that you can also import from your utility script a game's [source code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/source) class and then use its functions or static variables.
 
 ### Script
 
