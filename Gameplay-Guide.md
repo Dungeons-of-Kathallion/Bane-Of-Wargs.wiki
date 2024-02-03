@@ -100,7 +100,6 @@ Note that each combat stats have a special page, detailed with code and graphs. 
 5. gold
 6. health
 7. inventory slots
-8. inventory slots remaining
 9. EXP (experience)
 
 ## Agility
@@ -135,3 +134,17 @@ You can check the elapsed time from the main UI and from the [(D) Diary command]
 ## Gold
 
 This how your richness. Your gold value can go from a value of `0.00` to an infinite value. The gold value have up to 2 decimals after the point. You can check your gold value from the main UI.
+
+## Health
+
+Also know as HP (health points), this value determines if you're close to death or not. When your health value hits its minimum point, being 0, you die. Your HP has not maximum value. You can check your HP stats from the main UI. The HP statistics also comes with a `max health` attribute, determining the maximum amount of HP you can naturally regenerate.
+
+## Inventory Slots
+
+Your inventory has limited space. Each item takes 1 inventory slot, not less, not more. To get inventory slots, you need to have (a) [bag(s)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#bags) in your inventory. Each different bag adds a different amount of inventory slot. You can check your inventory slots from the main UI.
+
+## EXP (Experience)
+
+Also known as xp or experience, the EXP is a non-significant value that get higher and higher during your journey. You gain EXP from combats and other various stuff. It has currently no use case in the vanilla data, but in plugins it might by used to trade hearts.
+
+# Traveling
