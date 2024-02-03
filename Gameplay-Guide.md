@@ -133,7 +133,7 @@ You can check the elapsed time from the main UI and from the [(D) Diary command]
 
 ## Gold
 
-This how your richness. Your gold value can go from a value of `0.00` to an infinite value. The gold value have up to 2 decimals after the point. You can check your gold value from the main UI.
+This your richness. Your gold value can go from a value of `0.00` to an infinite value. The gold value have up to 2 decimals after the point. You can check your gold value from the main UI.
 
 ## Health
 
