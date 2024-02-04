@@ -35,6 +35,7 @@
 - [x] Add a way to display gameplay documentation from game
 - [x] Fix game yaml data warnings checks
 - [x] Illustrate fights stats with graphics and functions in a new wiki page (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies, https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items, https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
+- [ ] Optimize Game Data Loading
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
