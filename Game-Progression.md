@@ -25,7 +25,7 @@
 - [x] Make buying multiple metals at once possible in forges
 - [ ] Enhance mounts
 - [x] Enhance map
-- [x] Enhance general GUI (with python [rich](https://rich.readthedocs.io/en/stable/introduction.html) module perhaps?)
+- [ ] Enhance general GUI (with python [rich](https://rich.readthedocs.io/en/stable/introduction.html) module perhaps?)
 - [x] Split `main.py` into different parts in the source/ directory
 - [x] Fix python code style
 - [x] Add github workflows to check things like spelling or syntax
