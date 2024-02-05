@@ -7,6 +7,7 @@
 - [x] Complete hostel functionalities
 - [x] Complete plot functionalities
 - [ ] Complete church & exp functionalities
+- [ ] Complete castles functionalities
 - [x] Add keys functionalities
 - [ ] Add every raw materials
 - [ ] Basic vanilla plot
