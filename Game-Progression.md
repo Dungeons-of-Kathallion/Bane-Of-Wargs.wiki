@@ -18,7 +18,7 @@
 - [ ] Fix major known bugs (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestone/1 milestone)
 - [x] Make creating custom utilities items possible (with custom python scripts in plugins)
 - [x] Make Windows compatible
-- [ ] Add the ability to change player coordinates in dialog events
+- [ ] Add event keys that can be entered in dialog phrases (wait for a specific amount of time, ask for player input, if statements with conditions etc...)
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
