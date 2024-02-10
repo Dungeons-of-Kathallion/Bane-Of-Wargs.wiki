@@ -43,7 +43,7 @@ Palace Enter:
 
 When the player will enter this map point, the dialog will shown like that:
 
-![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/ca2caf2c-304c-41ba-bde3-ce9fbfba5d8e)
+![303831922-f8d0c9a5-bff8-437d-adb3-1593c5f669a4](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/8ba0cd98-206a-4ce4-b890-49873f217595)
 
 And the player will have the `Kathallion Palace Butler Guy` npc added to its diary and he will be given `19` gold.
 
