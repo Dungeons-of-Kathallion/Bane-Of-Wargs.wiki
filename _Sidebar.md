@@ -1,0 +1,31 @@
+## HELP PAGES:
+* [Running The Game](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Running-The-Game)
+* [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide)
+* [Game Preferences](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Preferences)
+* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
+* [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
+
+## MOD/PLUGIN CREATION:
+
+* [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
+
+**Data Types Knowledge**
+* [Creating Starts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Starts)
+* [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
+* [Creating Enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies)
+* [Creating Enemies Categories](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories)
+* [Creating Map Zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones)
+* [Creating Items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items)
+* [Creating Drinks](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks)
+* [Writing Dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs)
+* [Creating Missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions)
+* [Creating NPCS](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS)
+* [Creating Mounts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
+
+**Additional Knowledge**
+* [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats)
+* [Text Replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
+* [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
+* [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
+* [Yaml Anchors](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors)
+* [Game Re-Usable Variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
