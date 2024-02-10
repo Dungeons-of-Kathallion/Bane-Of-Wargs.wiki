@@ -20,6 +20,7 @@
 - [x] Make creating custom utilities items possible (with custom python scripts in plugins)
 - [x] Make Windows compatible
 - [x] Add event keys that can be entered in dialog phrases (wait for a specific amount of time, ask for player input, if statements with conditions etc...)
+- [ ] Add difficulty modes
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
