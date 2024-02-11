@@ -17,7 +17,7 @@ In this gameplay guide, I'll go over how to start a new game and creating saves,
 
 To start a new game, you'll need to create a new save. In order to do that, you need to first select the `Play Game` option on the game menu, then, select either `Play Plugin` or `Play Vanilla`, if you choose the `Play Plugin` option, you'll need to select a [plugin](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods). Then it will ask you what action you want to do, you can load a save if you've already created one, if you don't, then create a new save.
 
-In the current version of Bane Of Wargs, the game is not saved automatically. Your save will be saved when exiting the game properly with the ['Q' command](#q-quit). The game also contains a backup of your save in case, in your save folder, located in your user's config folder. For linux users it's in the `~/.config/Bane-Of-Wargs/` directory.
+In the current version of Bane Of Wargs, the game is not saved automatically. Your save will be saved when exiting the game properly with the ['Q' command](#q-quit) or by running the ['K' command](#k-backup). The game also contains a backup of your save in case, in your save folder, located in your user's config folder. For linux users it's in the `~/.config/Bane-Of-Wargs/` directory.
 
 # Things To Do On A Map Point
 
@@ -82,6 +82,10 @@ To use that command, you'll need need to have a `Map` item. When executing this 
 ## (Q) Quit
 
 This command simply close the game and export and backup your game to a save.
+
+## (K) Backup
+
+This command simply save your player data and preferences without closing the game.
 
 ## Utilities Items Commands
 
