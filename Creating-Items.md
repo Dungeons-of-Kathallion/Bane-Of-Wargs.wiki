@@ -48,6 +48,26 @@ There are currently 13 different categories of items in the game:
 - `Primary Materials` // items that are used to upgrade equipment.
 - `Misc` // random items like bones or wooden sticks.
 
+Each item categories have all 2 attributes in common:
+
+the `gold` attribute, which defines the price of the item, and the `thumbnail` attribute, which defines the ASCII art of the item. Here's how the `thumbnail` attribute should be defined:
+
+```yaml
+[...] # other keys
+thumbnail: |
+  ╔════════════════╗
+  ║                ║
+  ║                ║
+  ║                ║
+  ║                ║
+  ║                ║
+  ║                ║
+  ║                ║
+  ╚════════════════╝
+```
+
+In the box, you'll put the ASCII art with [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) if you wish.
+
 ## Weapons
 
 There's two main type of weapons: generic weapons and upgrade-able weapons. Upgrade-able weapons often use a special yaml attribute called ['yaml anchors'](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors). We will go trough one by one every attributes that an weapon can have and should have.
