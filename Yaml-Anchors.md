@@ -16,7 +16,7 @@ By doing this, it will create a new key called 'generic weapon', but it will als
 
 ```yaml
 generic weapon upgrade 2:
-  << : *generic_weapon
+  <<: *generic_weapon
   new attribute: "this is a new attribute"
   [...]
 ```
