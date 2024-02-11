@@ -77,7 +77,7 @@ The 'Y' command lets you checkout all your current mounts statistics and locatio
 
 Firs thing you need to know about this command, is that while the map item is present in most plugins, it is an utility item, that uses a custom script provided by the vanilla data. What all that means if that the 'M' may be common but it's not always in a plugin.
 
-To use that command, you'll need need to have a `Map` item. When executing this command, it will print a map with all map points in the game data. The player's current map point is represented by a `¶` character, any other map points by a `█, ▓, ▒, ≈ or ±` character, depending on the map zone.
+To use that command, you'll need need to have a `Map` item. When executing this command, it will print a map with all map points in the game data. The player's current map point is represented by a `¶` character, any other map points by a small representative character, depending on the map zone.
 
 ## (Q) Quit
 
