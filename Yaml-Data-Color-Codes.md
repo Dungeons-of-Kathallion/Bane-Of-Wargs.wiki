@@ -19,7 +19,7 @@ These special text code all begin with a `$` character, followed by a color name
 | `$CYAN`   | \033[0;36m                     |
 | `$WHITE`  | \033[0;37m                     |
 | `$BLACK`  | \033[0;30m                     |
-| `$BROWN`  | \033[0;33m                     |
+| `$BROWN`  | \033[38;2;244;164;96m          |
 | `$GRAY`   | \033[1;30m                     |
 
 ## Testing
