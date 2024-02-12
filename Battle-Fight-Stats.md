@@ -148,6 +148,13 @@ If we had other equations with other defend and armor protection values, it will
 
 Here, you can see that with the green arrow, with negative defend values, the player will actually loose more health, so it could interesting to make a very weak weapon with a negative defend value, that will handicap the player. With the brown arrow, we can also see that the player may have the best armor protection stats, if he has no defend stats, it won't reduce the damage.
 
+---
+
+This graph may illustrate better:
+
+![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/4c07fef9-bcee-492f-9e7c-f9955e6abd0b)
+
+
 # Defend Formulas
 
 The defend stats act on 2 cases: while the player is choosing to defend, and while the player is taking damage. You can look [here](#armor-protection-formula) to see how the defend stats affect on the second case. For the first case, look at the third act of the [agility formulas](#agility-formulas) heading.
