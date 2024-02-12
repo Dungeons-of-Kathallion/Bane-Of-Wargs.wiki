@@ -55,15 +55,20 @@ the `gold` attribute, which defines the price of the item, and the `thumbnail` a
 ```yaml
 [...] # other keys
 thumbnail: |
-  ╔════════════════╗
-  ║                ║
-  ║                ║
-  ║                ║
-  ║                ║
-  ║                ║
-  ║                ║
-  ║                ║
-  ╚════════════════╝
+  ╔════════════════════════════╗
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ║                            ║
+  ╚════════════════════════════╝
 ```
 
 In the box, you'll put the ASCII art with [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) if you wish.
