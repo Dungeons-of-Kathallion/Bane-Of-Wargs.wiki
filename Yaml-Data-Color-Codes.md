@@ -5,7 +5,7 @@ The Yaml Data Color Code is a list of special text code, similar to the [text re
 The difference with the [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements), is that the yaml data color codes are not associated with values, but with [ANSI escape codes](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797). They are used in [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) illustrations, [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) scenes or [npcs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS), [mounts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts), [enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) and finally [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) thumbnails.
 
 
-These special text code all begin with a `$` character, followed by a color name; that will be replaced when displayed by a color, which is not visible. When using a color code, it will be applied to every following characters, even ones on next lines, until you use an other code. Note that depending on the player's terminal theme/colors, colors won't be displayed the same as you.
+These special text code all begin with a `$` character, followed by a color name; that will be replaced when displayed by a color. When using a color code, it will be applied to every following characters, even ones on next lines, until you use an other code. Note that depending on the player's terminal theme/colors, colors won't be displayed the same as you. Hint: use `$WHITE` to reset the color.
 
 ## Color Codes
 
