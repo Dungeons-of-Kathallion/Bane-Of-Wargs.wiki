@@ -23,6 +23,7 @@
 - [ ] Add difficulty modes
 - [ ] Add ASCII art for every items
 - [x] Add 'K' main command to save the game only
+- [ ] Add the ability for map zones to define which enemy type to spawn at night
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
