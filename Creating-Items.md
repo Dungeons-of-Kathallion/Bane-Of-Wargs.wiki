@@ -71,7 +71,7 @@ thumbnail: |
   ╚════════════════════════════╝
 ```
 
-In the box, you'll put the ASCII art with [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) if you wish.
+In the box, you'll put the ASCII art with [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) if you wish. Note that if you don't want to follow the vanilla art charts, you can use any kind of box with any width and height you if want.
 
 ## Weapons
 
