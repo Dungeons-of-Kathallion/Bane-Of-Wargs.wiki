@@ -9,18 +9,21 @@ These special text code all begin with a `$` character, followed by a color name
 
 ## Color Codes
 
-| Text Code | Corresponding ANSI Escape Code |
-|-----------|--------------------------------|
-| `$RED`    | \033[0;31m                     |
-| `$GREEN`  | \033[0;32m                     |
-| `$YELLOW` | \033[0;33m                     |
-| `$BLUE`   | \033[0;34m                     |
-| `$PURPLE` | \033[0;34m                     |
-| `$CYAN`   | \033[0;36m                     |
-| `$WHITE`  | \033[0;37m                     |
-| `$BLACK`  | \033[0;30m                     |
-| `$BROWN`  | \033[38;2;244;164;96m          |
-| `$GRAY`   | \033[1;30m                     |
+| Text Code    | Corresponding ANSI Escape Code |
+|--------------|--------------------------------|
+| `$RED`       | \033[0;31m                     |
+| `$GREEN`     | \033[0;32m                     |
+| `$YELLOW`    | \033[0;33m                     |
+| `$ORANGE`    | \033[38;2;255;128;0m           |
+| `$BLUE`      | \033[0;34m                     |
+| `$PURPLE`    | \033[0;34m                     |
+| `$PINK`      | \033[38;2;255;0;127m           |
+| `$CYAN`      | \033[0;36m                     |
+| `$WHITE`     | \033[0;37m                     |
+| `$BLACK`     | \033[0;30m                     |
+| `$BROWN`     | \033[38;2;244;164;96m          |
+| `$GRAY`      | \033[1;30m                     |
+| `$LIGHT_GRAY`| \033[38;2;192;192;192m         |
 
 ## Testing
 
