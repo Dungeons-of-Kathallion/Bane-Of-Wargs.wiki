@@ -29,6 +29,7 @@
 - [ ] Add more possible effects to consumables
 
 ## Smaller long-term goals
+- [ ] Update gameplay shots once v0.0.1 goals are all done
 - [ ] Enhance battle fights
 - [x] Make buying multiple metals at once possible in forges
 - [ ] Enhance mounts
