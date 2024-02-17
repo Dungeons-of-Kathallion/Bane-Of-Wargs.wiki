@@ -21,7 +21,7 @@ Test Mission:
   name: "Test Mission"
   source: 7
   destination: 15
-  invisible: false
+  invisible: False
 ```
 This mission will appear while being on map point `point7` and will be completed while being on map point `point15`. To make it more interesting, you can add a `description` attribute that will be displayed in the player check his tasks in his diary and add a new dictionary `on complete` with a `dialog` key, to make the mission display a [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) when completed.
 
@@ -31,7 +31,7 @@ Test Mission:
   description: "This is your first mission. Go to $destination."
   source: 7
   destination: 15
-  invisible: false
+  invisible: False
   on complete:
     dialog: "Generic Mission completion dialog"
 ```
@@ -43,7 +43,7 @@ Test Mission:
   description: "This is your first mission. Go to $destination."
   source: 7
   destination: 15
-  invisible: false
+  invisible: False
   on complete:
     dialog: "Generic Mission completion dialog"
     payment: 17.6
@@ -58,7 +58,7 @@ Test Mission:
   description: "This is your first mission. Go to $destination."
   source: 7
   destination: 15
-  invisible: false
+  invisible: False
   to offer:
     visited locations:
     - 12
