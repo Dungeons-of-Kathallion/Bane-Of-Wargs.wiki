@@ -9,7 +9,7 @@
 - [ ] Complete church & exp functionalities
 - [ ] Complete castles functionalities
 - [x] Add keys functionalities
-- [ ] Add every raw materials
+- [x] Add every raw materials
 - [ ] Basic vanilla plot
 - [x] Create missions data type
 - [x] Add text replacements to dialog and mission data type.
