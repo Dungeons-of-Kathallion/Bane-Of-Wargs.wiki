@@ -26,6 +26,7 @@
 - [ ] Add the ability for map zones to define which enemy type to spawn at night
 - [ ] Remove map printing time from the elapsed day
 - [ ] Fix metal (metalXtime) display bugs
+- [ ] Add more possible effects to consumables
 
 ## Smaller long-term goals
 - [ ] Enhance battle fights
