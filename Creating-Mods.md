@@ -26,7 +26,7 @@ plugins/
 |   |-- npcs.yaml # where you find all npcs definitions
 |   |-- start.yaml # where you find the default save definition
 |   |-- zone.yaml # where you find all the map zones definitions
-|   |-- requirements.txt # where you put all the required modules for your scripts
+|   |-- requirements.txt # where you put all the required modules for your scripts, this is optional
 ```
 
 You will find information about every of these files in the following wiki pages:
