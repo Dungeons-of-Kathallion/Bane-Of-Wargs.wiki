@@ -25,7 +25,7 @@
 - [ ] Add ASCII art for every items
 - [x] Add 'K' main command to save the game only
 - [ ] Add the ability for map zones to define which enemy type to spawn at night
-- [ ] Remove map printing time from the elapsed day
+- [x] Remove map printing time from the elapsed day
 - [ ] Fix metal (metalXtime) display bugs
 - [ ] Add more possible effects to consumables
 
