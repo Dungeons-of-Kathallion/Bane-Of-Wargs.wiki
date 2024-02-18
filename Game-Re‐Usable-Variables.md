@@ -18,3 +18,4 @@ When creating [utilities items](https://github.com/Dungeons-of-Kathallion/Bane-O
 | `dialog`       | The yaml data of the vanilla/plugin 'dialog.yaml' file     |
 | `mission`      | The yaml data of the vanilla/plugin 'mission.yaml' file    |
 | `mounts`       | The yaml data of the vanilla/plugin 'mounts.yaml' file     |
+| `start_time`   | The time of when the game has start. Useful if your utility script take time to do stuff and you want to remove that long time from the elapsed time in game      |
