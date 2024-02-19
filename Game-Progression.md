@@ -27,7 +27,7 @@
 - [x] Add the ability for map zones to define which enemy type to spawn at night
 - [x] Remove map printing time from the elapsed day
 - [x] Fix metal (metalXtime) display bugs
-- [ ] Add more possible effects to consumables
+- [x] Add more possible effects to consumables
 - [x] Create an `item_handling.py` class to handle items usage
 
 ## Smaller long-term goals
