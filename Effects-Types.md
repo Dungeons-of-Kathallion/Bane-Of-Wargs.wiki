@@ -19,11 +19,12 @@ Check the [Creating Items](https://github.com/Dungeons-of-Kathallion/Bane-Of-War
 
 # Effects Types
 
-There are currently 10 different types of effects in the current game engine:
+There are currently 11 different types of effects in the current game engine:
 
 ```python
 - healing # change player health and max health (for a defined amount of time if defined)
 - protection # change player global armor protection (for a defined amount of time if defined)
+- strength # increase the player global damage and critical hit chance (for a defined amount of time if defined)
 - agility # change player global agility (for a defined amount of time if defined)
 - time elapsing # increase/decrease time elapsing (for a defined amount of time if defined)
 - attributes addition # add custom attributes to the player
