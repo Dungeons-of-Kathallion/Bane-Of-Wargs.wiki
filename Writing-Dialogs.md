@@ -117,7 +117,7 @@ Test Dialog:
   * `give item` // Here you will list all items that will be given to the player. Note that if the player doesn't have enough inventory slots, the items will still be given.
   * health modification:
     * `diminution` // Here you will put an integer that will be removed from the player current health
-    * `augmentation` // Here you will put an integer that will be added to the player current health
+    * `augmentation` // Here you will put an integer that will be added to the player current health. Set it to 999 to set the player health to its maximum.
     * max health:
       * `diminution` // Here you will put an integer that will be removed from the player max health
       * `augmentation` // Here you will put an integer that will be added to the player max health
