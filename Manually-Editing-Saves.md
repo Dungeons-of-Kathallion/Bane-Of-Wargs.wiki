@@ -38,6 +38,9 @@ If it does not work, use the first method.
 
 We'll go in the alphabetical order to explain every attributes.
 
+### Active Effects
+This is the dictionary that contains every active effects.
+
 #### Active Mission
 This is the list of active missions the player has.
 
