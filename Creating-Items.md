@@ -288,6 +288,17 @@ This is the price in gold of the item. Note that this price vary following the [
 ---
 
 ```html
+effects:
+  - effect <int>:
+    type: <effect type>
+    [...] # effect keys
+```
+
+This defines each effect this consumable will apply when consumed. Here, you'll define every effect in order with a `effect <int>` key where <int> can go from 0 to 120 and is in logical order. In this dictionary, you'll enter the type of the effect, and its keys/parameters. You can find every effect types at the [Effects Types](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Type) wiki page.
+
+---
+
+```html
 description: <string>
 ```
 A clear and concise description of the consumable. Is displayed on the player's inventory management UI.
