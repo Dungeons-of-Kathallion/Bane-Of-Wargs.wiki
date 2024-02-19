@@ -53,3 +53,28 @@ consumable test:
           augmentation: <int> # not required
           diminution: <int> # not required
 ```
+
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. This field isn't required.
+* health change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+  * `augmentation` // here you'll enter an integer that'll be added to the player's health
+  * `diminution` // here you'll enter an integer that'll be removed from the player's health
+  * max health
+    * `augmentation` // here you'll enter an integer that'll be added to the player's max health
+    * `diminution` // here you'll enter an integer that'll be removed from the player's max health
+
+## Protection
+
+The `protection` effect type affects the player's global armor protection by increasing or decreasing with an operation or a coefficient for a defined amount of time if wanted. Here's how the protection effect gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "protection"
+      effect time: <float(game days)> # not required
+      protection change: # set 'None' as a value so it does nothing
+        change: <float>
+        coefficient: <float>
+```
