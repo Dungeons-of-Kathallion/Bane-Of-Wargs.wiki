@@ -56,7 +56,7 @@ consumable test:
 
 * `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. This field isn't required.
 * health change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
-  * `augmentation` // here you'll enter an integer that'll be added to the player's health. This field isn't required.
+  * `augmentation` // here you'll enter an integer that'll be added to the player's health. With a value of 999, the player health will be restored to its maximum. This field isn't required.
   * `diminution` // here you'll enter an integer that'll be removed from the player's health. This field isn't required.
   * max health // This field isn't required.
     * `augmentation` // here you'll enter an integer that'll be added to the player's max health.This field isn't required.
