@@ -28,6 +28,7 @@
 - [x] Remove map printing time from the elapsed day
 - [x] Fix metal (metalXtime) display bugs
 - [ ] Add more possible effects to consumables
+- [ ] Create an `item_handling.py` class to handle items usage
 
 ## Smaller long-term goals
 - [ ] Update gameplay shots once v0.0.1 goals are all done
