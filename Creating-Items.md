@@ -257,7 +257,7 @@ This is the list of the required items to upgrade up to the current weapon upgra
 
 ## Consumables
 
-Consumables are items that are consumed to gain health and sometimes, to gain extra max health bonuses. Even if consumables are often potions in the vanilla game data, you could also make a cooked beef item be a consumable, even if it should be more in the [foods](#foods) category. Note consumables visual name are the dictionary id, unlike [weapons](#weapons) and [armor pieces](#armor-pieces). Here are all the attributes that a consumable can have and should have:
+Consumables are items that are consumed to gain health and sometimes, to gain extra max health bonuses and other effects. Check the [Gameplay guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#inventory-management) to know the effects that exists. Even if consumables are often potions in the vanilla game data, you could also make a cooked beef item be a consumable, even if it should be more in the [foods](#foods) category. Note consumables visual name are the dictionary id, unlike [weapons](#weapons) and [armor pieces](#armor-pieces). Here are all the attributes that a consumable can have and should have:
 
 ```html
 type: "Consumable"
