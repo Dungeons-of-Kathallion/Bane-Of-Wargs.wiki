@@ -23,9 +23,10 @@ inventory slots remaining: <digit>
 elapsed time seconds: <num>
 elapsed time game days: <num>
 attributes: <list> # if you want none, put "- None" in the list alone
-active missions: <list> # if you want none, put "[ ]" after the ":"
+active missions: <list> # if you want none, put "[]" after the ":"
 done missions: <list> # if you want none, put "- None" in the list alone
 offered missions: <list> # if you want none, put "- None" in the list alone
+active effects: <dict> # here, you just an empty dict "{}" after the ":"
 orders: # if you want none, put "None: none" in the orders dict
   <order uuid>:
     paid gold: <num>
