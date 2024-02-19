@@ -35,6 +35,7 @@ These pages generally describe the game syntax in accordance with the [yaml synt
 **Additional Knowledge**
 * [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats)
 * [Text Replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements)
+* [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Type)
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
 * [Yaml Anchors](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors)
