@@ -33,3 +33,23 @@ There are currently 10 different types of effects in the current game engine:
 - coordinates change # change the player's location
 - inventory change # give/remove items for the player's inventory
 ```
+
+## Healing
+
+The `healing` effect type affects the player health and max health definitively or for a defined amount of time if wanted. Here's how the healing effect gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "healing"
+      effect time: <float(game days)> # not required
+      health change: # set 'None' as a value so it does nothing
+        augmentation: <int> # not required
+        diminution: <int> # not required
+        max health: # not required
+          augmentation: <int> # not required
+          diminution: <int> # not required
+```
