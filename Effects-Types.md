@@ -24,10 +24,10 @@ There are currently 11 different types of effects in the current game engine:
 
 ```python
 - healing # change player health and max health (for a defined amount of time if defined)
-- protection # change player global armor protection (for a defined amount of time if defined)
-- strength # increase the player global damage and critical hit chance (for a defined amount of time if defined)
-- agility # change player global agility (for a defined amount of time if defined)
-- time elapsing # increase/decrease time elapsing (for a defined amount of time if defined)
+- protection # change player global armor protection (for a defined amount of time)
+- strength # increase the player global damage and critical hit chance (for a defined amount of time)
+- agility # change player global agility (for a defined amount of time)
+- time elapsing # increase/decrease time elapsing (for a defined amount of time)
 - attributes addition # add custom attributes to the player
 - dialog displaying # display a dialog
 - enemy spawning # spawn an enemy/enemies
