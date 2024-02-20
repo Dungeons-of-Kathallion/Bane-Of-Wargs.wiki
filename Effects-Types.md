@@ -77,11 +77,9 @@ consumable test:
       type: "protection"
       effect time: <float(game days)> # not required
       protection change: # set 'None' as a value so it does nothing
-        change: <float> # not required
         coefficient: <float> # not required
 ```
 
 * `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. This field isn't required.
 * protection change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
-  * `change` // here you'll enter the value that will be added to the player's global armor protection. To remove, use a negative value. This field isn't required.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the player's global armor protection. Use values under 1 to decrease the armor protection. EX: a value of `.5` will divide the armor protection by 2; a value of `1.4` will multiply the armor protection by 140%. This field isn't required.
