@@ -49,7 +49,7 @@
 - [x] Illustrate fights stats with graphics and functions in a new wiki page (https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies, https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items, https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
 - [x] Optimize Game Data Loading
 - [x] Add menu to check game's logs
-- [ ] Optimize map item script rendering
+- [x] Optimize map item script rendering
 - [x] Add a new workflow to check every yaml data with schemas
 - [ ] Optimize player loop stats computing
 
