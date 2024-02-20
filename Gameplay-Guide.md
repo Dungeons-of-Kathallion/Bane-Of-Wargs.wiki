@@ -133,7 +133,7 @@ game_elapsed_time = .001389 * elapsed_time  # 180 seconds irl = .25 days in-game
 game_elapsed_time = round(game_elapsed_time, 2)
 ```
 
-You can check the elapsed time from the main UI and from the [(D) Diary command](#d-diary).
+You can check the elapsed time from the main UI and from the [(D) Diary command](#d-diary). You can find more information about the game days and stuff at the [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) wiki page.
 
 ## Gold
 
