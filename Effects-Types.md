@@ -8,6 +8,7 @@ Check the [Creating Items](https://github.com/Dungeons-of-Kathallion/Bane-Of-War
 * [Effects Types](#effects-types)
   * [Healing](#healing)
   * [Protection](#protection)
+  * [Strength](#strength)
   * [Agility](#agility)
   * [Time Elapsing](#time-elapsing)
   * [Attributes Addition](#attributes-addition)
