@@ -1,6 +1,6 @@
 As you may know, the engine of Bane Of Wargs is a variant of the original Dungeons Of Kathallion engine. Even if they share multiple similarities, they are not compatible. Bane Of Wargs mods and Dungeons Of Kathallions plugins are not compatible and are very different, as the Dungeons Of Kathallion engine is deprecated by now.
 
-Your mod should be placed in the `plugins/` directory, which is located in your game config folder. To get your game config folder, while in the game menu, select the `Preferences` button and it will open your preferences which are located in your game config folder.
+Your mod should be placed in the `plugins/` directory, which is located in your game config folder. To get your game config folder, while in the game menu, select the `Preferences` button and it will open your preferences which are located in your system game config folder.
 
 For linux users it should be in the `~/.config/` folder.
 
