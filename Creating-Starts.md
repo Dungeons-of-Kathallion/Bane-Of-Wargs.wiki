@@ -3,6 +3,8 @@ The `start.yaml` file is the most important file of a plugin, it's the root of t
 This attributes are the items, the gold, the mounts that the player owns, the health and max health, the starting location etc...
 Some of these attributes are not required but most of them are required, even if they are not filled.
 
+It's recommended to just copy the [vanilla start data](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/start.yaml) and modify it as you want if you're willing to make a plugin.
+
 ## Full Explanation
 
 Here is the `start.yaml` file syntax.
