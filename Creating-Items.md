@@ -1,7 +1,7 @@
 # Table Of Contents
 
 * [Introduction](#introduction)
-* [Items Category](#items-category)
+* [Items Category](#items-categories)
   * [Weapons](#weapons)
   * [Armor Pieces](#armor-pieces)
   * [Consumables](#consumables)
@@ -24,7 +24,7 @@ You can check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Ban
 
 Note that you can find further information at the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page.
 
-# Items Category
+# Items Categories
 
 As said sooner, items are classed in categories depending on their use, need or gameplay actions. Depending on the category, yaml data can be a lot different but, each item that are from any category have at least these following attributes in common:
 ```html
