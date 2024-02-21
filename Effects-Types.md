@@ -28,13 +28,15 @@ There are currently 11 different types of effects in the current game engine:
 - strength # increase the player global damage and critical hit chance (for a defined amount of time)
 - agility # change player global agility (for a defined amount of time)
 - time elapsing # increase/decrease time elapsing (for a defined amount of time)
-- attributes addition # add custom attributes to the player
-- dialog displaying # display a dialog
-- enemy spawning # spawn an enemy/enemies
+- *attributes addition # add custom attributes to the player
+- *dialog displaying # display a dialog
+- *enemy spawning # spawn an enemy/enemies
 - exp change # change player experience stat
-- coordinates change # change the player's location
-- inventory change # give/remove items for the player's inventory
+- *coordinates change # change the player's location
+- *inventory change # give/remove items for the player's inventory
 ```
+
+_Note that all the effect starting with a `*` do not display on the consumable effect info in the [inventory management UI](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#inventory-management) (they're invisible)._
 
 ## Healing
 
