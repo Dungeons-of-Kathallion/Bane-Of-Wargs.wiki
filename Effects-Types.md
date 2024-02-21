@@ -170,3 +170,19 @@ consumable test:
 ```
 
 * `attributes addition` // the list of attributes you want to be added to [player custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes).
+
+## Dialog Displaying
+
+The `dialog displaying` effect type only function is to display a [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs). Note that the dialog `to display` checks won't be run. Here's how it gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "dialog displaying"
+      dialog: <dialog(str)>
+```
+
+* `dialog` // here you enter the id of the [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) you want to display.
