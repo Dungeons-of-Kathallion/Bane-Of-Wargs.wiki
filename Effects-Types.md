@@ -66,7 +66,7 @@ consumable test:
 
 ## Protection
 
-The `protection` effect type affects the player's global armor protection by increasing or decreasing with an operation or a coefficient for a defined amount. Here's how the protection effect gets defined:
+The `protection` effect type affects the player's global armor protection by increasing or decreasing with a coefficient for a defined amount. Here's how the protection effect gets defined:
 
 ```python
 consumable test:
@@ -104,3 +104,23 @@ consumable test:
 * strength change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `damage coefficient` // here you'll enter the coefficient that'll be applied to the player's global damage. Use values under 1 to decrease the damage. EX: a value of `.5` will divide the damage by 2; a value of `1.4` will multiply the damage by 140%. This field isn't required.
   * `critical hit chance coefficient` // here you'll enter the coefficient that'll be applied to the player's critical hit chance. Use values under 1 to decrease the critical hit chance. EX: a value of `.5` will divide the critical hit chance by 2; a value of `1.4` will multiply the critical hit chance by 140%. This field isn't required.
+
+## Agility
+
+The `agility` effect type affects the player's agility by increasing or decreasing with a coefficient for a defined amount. Here's how the agility effect gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "agility"
+      effect time: <float(game days)>
+      agility change: # set 'None' as a value so it does nothing
+        coefficient: <float> # not required
+```
+
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
+* agility change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+  * `coefficient` // here you'll enter the coefficient that'll be applied to the player's agility. Use values under 1 to decrease the agility. EX: a value of `.5` will divide the agility by 2; a value of `1.4` will multiply the agility by 140%. This field isn't required.
