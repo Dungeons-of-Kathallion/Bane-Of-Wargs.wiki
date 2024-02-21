@@ -84,6 +84,8 @@ consumable test:
 * protection change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the player's global armor protection. Use values under 1 to decrease the armor protection. EX: a value of `.5` will divide the armor protection by 2; a value of `1.4` will multiply the armor protection by 140%. This field isn't required.
 
+__NOTE: If the player has multiple effects of this type active, it's a random one that'll be chosen.__
+
 ## Strength
 The `strength` effect type affects the player global damage and the player critical hit chance by two coefficient for a defined amount of time. Here's how the strength effect gets defined:
 
@@ -105,9 +107,11 @@ consumable test:
   * `damage coefficient` // here you'll enter the coefficient that'll be applied to the player's global damage. Use values under 1 to decrease the damage. EX: a value of `.5` will divide the damage by 2; a value of `1.4` will multiply the damage by 140%. This field isn't required.
   * `critical hit chance coefficient` // here you'll enter the coefficient that'll be applied to the player's critical hit chance. Use values under 1 to decrease the critical hit chance. EX: a value of `.5` will divide the critical hit chance by 2; a value of `1.4` will multiply the critical hit chance by 140%. This field isn't required.
 
+__NOTE: If the player has multiple effects of this type active, it's the one with the greatest value that'll be chosen.__
+
 ## Agility
 
-The `agility` effect type affects the player's agility by increasing or decreasing with a coefficient for a defined amount. Here's how the agility effect gets defined:
+The `agility` effect type affects the player's agility by increasing or decreasing with a coefficient for a defined amount of time. Here's how the agility effect gets defined:
 
 ```python
 consumable test:
@@ -124,3 +128,27 @@ consumable test:
 * `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
 * agility change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the player's agility. Use values under 1 to decrease the agility. EX: a value of `.5` will divide the agility by 2; a value of `1.4` will multiply the agility by 140%. This field isn't required.
+
+__NOTE: If the player has multiple effects of this type active, it's a random one that'll be chosen.__
+
+## Time Elapsing
+
+The `time elapsing` effect type affects the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by increasing or decreasing with a coefficient for a defined amount of time. Here's how the agility effect gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "time elapsing"
+      effect time: <float(game days)>
+      time change change: # set 'None' as a value so it does nothing
+        coefficient: <float> # not required
+```
+
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
+* agility change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+  * `coefficient` // here you'll enter the coefficient that'll be applied to the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). Use values under 1 to decrease the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). EX: a value of `.5` will divide the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 2; a value of `1.4` will multiply the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 140%. This field isn't required.
+
+__NOTE: Unlike other effect types, if the player has multiple effects of this type active, they'll all be added between them to calculate the final value that'll be applied: EX: if the player has 3 effects of the time elapsing type: (1st[coeff=.5], 2nd[coeff=1.3], 3rd[coeff=1.1]); the the final coefficient will be `.5 * 1.3 * 1.1 = 0.715`.__
