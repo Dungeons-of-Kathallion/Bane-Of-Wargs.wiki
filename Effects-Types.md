@@ -204,3 +204,24 @@ consumable test:
 
 * `enemy list` // here you enter the id of the [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to summon.
 * `enemies number` // here you enter the number of [enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) to spawn.
+
+## EXP Change
+
+The `exp change` effect type increase or decrease the player's exp by adding or removing a certain amount. Here's how it gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "exp change"
+      exp change: # set 'None' as a value so it does nothing
+        augmentation: <float> # not required
+        diminution: <float> # not required
+```
+
+* exp change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+  * `augmentation` // here you'll enter an integer that'll be added to the player's exp. This field isn't required.
+  * `diminution` // here you'll enter an integer that'll be removed from the player's exp. This field isn't required.
+
