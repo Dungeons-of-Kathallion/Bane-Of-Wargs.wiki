@@ -186,3 +186,19 @@ consumable test:
 ```
 
 * `dialog` // here you enter the id of the [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) you want to display.
+
+## Enemy Spawning
+
+The `enemy spawning` effect type only function is to summon an [enemy](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) from an [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories). Here's how it gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "enemy spawning"
+      enemy list: <list(str)>
+```
+
+* `dialog` // here you enter the id of the [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to summon.
