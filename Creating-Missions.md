@@ -172,7 +172,7 @@ Conditions are values stored in the player save that can be set to be required f
 Conditions can be checked at several times during a mission: when the mission is supposed to be offered, when the mission is supposed to be completed and when the mission is supposed to be failed. Here are the 6 checks that can be ran:
 | Name                | Signification                                                                                     |
 |---------------------|---------------------------------------------------------------------------------------------------|
-| `player attributes` | // the custom attributes added the player that are required                                       |
+| `player attributes` | // the [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) added the player that are required                                       |
 | `visited locations` | // the locations that needs to be visited, where you only specify one by one the map point number |
 | `known enemies`     | // the enemies that are required to be in the player diary                                        |
 | `known zones`       | // the map zones that are required to be in the player diary                                      |
