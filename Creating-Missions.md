@@ -251,7 +251,7 @@ Some of the events below usually only make sense for certain triggers. In partic
 ```html
 dialog: <dialog name>
 ```
-The dialog to be displayed and triggered when the trigger is activated.
+The dialog to be displayed and triggered when the trigger is activated. Note that the `to display` checks of this dialog won't be run.
 
 ```html
 payment: <payment gold>
