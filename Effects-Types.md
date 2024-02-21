@@ -189,7 +189,7 @@ consumable test:
 
 ## Enemy Spawning
 
-The `enemy spawning` effect type only function is to summon an [enemy](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) from an [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories). Here's how it gets defined:
+The `enemy spawning` effect type only function is to summon an [enemy/enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) from an [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories). Here's how it gets defined:
 
 ```python
 consumable test:
@@ -199,6 +199,8 @@ consumable test:
     - effect 1:
       type: "enemy spawning"
       enemy list: <list(str)>
+      enemies number: <number(int)>
 ```
 
-* `dialog` // here you enter the id of the [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to summon.
+* `enemy list` // here you enter the id of the [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to summon.
+* `enemies number` // here you enter the number of [enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) to spawn.
