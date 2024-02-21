@@ -1,6 +1,6 @@
 ## Introduction
 
-A 'dialog' is an game event stored in the [`dialog.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/dialog.yaml) file that runs a defined conversation that can print text with handwriting effect, ask for confirmation and input or ask for a choice and run specific stuff if a statement is True or False. As well as displaying text, a dialog can modify some of the player attributes, add new ones, remove other ones. A dialog can also add custom attributes. For a dialog to be displayed, it has to be in a [point definition](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points). A dialog can also be set so it is only activated if the player has or has not a custom attributes. The custom attributes are in the player save file.
+A 'dialog' is an game event stored in the [`dialog.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/dialog.yaml) file that runs a defined conversation that can print text with handwriting effect, ask for confirmation and input or ask for a choice and run specific stuff if a statement is True or False. As well as displaying text, a dialog can modify some of the player attributes, add new ones, remove other ones. A dialog can also add custom attributes. For a dialog to be displayed, it has to be in a [point definition](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points). A dialog can also be set so it is only activated if the player has or has not a [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes). The custom attributes are in the player save file.
 Note that you can use [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements) in the dialog data type.
 
 An example of a map point that displays a dialog:
@@ -105,7 +105,7 @@ Test Dialog:
 
 ### Full explanation of all attributes
 * to display:
-  * `player attributes` // Here you will list all required custom attributes for this dialog to display.
+  * `player attributes` // Here you will list all required [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) for this dialog to display.
   * `visited locations` // Here you will list all required map point id (the number) for the player to have visited for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#visited-points) list)
   * `known enemies` // Here you will list all required enemies that the player have to already encountered for the dialog to display. (it will look in the save [`enemies list`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#enemies-list) list)
   * `known npcs` // Here you will list all required npcs that the player have already encountered for the dialog to display. (it will look in the save [`met npcs names`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#met-npcs-names) list)
@@ -113,7 +113,7 @@ Test Dialog:
 * `scene` // Here you will write the name of the scene ASCII thumbnail. Ex: imgs/`Example Scene.txt`. You can use the [yaml data color code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
 * `use actions` true | false // Here you will put `false` or `true` whether you want the dialog to use actions or not.
 * actions:
-  * `add attributes` // Here you will list all custom attributes that will be added the player if this dialog appears to him.
+  * `add attributes` // Here you will list all the [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) that'll be added the player if this dialog appears to him.
   * `give item` // Here you will list all items that will be given to the player. Note that if the player doesn't have enough inventory slots, the items will still be given.
   * health modification:
     * `diminution` // Here you will put an integer that will be removed from the player current health
