@@ -154,3 +154,19 @@ consumable test:
   * `coefficient` // here you'll enter the coefficient that'll be applied to the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). Use values under 1 to decrease the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). EX: a value of `.5` will divide the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 2; a value of `1.4` will multiply the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 140%. This field isn't required.
 
 __NOTE: Unlike other effect types, if the player has multiple effects of this type active, they'll all be added between them to calculate the final value that'll be applied: EX: if the player has 3 effects of the time elapsing type: (1st[coeff=.5], 2nd[coeff=1.3], 3rd[coeff=1.1]); the the final coefficient will be `.5 * 1.3 * 1.1 = 0.715`.__
+
+## Attributes Addition
+
+The `attributes addition` effect type only function is to add a list of attributes to the [player custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) list. Here's how it gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "attributes addition"
+      attributes addition: <list(str)>
+```
+
+* `attributes addition` // the list of attributes you want to be added to [player custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes).
