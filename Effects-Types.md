@@ -222,6 +222,25 @@ consumable test:
 ```
 
 * exp change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
-  * `augmentation` // here you'll enter an integer that'll be added to the player's exp. This field isn't required.
-  * `diminution` // here you'll enter an integer that'll be removed from the player's exp. This field isn't required.
+  * `augmentation` // here you'll enter a floating number that'll be added to the player's exp. This field isn't required.
+  * `diminution` // here you'll enter a floating number that'll be removed from the player's exp. This field isn't required.
 
+## Coordinates Change
+
+The `coordinates change` effect type changes the y and x coordinates of the player. Here's how it gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "coordinates change"
+      coordinates change: # set 'None' as a value so it does nothing
+        x: <int> # not required
+        y: <int> # not required
+```
+
+* coordinates change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+  * `x` // here you'll enter an integer that'll be the new player x coordinate. This field isn't required.
+  * `y` // here you'll enter an integer that'll be the new player y coordinate. This field isn't required.
