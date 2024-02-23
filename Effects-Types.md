@@ -244,3 +244,23 @@ consumable test:
 * coordinates change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `x` // here you'll enter an integer that'll be the new player x coordinate. This field isn't required.
   * `y` // here you'll enter an integer that'll be the new player y coordinate. This field isn't required.
+
+## Inventory Change
+
+The `inventory change` effect type can adds or remove items for the player's inventory. Here's how it gets defined:
+
+```python
+consumable test:
+  ...
+  [consumable data]
+  effects:
+    - effect 1:
+      type: "coordinates change"
+      inventory change: # set 'None' as a value so it does nothing
+        removals: <list(str)> # not required
+        additions: <list(str)> # not required
+```
+
+* inventory change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+  * `removals` // here you'll enter the list of items you want to be removed from the player's inventory. This field isn't required.
+  * `additions` // here you'll enter the list of items you want to be added from the player's inventory. This field isn't required.
