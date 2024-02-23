@@ -145,12 +145,12 @@ consumable test:
     - effect 1:
       type: "time elapsing"
       effect time: <float(game days)>
-      time change change: # set 'None' as a value so it does nothing
+      time change: # set 'None' as a value so it does nothing
         coefficient: <float> # not required
 ```
 
 * `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
-* agility change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
+* time change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). Use values under 1 to decrease the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). EX: a value of `.5` will divide the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 2; a value of `1.4` will multiply the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 140%. This field isn't required.
 
 __NOTE: Unlike other effect types, if the player has multiple effects of this type active, they'll all be added between them to calculate the final value that'll be applied: EX: if the player has 3 effects of the time elapsing type: (1st[coeff=.5], 2nd[coeff=1.3], 3rd[coeff=1.1]); the the final coefficient will be `.5 * 1.3 * 1.1 = 0.715`.__
