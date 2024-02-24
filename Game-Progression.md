@@ -51,7 +51,7 @@
 - [x] Add menu to check game's logs
 - [x] Optimize map item script rendering
 - [x] Add a new workflow to check every yaml data with schemas
-- [ ] Optimize player loop stats computing
+- [x] Optimize player loop stats computing
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
