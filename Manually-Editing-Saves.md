@@ -119,6 +119,9 @@ This is where you will find every orders you currently have collected yet. Usefu
 #### Start Dialog
 It is used by the game to know which dialog to execute on your start and if the game should or should not execute it.
 
+### Starting Date
+The date where the player is supposed to begin its journey on the current save. Used to calculate actual game date.
+
 #### Taken Items
 The map points where you have collected items. Useful if you forgot an item.
 
