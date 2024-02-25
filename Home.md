@@ -2,7 +2,9 @@
 
 Welcome to the Bane-Of-Wargs wiki!
 
-Bane Of Wargs is a game engine that you can use to create any story, item, mount, weapon, village or anything you can imagine. It is free, and open-source, and you can fork the game engine and tweak as you would like, to make it like you'd like!
+“Bane Of Wargs is a python text-game engine with pre-built plot an the ability to create custom plugins/mods that completely change the game content. The game is very customizable and you will find ton of in-game features: equipment upgrading, items orders, mounts training over time, xp gaining, hp gaining etc... So in overall a very customizable and enjoyable python terminal-text based RPG.
+
+You will have to fight monsters, bossses to get keys to after unlock new places of the map. The map is divised in points, determined by x and y coordinates, letting the possibility to map up to 128x128 wide (so up to 16,384 places to explore), and more in the future of the engine development.”
 
 You have the ability to create mods/plugins that you can load in the main menu and the mod content will overwrite the vanilla content, which make you able to totally modify the story of the base game.
 
