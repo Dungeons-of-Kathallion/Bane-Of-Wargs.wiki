@@ -1,6 +1,6 @@
 # Introduction
 
-You've probably seen the word 'game day' or 'elapsed time game days' around this wiki, but you've wondered what it exactly is. Well, it's a figurative unit that represent the current time in the game, from the player very first day. An example would be `96.4`, which means that the player is in its day `94.6`.
+You've probably seen the word 'game day' or 'elapsed time game days' around this wiki, but you've wondered what it exactly is. Well, it's a figurative unit that represent the current time in the game, from the player very first day. An example would be `96.4`, which means that the player is in its day `94.6`. You can check this value using the ['(D) Diary' command](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary). Note that in the main UI, it's not the elapsed time in game days who's displayed, but the actual date, calculate with the elapsed game days and the starting date key, in the [start data](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Starts) file.
 
 _Note that the game day may be written with only one number after the decimal, but it's actually a long float number with many numbers after the decimal. Also note that a [time elapsing effect](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Types#time-elapsing), obtained from a [consumable item](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#consumables), can affect how the game day computing works._
 
