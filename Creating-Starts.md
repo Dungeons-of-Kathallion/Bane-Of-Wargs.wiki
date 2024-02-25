@@ -20,6 +20,7 @@ held chestplate: <item name> # if you want none, put ' '
 held boots: <item name> # if you want none, put ' '
 held leggings: <item name> # if you want none, put ' '
 held shield: <item name> # if you want none, put ' '
+starting date: <month>-<day>-<year>
 inventory slots: <digit>
 inventory slots remaining: <digit>
 elapsed time seconds: <num>
@@ -78,6 +79,7 @@ met npcs: # if you want none, put "- None" in the list alone
 * `held boots` // this is the boots the player is currently equipped with. If you want none, put ' '.
 * `held leggings` // this is the leggings the player is currently equipped with. If you want none, put ' '.
 * `held shield` // this is the shield the player is currently equipped with. If you want none, put ' '.
+* `starting date` // the date where the player is supposed to be in when he begins its journey. Used to calculate the actual game date, with the [elapsed game days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) player stat.
 * `inventory slots` // this is the inventory slots the player have in total. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
 * `inventory remaining` // this is the inventory slots that remains for the player. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
 * `elapsed time seconds` // the time in seconds the player has spent playing. Used to calculate the game day.
