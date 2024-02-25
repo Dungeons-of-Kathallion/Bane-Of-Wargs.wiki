@@ -52,6 +52,7 @@
 - [x] Optimize map item script rendering
 - [x] Add a new workflow to check every yaml data with schemas
 - [x] Optimize player loop stats computing
+- [ ] Add `generic_text_replacements` to the [re-usable game variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
