@@ -17,7 +17,7 @@ You have the ability to create mods/plugins that you can load in the main menu a
 
 ## MOD/PLUGIN CREATION:
 
-These pages generally describe the game syntax in accordance with the [yaml syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html). They may be possibility to choose either [`yaml`](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) or [`toml`](https://toml.io/en/) in the future.
+These pages generally describe the game syntax in accordance with the [yaml syntax](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax). They may be possibility to choose either [`yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax) or [`toml`](https://toml.io/en/) in the future.
 
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
 
