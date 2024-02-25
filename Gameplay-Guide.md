@@ -52,7 +52,7 @@ Sometimes, a message will appear telling you there is/are item(s) on the ground.
 
 The diary is an useful interactive menu where you can checkout the full information of every places, monsters or people you've encountered during your journey. You can also checkout your currently active [missions](#tasks-&-missions). When checking visited places, it will print the little ascii art, the name and the description of the place; if this place is an interactive one (an hostel, a stable etc...), it will print its location (x and y coordinates) and all its sales and buys. When checking for an encountered monster, it will print out its name ad plural name, its average damage and health, its agility, its possible item drops and the monster's description. It will also print out the enemy's ascii art. Finally, when checking out an NPC, it will print its ascii art, its name, its [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value), its sales and buys, and its description.
 
-When checking for active [missions](#tasks-&-mission), it'll print out the mission's name, description, destination and stopovers.
+When checking for active [missions](#tasks-&-missions), it'll print out the mission's name, description, destination and stopovers.
 
 ## (I) Inventory
 
