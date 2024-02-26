@@ -56,7 +56,7 @@ met npcs: <map points digit(list)> # if you want none, put "- None" in the list 
 * `cheat` // this is the number of time you eased the cheat code when died. After 3 times, the player will get it save reset.
 * `health` // the health that the player will have when first spawning.
 * `armor protection` // this is the armor protection stat of the player. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
-* `current mount` // here you will put a mount UUID that exists in the `mounts` dict lower in the code. If you want none, put ' '.
+* `current mount` // here you will put a mount UUID that exists in the `mounts` dict lower in the code. If you want none, put `" "`.
 * `agility` // this is the agility stat of the player. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
 * `gold` // this is the starting gold of the player.
 * `held item` // this is the weapon the player is currently equipped with. If you want none, put `" "`.
