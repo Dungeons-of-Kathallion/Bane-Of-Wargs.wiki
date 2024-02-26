@@ -48,59 +48,44 @@ When the player will enter this map point, the dialog will shown like that:
 And the player will have the `Kathallion Palace Butler Guy` npc added to its diary and he will be given `19` gold.
 
 ## Full Explanation
-Here is a full example of a dialog definition:
+Here is the full syntax of a dialog definition:
 
 ```yaml
-Test Dialog:
-  to display:
-    player attributes:
-    - None
-    visited locations:
-    - None
-    known enemies:
-    - None
-    known npcs:
-    - None
+<dialog id>:
+  to display: # not required
+    player attributes: <custom attributes(list)>
+    visited locations: <map points digit(list)>
+    known enemies: <enemies id(list)>
+    known npcs: <npcs id(list)>
   conversation:
-  - label 1:
+  - label 1: # required naming for making it work properly
     [...]
-  - label 2:
+  - label 2: # required naming for making it work properly
     [...]
-  [...]
-  scene: <image name>
-  use actions: <true | false>
-  actions:
-    add attributes:
-    - None
-    give item:
-    - None
+  scene: <image name in the 'imgs/' folder(str)> # not required
+  use actions: <true | false(bool)>
+  actions: # not required
+    add attributes: <custom attributes(list)>
+    give item: <items id(list)>
     health modification:
-      diminution: 0
-      augmentation: 0
+      diminution: <health removal(int)>
+      augmentation: <health addition(int)>
       max health:
-        diminution: 0
-        augmentation: 0
+        diminution: <max health removal(int)>
+        augmentation: <max health addition(int)>
     gold modification:
-      augmentation: 0
-      diminution: 0
-    remove item:
-    - None
+      augmentation: <gold addition(float)>
+      diminution: <gold removal(float)>
+    remove item: <items id(list)>
     add to diary:
-      known zones:
-      - None
-      known enemies:
-      - None
-      known npcs:
-      - None
+      known zones: <map zones id(list)>
+      known enemies: <enemies id(list)>
+      known npcs: <npcs id(list)>
     remove to diary:
-      known zones:
-      - None
-      known enemies:
-      - None
-      known npcs:
-      - None
-    use drink:
-    - None
+      known zones: <map zones id(list)>
+      known enemies: <enemies id(list)>
+      known npcs: <npcs id(list)>
+    use drink: <drinks id(list)>
 ```
 
 ### Full explanation of all attributes
