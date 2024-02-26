@@ -36,7 +36,7 @@ mounts: # here just put "None: none" in the orders dict
   None: none
 start dialog:
   dialog: <dialog name(str)>
-  heard start dialog: <false | true>
+  heard start dialog: <false | true(bool)>
 heard dialogs: <dialogs(list)> # if you want none, put "- None" in the list alone
 used keys: <map points digit(list)> # if you want none, put "- None" in the list alone
 visited zones: <map zones name(list)> # if you want none, put "- None" in the list alone
