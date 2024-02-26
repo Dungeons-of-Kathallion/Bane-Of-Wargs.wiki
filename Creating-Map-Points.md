@@ -50,7 +50,7 @@ Full explanation of all attributes:
   * `x` // Here you will enter the x coordinates.
   * `y` // Here you will enter the x coordinates.
     // X and Y coordinates must be specific to only one map point.
-  * `map zone` // Here you will put the name of the map point [zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones).
+  * `map zone` // Here you will put the id of the [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones).
   * `blocked` // Here you will list all blocked directions at this location of the map.
   * `items` // Here you will list all items that the player will found on the ground and will be able to pick them up.
   * `enemy` // The number of enemy the player will encounter when going on this location for the first time. This attribute requires the `enemy type` attribute to work
