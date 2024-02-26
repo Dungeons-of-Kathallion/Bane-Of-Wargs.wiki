@@ -50,7 +50,7 @@ And the player will have the `Kathallion Palace Butler Guy` npc added to its dia
 ## Full Explanation
 Here is the full syntax of a dialog definition:
 
-```yaml
+```html
 <dialog id>:
   to display: # not required
     player attributes: <custom attributes(list)>
