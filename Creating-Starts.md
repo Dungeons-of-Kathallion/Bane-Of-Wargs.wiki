@@ -15,11 +15,11 @@ armor protection <armor protection(float)>
 current mount: <mount uuid(str)> # if you want none, put ' '
 agility: <agility(float)>
 gold: <gold(float)>
-held item: <item name(str)> # if you want none, put ' '
-held chestplate: <item name(str)> # if you want none, put ' '
-held boots: <item name(str)> # if you want none, put ' '
-held leggings: <item name(str)> # if you want none, put ' '
-held shield: <item name(str)> # if you want none, put ' '
+held item: <item id(str)> # if you want none, put ' '
+held chestplate: <item id(str)> # if you want none, put ' '
+held boots: <item id(str)> # if you want none, put ' '
+held leggings: <item id(str)> # if you want none, put ' '
+held shield: <item id(str)> # if you want none, put ' '
 starting date: <<month>-<day>-<year>(str)>
 inventory slots: <slots(int)>
 inventory slots remaining: <remaining slots(int)>
