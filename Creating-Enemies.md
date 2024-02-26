@@ -27,6 +27,24 @@ Cromha Minion:
   description: "Fast and agile, the definition of a Cromha's Minion"
 ```
 
+And the full syntax:
+
+```html
+<enemy id>:
+  plural: <plural name(str)>
+  damage:
+    min damage: <minimum damage(int)>
+    max damage: <maximum damage(int)>
+    critical chance: <critical hit chance(float)> # a percentage
+  health:
+    min spawning health: <minimum health(int)>
+    max spawning health: <maximum health(int)>
+  agility: <agility(float)>
+  inventory:
+  - <item id(str)>
+  description: <description(str)>
+```
+
 Full explanation of all attributes:
 
 * `plural` // The plural of the enemy name to show when your encounter multiple of this enemy
@@ -43,4 +61,4 @@ Full explanation of all attributes:
 * `description` // a small description of the enemy that is shown on the player diary.
   * `min spawning health` // the minimum amount of health this enemy can have when spawning
 
-For more battle fights statistics explanation, check the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page.
+_For more battle fights statistics explanation, check the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page._
