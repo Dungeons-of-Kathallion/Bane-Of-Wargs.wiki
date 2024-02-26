@@ -59,11 +59,11 @@ met npcs: <map points digit(list)> # if you want none, put "- None" in the list 
 * `current mount` // here you will put a mount UUID that exists in the `mounts` dict lower in the code. If you want none, put ' '.
 * `agility` // this is the agility stat of the player. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
 * `gold` // this is the starting gold of the player.
-* `held item` // this is the weapon the player is currently equipped with. If you want none, put ' '.
-* `held chestplate` // this is the chestplate the player is currently equipped with. If you want none, put ' '.
-* `held boots` // this is the boots the player is currently equipped with. If you want none, put ' '.
-* `held leggings` // this is the leggings the player is currently equipped with. If you want none, put ' '.
-* `held shield` // this is the shield the player is currently equipped with. If you want none, put ' '.
+* `held item` // this is the weapon the player is currently equipped with. If you want none, put `" "`.
+* `held chestplate` // this is the chestplate the player is currently equipped with. If you want none, put `" "`.
+* `held boots` // this is the boots the player is currently equipped with. If you want none, put `" "`.
+* `held leggings` // this is the leggings the player is currently equipped with. If you want none, put `" "`.
+* `held shield` // this is the shield the player is currently equipped with. If you want none, put `" "`.
 * `starting date` // the date where the player is supposed to be in when he begins its journey. Used to calculate the actual game date, with the [elapsed game days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) player stat.
 * `inventory slots` // this is the inventory slots the player have in total. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
 * `inventory remaining` // this is the inventory slots that remains for the player. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
