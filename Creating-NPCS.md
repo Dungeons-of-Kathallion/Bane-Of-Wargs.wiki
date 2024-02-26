@@ -6,7 +6,7 @@ NPCs definitions are located in the [`npcs.yaml`](https://github.com/Dungeons-of
 
 ## Extra Data
 
-In order to make the NPC display correctly on the player's diary, you'll need to create a `<npc_name>.txt` file where <npcname> is the id name of the NPC; in the `imgs/` directory of the plugin. In this file, you'll put the ascii art of that NPC with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+In order to make the NPC display correctly on the player's diary, you'll need to create a `<npc_id>.txt` file where <npc_id> is the id of the NPC; in the `imgs/` directory of the plugin. In this file, you'll put the ascii art of that NPC with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
 
 ## Explanation
 
@@ -37,19 +37,19 @@ Jerry The Junk Seller:
 
 When encountering this NPC, the defined dialog phrases will be displayed in a speech text effect, and after the player will be able to buy some [drinks](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) and [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) but not able to sell items.
 
-Here is the full definition:
+Here is the full syntax:
 
 ```html
 <npc id>:
-  name: <string>
-  cost value: <floating number>
-  speech: <list of strings>
-  sells:
-    drinks: <list of strings>
-    items: <list of strings>
-  buys
-    items: <list of strings>
-  descriptions: <string>
+  name: <displayed name(str)>
+  cost value: <cost value(float)>
+  speech: <strings to display(list)>
+  sells: # not required
+    drinks: <drinks id(list)>
+    items: <items id(list)>
+  buys # not required
+    items: <items id(list)>
+  descriptions: <a clear and concise description(str)>
 ```
 
 * `name` // here you'll enter the name of the NPC you want to be displayed.
