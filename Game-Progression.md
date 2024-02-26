@@ -56,6 +56,7 @@
 - [ ] Refactor the wiki so it's more themed
 - [ ] Add the possibility to make effects infinite
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
+- [ ] Add auto-completion to the main UI command input
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
