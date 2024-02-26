@@ -33,16 +33,16 @@ point<digit(int)>:
   map zone: <zone name(str)>
   blocked
   - <South | North | West | East(str)>
-  item:
+  item: # not required
   - <item id(str)>
-  key:
+  key: # not required
     remove key: <true | false(bool)>
     required keys:
     - <key item id(str)>
-  enemy: <enemies number(int)>
-  enemy type: <enemy type(str)>
-  dialog: <dialog id(str)>
-  npc:
+  enemy: <enemies number(int)> # not required
+  enemy type: <enemy type(str)> # not requied
+  dialog: <dialog id(str)> # not requied
+  npc: # not requied
   - <npc id(str)>
 ```
 
