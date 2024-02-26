@@ -26,24 +26,24 @@ x-1 W <     > E x+1
 ## Full Explanation
 Here is a full example of a map point definition:
 
-```yaml
-point<number>:
-  x: <x coordinates>
-  y: <y coordinates>
-  map zone: <zone name>
+```html
+point<digit(int)>:
+  x: <x coordinates(int)>
+  y: <y coordinates(int)>
+  map zone: <zone name(str)>
   blocked
-  - South | North | West | East
+  - <South | North | West | East(str)>
   item:
-  - None
+  - <item id(str)>
   key:
-    remove key: <true | false>
+    remove key: <true | false(bool)>
     required keys:
-    - None
-  enemy: 0
-  enemy type: <enemy type>
-  dialog: <dialog name>
+    - <key item id(str)>
+  enemy: <enemies number(int)>
+  enemy type: <enemy type(str)>
+  dialog: <dialog id(str)>
   npc:
-  - None
+  - <npc id(str)>
 ```
 
 Full explanation of all attributes:
