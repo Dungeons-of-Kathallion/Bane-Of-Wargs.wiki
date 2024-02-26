@@ -6,7 +6,7 @@ You can view your mount stats by using the `Y` key in-game. Since mounts are a c
 
 
 ## Extra Data
-In order to make the mount display correctly on the `Y` command menu, you'll need to create a `<mount_name>.txt` file where <mount_name> is the id name of the mount; in the `imgs/` directory of the plugin. In this file, you'll put the ascii art of that mount with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+In order to make the mount display correctly on the `Y` command menu, you'll need to create a `<mount_id>.txt` file where <mount_id> is the id id of the mount; in the `imgs/` directory of the plugin. In this file, you'll put the ascii art of that mount with, if you want, [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
 
 
 ## Explanation
@@ -35,6 +35,30 @@ Warg:
       agility addition: .025
       resistance addition: .015
   description: "Wargs are at first Yrch mounts but they can be tamed and then used to fight against Yrch. Wargs are fast and agile mounts."
+```
+
+And the full syntax:
+
+```html
+<mount id>:
+  name: <displayed name(str)>
+  plural: <displayed plural name(str)>
+  gold: <base cost(float)>
+  feed:
+    food: <items id(list)>
+    feed needs: <coefficient(int)>
+  stable:
+    required stable: <stable type(str)>
+    stable slot usage: <slot usage(int)> # this is deprecated
+  stats:
+    agility addition: <agility stat addition(float)>
+    resistance addition: <armor protection stat addition(float)>
+  levels:
+    max level: <maximum level(int)>
+    level stat additions:
+      agility addition: <agility stat addition per level(float)>
+      resistance addition: <armor protection stat per level(float)>
+  description: <a clear and concise description(str)>
 ```
 
 Full explanation of all attributes:
