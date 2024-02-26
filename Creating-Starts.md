@@ -8,64 +8,49 @@ _It's recommended to just copy the [vanilla start data](https://github.com/Dunge
 ## Full Explanation
 
 Here is the `start.yaml` file syntax.
-```yaml
-cheat: <digit>
-health: <digit>
-armor protection <num>
-current mount: <mount uuid> # if you want none, put ' '
-agility: <num>
-gold: <num>
-held item: <item name> # if you want none, put ' '
-held chestplate: <item name> # if you want none, put ' '
-held boots: <item name> # if you want none, put ' '
-held leggings: <item name> # if you want none, put ' '
-held shield: <item name> # if you want none, put ' '
-starting date: <month>-<day>-<year>
-inventory slots: <digit>
-inventory slots remaining: <digit>
-elapsed time seconds: <num>
-elapsed time game days: <num>
-attributes: <list> # if you want none, put "- None" in the list alone
-active missions: <list> # if you want none, put "[]" after the ":"
-done missions: <list> # if you want none, put "- None" in the list alone
-offered missions: <list> # if you want none, put "- None" in the list alone
-active effects: <dict> # here, you just an empty dict "{}" after the ":"
-orders: # if you want none, put "None: none" in the orders dict
-  <order uuid>:
-    paid gold: <num>
-    ordered weapon: <item name>
-    ordered day: <digit>
-    ordered blacksmith: <map zone name>
-    time needed: <digit>
-    has taken back order: <false | true>
-mounts: # if you want none, put "None: none" in the mounts dict
-  <mount uuid>:
-    deposited day: <digit>
-    is deposited: <false | true>
-    level: <num>
-    location: <pointx>
-    mount: <mount type>
-    name: <moun nick>
-    stats:
-      agility addition: <num>
-      resistance addition: <num>
+```html
+cheat: <number of cheat time(int)>
+health: <health(int)>
+armor protection <armor protection(float)>
+current mount: <mount uuid(str)> # if you want none, put ' '
+agility: <agility(float)>
+gold: <gold(float)>
+held item: <item name(str)> # if you want none, put ' '
+held chestplate: <item name(str)> # if you want none, put ' '
+held boots: <item name(str)> # if you want none, put ' '
+held leggings: <item name(str)> # if you want none, put ' '
+held shield: <item name(str)> # if you want none, put ' '
+starting date: <<month>-<day>-<year>(str)>
+inventory slots: <slots(int)>
+inventory slots remaining: <remaining slots(int)>
+elapsed time seconds: <elapsed time(float)>
+elapsed time game days: <elapsed time(float)>
+attributes: <attributes list(list)> # if you want none, put "- None" in the list alone
+active missions: <missions list(list)> # if you want none, put "[]" after the ":"
+done missions: <missions list(list)> # if you want none, put "- None" in the list alone
+offered missions: <missions list(list)> # if you want none, put "- None" in the list alone
+active effects: <effects(dict)> # here, you just an empty dict "{}" after the ":"
+orders: # here just put "None: none" in the orders dict
+  None: none
+mounts: # here just put "None: none" in the orders dict
+  None: none
 start dialog:
-  dialog: <dialog name>
+  dialog: <dialog name(str)>
   heard start dialog: <false | true>
-heard dialogs: <list> # if you want none, put "- None" in the list alone
-used keys: <list> # if you want none, put "- None" in the list alone
-visited zones: <list> # if you want none, put "- None" in the list alone
-met npcs names: <list> # if you want none, put "- None" in the list alone
-visited points: <list> # if you want none, put "- None" in the list alone
-enemies list: <list>  # if you want none, put "- None" in the list alone
-inventory: <list> # if you want none, put "- None" in the list alone
-max health: <digit>
-x: <digit>
-xp: <num>
-y: <digit>
-taken items: <list> # if you want none, put "- None" in the list alone
-defeated enemies: # if you want none, put "- None" in the list alone
-met npcs: # if you want none, put "- None" in the list alone
+heard dialogs: <dialogs(list)> # if you want none, put "- None" in the list alone
+used keys: <map points digit(list)> # if you want none, put "- None" in the list alone
+visited zones: <map zones name(list)> # if you want none, put "- None" in the list alone
+met npcs names: <npcs name(list)> # if you want none, put "- None" in the list alone
+visited points: <map points digit(list)> # if you want none, put "- None" in the list alone
+enemies list: <enemies id(list)>  # if you want none, put "- None" in the list alone
+inventory: <items(list)> # if you want none, put "- None" in the list alone
+max health: <max health(int)>
+x: <x coordinate(int)>
+xp: <experience points(float)>
+y: <y coordinate(int)>
+taken items: <map points digit(list)> # if you want none, put "- None" in the list alone
+defeated enemies: <map points digit(list)> # if you want none, put "- None" in the list alone
+met npcs: <map points digit(list)> # if you want none, put "- None" in the list alone
 ```
 
 * `cheat` // this is the number of time you eased the cheat code when died. After 3 times, the player will get it save reset.
