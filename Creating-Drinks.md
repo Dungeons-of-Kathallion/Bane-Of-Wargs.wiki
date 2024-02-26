@@ -1,8 +1,8 @@
 ## Introduction
 
-Drinks are consumables that you can buy in hostels only. Once you buy them, you automatically consume them. Drinks can only affect the player health by restoring it my a defined amount. The specified amount can only go up to 999, when it is 999, it will set the player health to its maximum health.
+Drinks are consumables that you can buy in hostels only. Once you buy them, you automatically consume them. Drinks can only affect the player health by restoring it to a defined amount. The specified amount can only go up to a value of `999`; which'll set the player health to its maximum health.
 
-Not that the price of drinks can vary depending on the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) attribute from where you bought it.
+Note that the price of drinks can vary depending on the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) attribute from where you bought it.
 
 ## Explanation
 
@@ -13,6 +13,15 @@ Purple Elixir:
   gold: 6.2
   healing level: 12
   description: "Purple Elixirs are expensive drinks but all great adventurers use them to get health back." 
+```
+
+And the syntax:
+
+```html
+<drink id>:
+  gold: <base cost(float)>
+  healing level: <health restoration(int)>
+  description: <a clear and concise description(str)>
 ```
 
 Full explanation of all attributes:
