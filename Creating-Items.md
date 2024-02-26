@@ -29,9 +29,9 @@ Note that you can find further information at the [Battle Fights Stats](https://
 As said sooner, items are classed in categories depending on their use, need or gameplay actions. Depending on the category, yaml data can be a lot different but, each item that are from any category have at least these following attributes in common:
 ```html
 <item id>:
-  type: <item category>
-  description: <a short description of the item>
-  gold: <the value in gold of the item>
+  type: <item category(str)>
+  description: <a short description of the item(str)>
+  gold: <the value in gold of the item(float)>
 ```
 
 There are currently 13 different categories of items in the game:
@@ -78,14 +78,14 @@ In the box, you'll put the ASCII art with [yaml data color codes](https://github
 There's two main type of weapons: generic weapons and upgrade-able weapons. Upgrade-able weapons often use a special yaml attribute called ['yaml anchors'](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors). We will go trough one by one every attributes that an weapon can have and should have.
 
 ```html
-display name: <string>
+display name: <name displayed(str)>
 ```
 This defines the visual in-game name of the weapon.
 
 ---
 
 ```html
-upgrade tier: <integer>
+upgrade tier: <tier(int)>
 ```
 This integer can go up to any number. You'll still need to have this key if your weapon is not upgrade-able, just leave it at 0.
 
@@ -99,7 +99,7 @@ This just tells the game it's a weapon.
 ---
 
 ```html
-damage: <integer>
+damage: <damage dealed(int)>
 ```
 This defines the maximum amount of damage this weapon can deal (without taking in count the critical hit stat). The formula using to calculate the random damage while in a battle is: 
 ```python
@@ -110,7 +110,7 @@ so the damage is randomized from 1 to the damage defined in the weapon dictionar
 ---
 
 ```html
-defend: <integer>
+defend: <defend stat(int)>
 ```
 This defines the maximum amount of health you can gain when defending in a fight. When defending in a fight, the player's health get added a certain amount of health, defined by this formula:
 ```python
@@ -120,7 +120,7 @@ defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_a
 ---
 
 ```html
-agility: <floating number>
+agility: <agility stat(float)>
 ```
 This is how many agility this item adds. You often see values around `.1` to `.2` for generic swords, `.04` for heavy weapons and `.35` for agile and light weapons. The agility defines how much well you can defend and how much well you can dodge an enemy attack or run away. Here is the used formulas:
 
@@ -143,30 +143,29 @@ if player["agility"] / round(random.uniform(1.10, 1.25), 2) > enemy_agility:
 ---
 
 ```html
-gold: <floating number>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-critical hit chance: <floating number>
+critical hit chance: <critical hit chance percentage(float)>
 ```
-This defines the chance of dealing a critical hit to your enemy. This is a value between 0 and 1, being a percentage.
+This defines the chance of dealing a critical hit to your enemy. This is a value between 0 and 1, making it a percentage.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description for the item. Will be displayed on the player's inventory management UI.
 
 ---
 
 ```html
-for this upgrade: <list of items>
-- item1
-- item2
+for this upgrade: <list of items ids(list)>
+- <item id(str)>
 [...]
 ```
 This is the list of the required items to upgrade up to the current weapon upgrade tier defined.
@@ -182,28 +181,28 @@ Armor pieces are items that are equipped to add protection stats, that lower the
 Like weapons, armor pieces are upgrade-able and they often use ['yaml templates'](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Templates). We'll go through every attributes armor pieces can have and should have.
 
 ```html
-display name: <string>
+display name: <name displayed(str)>
 ```
 The visual name of the item. Is displayed on the player's inventory management UI.
 
 ---
 
 ```html
-upgrade tier: <integer>
+upgrade tier: <tier(int)>
 ```
 This integer can go up to any number. You'll still need to have this key if your armor piece is not upgrade-able, just leave it at 0.
 
 ---
 
 ```html
-type: <Armor Piece: <Chestplate | Leggings | Boots | Shield>>
+type: <Armor Piece: <Chestplate | Leggings | Boots | Shield>(str)>
 ```
 This basically defines which equipment slot this armor piece will use.
 
 ---
 
 ```html
-armor protection: <floating number>
+armor protection: <protection stat(float)>
 ```
 This attributes lower the player's taken damage. Here is the formula used:
 
@@ -218,7 +217,7 @@ damage = random.randint(enemy_min_damage, enemy_max_damage) - player_defend * (
 ---
 
 ```html
-agility: <floating number>
+agility: <agility stat(float)>
 ```
 This is how many agility this item adds. You often see values around `.1` to `.2` for generic swords, `.04` for heavy weapons and `.35` for agile and light weapons. The agility defines how much well you can defend and how much well you can dodge an enemy attack or run away. Here is the used formulas:
 
@@ -241,16 +240,15 @@ if player["agility"] / round(random.uniform(1.10, 1.25), 2) > enemy_agility:
 ---
 
 ```html
-gold: <floating number>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-for this upgrade: <list of items>
-- item1
-- item2
+for this upgrade: <list of items ids(list)>
+- <item id(str)>
 [...]
 ```
 This is the list of the required items to upgrade up to the current weapon upgrade tier defined.
@@ -267,21 +265,7 @@ Tells the game this is a item part of the 'Consumable' category.
 ---
 
 ```html
-max bonus: <integer>
-```
-This is how much max health the player will gain after consuming the item, either from the player's inventory management UI or in a battle. This field is not required.
-
----
-
-```html
-healing level: <integer>
-```
-This defines how much health will be gained after consuming this item. Can go through negatives values (why not?) to 999. When set to 999, it will set the player's health to its max health value.
-
----
-
-```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
@@ -289,9 +273,9 @@ This is the price in gold of the item. Note that this price vary following the [
 
 ```html
 effects:
-  - effect <int>:
-    type: <effect type>
-    [...] # effect keys
+  - effect <digit in logical order starting from 0(int)>:
+    type: <effect type(str)>
+    [...] # specific effect keys
 ```
 
 This defines each effect this consumable will apply when consumed. Here, you'll define every effect in order with a `effect <int>` key where <int> can go from 0 to 120 and is in logical order. In this dictionary, you'll enter the type of the effect, and its keys/parameters. You can find every effect types at the [Effects Types](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Types) wiki page.
@@ -301,7 +285,7 @@ If you want this consumable to have no effect, put as a value `None` for the `ef
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the consumable. Is displayed on the player's inventory management UI.
 
@@ -315,9 +299,10 @@ First, like others items you'll create a new dictionary in the `item.yaml` file:
 
 ```html
 type: "Utility:
-key: <string of the text to enter to run the script>
-script name: <the name of the script we'll create later> # use '<name>.py'
-arguments: <the list of arguments that you want>
+key: <string of the text to enter to run the script(str)>
+script name: <the name of the script we'll create later(str)> # use '<name>.py'
+arguments:
+- <argument id(str)>
 ```
 Note: you can find the possible arguments at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables). Note that you can also import from your utility script a game's [source code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/source) class and then use its functions or static variables.
 
@@ -333,7 +318,7 @@ run(<arguments>)
 
 ### Example
 
-You can find an example of use case [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pull/30).
+You can find an example of use cases [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pull/30).
 
 ## Bags
 
@@ -347,21 +332,21 @@ This tells the game it's a bag item.
 ---
 
 ```html
-inventory slots: <integer>
+inventory slots: <slots(int)>
 ```
 This is how much inventory slots will be added when having this item in the inventory. Note that because of the game engine, the bag itself takes an inventory slot. So if a bag have a key `inventory slots` of a value of 6, it will actually only add 5 inventory slots, so keep that in mind.
 
 ---
 
 ```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the item. Is displayed on the player's inventory management UI.
 
@@ -377,28 +362,28 @@ This tells the game it's a food item
 ---
 
 ```html
-max bonus: <integer>
+max bonus: <max health addition(int)>
 ```
 This is how much max health the player will gain after eating the item, either from the player's inventory management UI or in a battle. This field is not required.
 
 ---
 
 ```html
-healing level: <integer>
+healing level: <health restoring(int)>
 ```
 This defines how much health will be gained after eating this item. Can go through negatives values (why not?) to 999. When set to 999, it will set the player's health to its max health value.
 
 ---
 
 ```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the food. Is displayed on the player's inventory management UI.
 
@@ -414,14 +399,14 @@ This tells the game it's a key item.
 ---
 
 ```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the key. Is displayed on the player's inventory management UI.
 
@@ -437,7 +422,7 @@ This tells the game it's a key item.
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the note. Is displayed on the player's inventory management UI.
 
@@ -453,14 +438,14 @@ This tells the game it's a metal item.
 ---
 
 ```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the metal. Is displayed on the player's inventory management UI.
 
@@ -476,14 +461,14 @@ This tells the game it's a primary material item.
 ---
 
 ```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the primary material. Is displayed on the player's inventory management UI.
 
@@ -499,13 +484,13 @@ This tells the game it's a primary misc item.
 ---
 
 ```html
-gold: <integer>
+gold: <base cost(float)>
 ```
 This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
 ```html
-description: <string>
+description: <a clear and concise description(str)>
 ```
 A clear and concise description of the misc item. Is displayed on the player's inventory management UI.
