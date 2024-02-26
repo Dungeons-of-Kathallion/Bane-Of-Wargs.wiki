@@ -28,7 +28,7 @@ Note that you can find further information at the [Battle Fights Stats](https://
 
 As said sooner, items are classed in categories depending on their use, need or gameplay actions. Depending on the category, yaml data can be a lot different but, each item that are from any category have at least these following attributes in common:
 ```html
-<item name>:
+<item id>:
   type: <item category>
   description: <a short description of the item>
   gold: <the value in gold of the item>
@@ -367,7 +367,7 @@ A clear and concise description of the item. Is displayed on the player's invent
 
 ## Foods
 
-Foods items are crucial to the player, restoring his health for a small cost, compared to [consumables](#consumables). Foods items have basically the same attributes as [consumables](#consumables), the only difference being is that foods item are not named 'consumables'. Here are all the attributes a food item can have and should have:
+Foods items are crucial to the player, restoring his health for a small cost, compared to [consumables](#consumables). Foods items have basically the same attributes as [consumables](#consumables), the only difference being is that foods item are not named 'consumables' and that're no effects applied when consuming food items. Here are all the attributes a food item can have and should have:
 
 ```html
 type: "Food"
