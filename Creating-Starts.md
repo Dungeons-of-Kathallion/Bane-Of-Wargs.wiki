@@ -35,12 +35,12 @@ orders: # here just put "None: none" in the orders dict
 mounts: # here just put "None: none" in the orders dict
   None: none
 start dialog:
-  dialog: <dialog name(str)>
+  dialog: <dialog id(str)>
   heard start dialog: <false | true(bool)>
 heard dialogs: <dialogs(list)> # if you want none, put "- None" in the list alone
 used keys: <map points digit(list)> # if you want none, put "- None" in the list alone
-visited zones: <map zones name(list)> # if you want none, put "- None" in the list alone
-met npcs names: <npcs name(list)> # if you want none, put "- None" in the list alone
+visited zones: <map zones id(list)> # if you want none, put "- None" in the list alone
+met npcs names: <npcs id(list)> # if you want none, put "- None" in the list alone
 visited points: <map points digit(list)> # if you want none, put "- None" in the list alone
 enemies list: <enemies id(list)>  # if you want none, put "- None" in the list alone
 inventory: <items(list)> # if you want none, put "- None" in the list alone
@@ -98,10 +98,10 @@ met npcs: <map points digit(list)> # if you want none, put "- None" in the list 
   * `heard start dialog` // this is to check if the start dialog has already been shown. You'll enter either `true` or `false`.
 * `heard dialogs` // this is the list of location that the player has heard dialogs on. If you want none, put "- None" in the list alone.
 * `used keys` // this is the list of location that the player has used keys on. If you want none, put "- None" in the list alone.
-* `visited zones` // this is the list of map zone names that player has visited during his journey. If you want none, put "- None" in the list alone.
-* `met npcs names` // this is the list of npcs names that the player has encountered during his journey. If you want none, put "- None" in the list alone.
+* `visited zones` // this is the list of map zone that player has visited during his journey. If you want none, put "- None" in the list alone.
+* `met npcs names` // this is the list of npcs that the player has encountered during his journey. If you want none, put "- None" in the list alone.
 * `visited points` // this is the list of points the player has been on. If you want none, put "- None" in the list alone.
-* `enemies list` // this is the list of enemies names the player has fought during his journey. If you want none, put "- None" in the list alone.
+* `enemies list` // this is the list of enemies the player has fought during his journey. If you want none, put "- None" in the list alone.
 * `inventory` // this is the list of all player's items. If you want none, put "- None" in the list alone.
 * `max health` // this is the max health of the player.
 * `x` // this is the `x` coordinates of the player.
