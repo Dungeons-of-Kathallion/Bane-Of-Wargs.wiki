@@ -59,4 +59,4 @@
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
-- [ ] ~Add auto-completion to the main UI command input~
+- [x] ~Add auto-completion to the main UI command input~
