@@ -75,38 +75,38 @@ Test Mission:
 And so on. Missions can become very complex and you'll see on the game vanilla data that dialogs and missions work together and are dependent to each others in the plot. Here's a full definition of a mission.
 
 ```html
-<name>:
-  name: <real name>
-  description: <description>
-  stopovers: <stopover points list>
-  source: <source point>
-  destination: <destination point>
-  invisible: <true | false>
-  to <offer | complete | fail>
-    player attributes: <list of custom attributes>
-    visited locations: <list of map points>
-    known enemies: <list of enemies>
-    known zones: <list of zones>
-    known npcs: <list of npcs>
-    has items: <list of items>
-  on <offer | complete | fail>
-    dialog: <dialog to display>
-    payment: <gold payment>
-    fine: <gold fine>
-    exp addition: <experience addition>
-  enemies:
-    <enemy 1>:
-      enemy number: <number of enemies>
-      enemy category: <the category of enemies to be spawned>
-      location: <map point where it spawns>
-      dialog: <dialog to be displayed on death>
-      to <spawn | despawn>:
-        player attributes: <list of custom attributes>
-        visited locations: <list of map points>
-        known enemies: <list of enemies>
-        known zones: <list of zones>
-        known npcs: <list of npcs>
-        has items: <list of items>
+<mission id>:
+  name: <displayed name(str)>
+  description: <a clear and concise description(str)>
+  stopovers: <stopover map points digit(list)> # not required
+  source: <source map point digit(int)>
+  destination: <destination map point digit(int)>
+  invisible: <true | false(bool)>
+  to <offer | complete | fail>: # not required
+    player attributes: <custom attributes(list)>
+    visited locations: <map points digit(list)>
+    known enemies: <enemies id(list)>
+    known zones: <map zones id(list)>
+    known npcs: <npcs id(list)>
+    has items: <items id(list)>
+  on <offer | complete | fail>: # not required
+    dialog: <dialog id(str)>
+    payment: <gold addition(float)>
+    fine: <gold removal(float)>
+    exp addition: <experience addition(float)>
+  enemies: # not required
+    <mission enemy id>:
+      enemy number: <enemies count(int)>
+      enemy category: <enemy category(str)>
+      location: <map point digit(int)>
+      dialog: <dialog id(str)> # display this dialog on enemy death
+      to <spawn | despawn>: # not required
+        player attributes: <custom attributes(list)>
+        visited locations: <map points digit(list)>
+        known enemies: <enemies id(list)>
+        known zones: <map zones id(list)>
+        known npcs: <npcs id(list)>
+        has items: <items id(list)>
 ```
 
 ## Text Replacements
@@ -127,19 +127,19 @@ $stopovers | the stopover locations of the mission
 The mission must be unique. Each missions have an identifier and no mission should have the same. While offering missions or loading mission events, missions are stored in alphabetical order (more specifically, ASCII lexical ordering), meaning that missions events that have the same location for an event will be triggered by alphabetical order.
 
 ```html
-name: <name>
+name: <displayed name(str)>
 ```
 While missions id must be unique, the name (displayed name) of the mission can be the same for as many mission as you want. It can be useful if for example you want that two missions have the same name so they look like to be the same (in the plot) but they aren't the same technically (in the game data).
 
 ```html
-description: <description>
+description: <a clear and concise description(str)>
 ```
 This is a short description of the mission that can contain [text replacements](#text-replacements). It is displayed when the player look for tasks in his diary.
 
 ```html
 stopovers:
-- <map point>
-- <another map point>
+- <map point digit(int)>
+- <another map point digit(int)>
 ...
 ```
 This attributes lists all locations that the player has to go to be able to complete the mission if he completed all other conditions. You will list map points using a single integer, which is the map point number. So it will look like this:
@@ -151,17 +151,17 @@ stopovers:
 With a definition like this, the player will have to go to map points `point8` and `point2` before completing the mission.
 
 ```html
-source: <map point>
+source: <map point digit(int)>
 ```
 This is the map point where the player has to be to offer the mission if the the player has all other required conditions. Where `<map point>` is the $ in `point$`.
 
 ```html
-destination: <map point>
+destination: <map point digit(int)>
 ```
 This is the map point where the player has to be to complete the mission if the the player has all other required conditions. Where `<map point>` is the $ in `point$`.
 
 ```html
-invisible: <true | false>
+invisible: <true | false(bool)>
 ```
 This determine whether the mission get displayed on the player's diary or not. Useful for missions that are not tasks but here to activate events or spawn enemies at specific conditions.
 
@@ -184,48 +184,48 @@ Conditions can be checked at several times during a mission: when the mission is
 Mission enemies are enemies that are spawned by a mission at a specific condition.
 
 ```html
-<enemy mission id>
-  enemy number: <number of enemies>
-  enemy category: <the category of enemies to be spawned>
-  location: <map point where it spawns>
-  dialog: <dialog to be displayed on death>
-  to <spawn | despawn>:
-    player attributes: <list of custom attributes>
-    visited locations: <list of map points>
-    known enemies: <list of enemies>
-    known zones: <list of zones>
-    known npcs: <list of npcs>
-    has items: <list of items>
+<mission enemy id>:
+  enemy number: <enemies count(int)>
+  enemy category: <enemy category(str)>
+  location: <map point digit(int)>
+  dialog: <dialog id(str)> # display this dialog on enemy death
+  to <spawn | despawn>: # not required
+    player attributes: <custom attributes(list)>
+    visited locations: <map points digit(list)>
+    known enemies: <enemies id(list)>
+    known zones: <map zones id(list)>
+    known npcs: <npcs id(list)>
+    has items: <items id(list)>
 ```
 
 ```html
-enemy number: <number of enemies>
+enemy number: <enemies number(int)>
 ```
 This is how many enemies the player will have to fight. It must be an integer.
 
 ```html
-enemy category: <enemy category>
+enemy category: <enemy category(str)>
 ```
 This is which [enemy category](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) that will be used to choose a random enemy from that category.
 
 ```html
-location: <map point>
+location: <map point digit(int)>
 ```
 This is the map point number where the mission enemy will be spawned if spawn conditions are all good.
 
 ```html
-dialog: <dialog name>
+dialog: <dialog id(str)>
 ```
-This is the name of the dialog that will be triggered and displayed when defeating the mission enemy.
+This is the id of the dialog that will be triggered and displayed when defeating the mission enemy.
 
 ```html
-to <spawm | despawn>:
-  player attributes: <player custom attributes>
-  visited locations: <player visited map points>
-  known enemies: <player known enemies>
-  known zones: <player known map zones>
-  known npcs: <player known npcs>
-  has items: <player owned items>
+to <spawn | despawn>: # not required
+  player attributes: <custom attributes(list)>
+  visited locations: <map points digit(list)>
+  known enemies: <enemies id(list)>
+  known zones: <map zones id(list)>
+  known npcs: <npcs id(list)>
+  has items: <items id(list)>
 ```
 All the attributes that are required to make that mission enemy spawn or despawn. Check the [Conditions](#conditions) heading for conditions explanation.
 
@@ -234,11 +234,11 @@ All the attributes that are required to make that mission enemy spawn or despawn
 A mission can also specify what happens at various key parts of the mission:
 
 ```html
-on <offer | complete | fail>
-  dialog: <dialog name>
-  payment: <payment gold>
-  fine: <fine gold>
-  exp addition: <experience addition>
+on <offer | complete | fail>: # not required
+  dialog: <dialog id(str)>
+  payment: <gold addition(float)>
+  fine: <gold removal(float)>
+  exp addition: <experience addition(float)>
 ```
 
 There are 3 different events that can trigger a response of some sort:
@@ -249,22 +249,22 @@ There are 3 different events that can trigger a response of some sort:
 Some of the events below usually only make sense for certain triggers. In particular, dialogs and payment can be shown when a mission is offered, but not in response to it being failed.
 
 ```html
-dialog: <dialog name>
+dialog: <dialog id(str)>
 ```
 The dialog to be displayed and triggered when the trigger is activated. Note that the `to display` checks of this dialog won't be run.
 
 ```html
-payment: <payment gold>
+payment: <gold addition(float)>
 ```
 This is how many gold will be added to the player when it gets triggered.
 
 
 ```html
-fine: <fine gold>
+fine: <gold removal(float)>
 ```
 This is how many gold will be removed from the player when it gets triggered.
 
 ```html
-exp addition: <experience addition>
+exp addition: <experience addition (float)>
 ```
 This is how many experience will be added to the player when it gets triggered.
