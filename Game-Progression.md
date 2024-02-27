@@ -30,7 +30,7 @@
 - [x] Add more possible effects to consumables
 - [x] Create an `item_handling.py` class to handle items usage
 - [x] Modify the map script to make it ask how many map points should be displayed
-- [ ] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`)
+- [x] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`)
 - [x] Make requirements.txt install when running game if preference `auto update` is set to true
 
 ## Smaller long-term goals
