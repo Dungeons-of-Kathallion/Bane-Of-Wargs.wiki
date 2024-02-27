@@ -82,7 +82,7 @@ consumable test:
         coefficient: <float> # not required
 ```
 
-* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. Set as a value '999' to make it infinite.
 * protection change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the player's global armor protection. Use values under 1 to decrease the armor protection. EX: a value of `.5` will divide the armor protection by 2; a value of `1.4` will multiply the armor protection by 140%. This field isn't required.
 
@@ -104,7 +104,7 @@ consumable test:
         critical hit chance coefficient: <float> # not required
 ```
 
-* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. Set as a value '999' to make it infinite.
 * strength change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `damage coefficient` // here you'll enter the coefficient that'll be applied to the player's global damage. Use values under 1 to decrease the damage. EX: a value of `.5` will divide the damage by 2; a value of `1.4` will multiply the damage by 140%. This field isn't required.
   * `critical hit chance coefficient` // here you'll enter the coefficient that'll be applied to the player's critical hit chance. Use values under 1 to decrease the critical hit chance. EX: a value of `.5` will divide the critical hit chance by 2; a value of `1.4` will multiply the critical hit chance by 140%. This field isn't required.
@@ -127,7 +127,7 @@ consumable test:
         coefficient: <float> # not required
 ```
 
-* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. Set as a value '999' to make it infinite.
 * agility change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the player's agility. Use values under 1 to decrease the agility. EX: a value of `.5` will divide the agility by 2; a value of `1.4` will multiply the agility by 140%. This field isn't required.
 
@@ -149,7 +149,7 @@ consumable test:
         coefficient: <float> # not required
 ```
 
-* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass.
+* `effect time` // here you'll enter how many time in game days you want to de be required for this effect to pass. Set as a value '999' to make it infinite.
 * time change // the dictionary that defines the actions of the effect. Set as a value `None` to have no effects.
   * `coefficient` // here you'll enter the coefficient that'll be applied to the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). Use values under 1 to decrease the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days). EX: a value of `.5` will divide the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 2; a value of `1.4` will multiply the [game day coefficient](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days) by 140%. This field isn't required.
 
