@@ -52,7 +52,7 @@
 - [x] Optimize map item script rendering
 - [x] Add a new workflow to check every yaml data with schemas
 - [x] Optimize player loop stats computing
-- [ ] Add the `generic_text_replacements` variable to the [re-usable game variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
+- [x] Add the `generic_text_replacements` variable to the [re-usable game variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 - [x] Refactor the wiki so it's more themed
 - [ ] Add the possibility to make effects infinite
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
