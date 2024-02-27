@@ -95,6 +95,10 @@ Firs thing you need to know about this command, is that while the map item is pr
 
 To use that command, you'll need need to have a `Map` item. When executing this command, it will print a map with all map points in the game data. The player's current map point is represented by a `¶` character, any other map points by a small representative character, depending on the map zone. You can find every possible character at the [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters) wiki page.
 
+## (P) Pause
+
+This command simply pause the game by stopping the game day calculation process.
+
 ## (Q) Quit
 
 This command simply close the game and export and backup your game to a save.
