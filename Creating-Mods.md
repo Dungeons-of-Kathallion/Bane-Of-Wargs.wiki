@@ -55,3 +55,4 @@ You will find information about every of these files in the following wiki pages
 * [Game Re-Usable Variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 * [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters)
 * [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days)
+* [Effects Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Handling)
