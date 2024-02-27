@@ -56,7 +56,7 @@
 - [x] Refactor the wiki so it's more themed
 - [x] Add the possibility to make effects infinite
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
-- [ ] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`
+- [ ] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`)
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
