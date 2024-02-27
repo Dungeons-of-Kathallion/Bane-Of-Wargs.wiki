@@ -32,7 +32,7 @@ point<digit(int)>:
   y: <y coordinates(int)>
   map zone: <zone name(str)>
   blocked
-  - <South | North | West | East(str)>
+  - <South | North | West | East | North-East | North-West | South-East | South-West(str)>
   item: # not required
   - <item id(str)>
   key: # not required
