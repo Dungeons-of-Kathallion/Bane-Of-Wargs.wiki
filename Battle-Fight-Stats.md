@@ -34,7 +34,7 @@ So as you'd have guessed, the damage stats comes with 2 formulas: one for enemie
 
 ### Player Formula
 
-You can find this formula at `l.457,`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py).
+You can find this formula at `l.441,`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L441).
 
 ```python
 player_damage = random.randint(1, int(item[player["held item"]]["damage"]))
@@ -44,7 +44,7 @@ Pretty straightforward formula, as you can see.
 
 ### Enemy Formula
 
-You can find this formula at `l.522,`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py).
+You can find this formula at `l.520,`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L520).
 
 ```python
 damage = random.randint(
@@ -81,7 +81,7 @@ if player["agility"] / round(random.uniform(1.10, 1.25), 2) > enemy_agility:
     fighting = False
 ```
 
-You can find this formula at `l.273`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). So, this formula will output a `True` boolean value if the player's current agility, split by a random floating number between 1.10 and 1.12 is greater than the enemy agility stats.
+You can find this formula at `l.279`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L279). So, this formula will output a `True` boolean value if the player's current agility, split by a random floating number between 1.10 and 1.12 is greater than the enemy agility stats.
 
 ---
 
@@ -93,7 +93,7 @@ if round(random.uniform(.30, player_agility), 2) > enemy_agility / 1.15:
     print("You dodged your enemy attack!")
 ```
 
-You can find this formula at `l.519`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). This formula will output a `True` boolean value if the random generated number from .30 to the player's current agility stats is greater than the enemy's agility split by 1.15 .
+You can find this formula at `l.532`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L532). This formula will output a `True` boolean value if the random generated number from .30 to the player's current agility stats is greater than the enemy's agility split by 1.15 .
 
 This formula also exists in a second way, but for the enemy (determine if the enemy can dodge your attack:
 
@@ -104,7 +104,7 @@ if round(random.uniform(.30, enemy_agility), 2) > player_agility / 1.15:
     print("Your enemy dodged your attack!")
 ```
 
-You can find this formula at `l.435`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). This formula will output a `True` boolean value if the random generated number from .30 to the enemy's current agility stats is greater than the player's agility split by 1.15 .
+You can find this formula at `l.434`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L434). This formula will output a `True` boolean value if the random generated number from .30 to the enemy's current agility stats is greater than the player's agility split by 1.15 .
 
 ---
 
@@ -114,7 +114,7 @@ The third act of the agility stats is this next formula, defining how much the [
 defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_agility
 ```
 
-You can find this formula at `l.452`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). So, in this formula, the player's agility stats will multiply the base defense health regeneration.
+You can find this formula at `l.451`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L451). So, in this formula, the player's agility stats will multiply the base defense health regeneration.
 
 ## Armor Protection Formula
 
@@ -128,7 +128,7 @@ damage = random.randint(
 )
 ```
 
-You can find this formula at `l.507`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py). As you can see, the armor protection is here to decrease, with the defend stats the damage taken by the player. To illustrate the act of the armor protection stats, here is a graph:
+You can find this formula at `l.520`[`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py#L520). As you can see, the armor protection is here to decrease, with the defend stats the damage taken by the player. To illustrate the act of the armor protection stats, here is a graph:
 
 ![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/c587ead2-ee4d-4b81-a1f9-65a8a3c929ea)
 
