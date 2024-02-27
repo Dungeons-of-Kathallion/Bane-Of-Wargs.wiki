@@ -4,6 +4,8 @@ When creating a [consumable](https://github.com/Dungeons-of-Kathallion/Bane-Of-W
 
 Check the [Creating Items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#consumables) wiki page before reading this one.
 
+_Note that you'll find further and more developed information about effects types at the [Effects Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Handling) wiki page._
+
 ## Index
 * [Effects Types](#effects-types)
   * [Healing](#healing)
