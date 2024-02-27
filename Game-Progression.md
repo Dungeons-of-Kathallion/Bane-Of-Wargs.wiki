@@ -26,10 +26,12 @@
 - [x] Add 'K' main command to save the game only
 - [x] Add the ability for map zones to define which enemy type to spawn at night
 - [x] Remove map printing time from the elapsed day
-- [x] Fix metal (metalXtime) display bugs
+- [x] Fix metal (metal<X><number>) display bugs
 - [x] Add more possible effects to consumables
 - [x] Create an `item_handling.py` class to handle items usage
 - [x] Modify the map script to make it ask how many map points should be displayed
+- [ ] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`)
+- [ ] Make requirements.txt install when running game if preference `auto update` is set to true
 
 ## Smaller long-term goals
 - [ ] Update gameplay shots once v0.0.1 goals are all done
@@ -56,7 +58,6 @@
 - [x] Refactor the wiki so it's more themed
 - [x] Add the possibility to make effects infinite
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
-- [ ] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`)
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
