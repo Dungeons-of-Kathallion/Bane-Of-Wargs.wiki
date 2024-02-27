@@ -54,7 +54,7 @@
 - [x] Optimize player loop stats computing
 - [x] Add the `generic_text_replacements` variable to the [re-usable game variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 - [x] Refactor the wiki so it's more themed
-- [ ] Add the possibility to make effects infinite
+- [x] Add the possibility to make effects infinite
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
 - [ ] Make possible going both x and y coordinates when moving (for example NW command that does `x, y = x - 1, y + 1`
 
