@@ -44,19 +44,19 @@ If possible, this will move you one time to the east from your current coordinat
 
 If possible, this will move you one time to the west from your current coordinates. When moving westward you're going one time lower on the x coordinates: `x, y = x - 1, y`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
 
-## (NE) North
+## (NE) North-East
 
 If possible, this will move you one time to the north and one time to the east from your current coordinates. When moving north-eastward you're going one time upper on the y coordinates and one time upper on the x coordinates: `x, y = x + 1, y + 1`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
 
-## (NW) North
+## (NW) North-West
 
 If possible, this will move you one time to the north and one time to the west from your current coordinates. When moving north-westward you're going one time upper on the y coordinates and one time lower on the x coordinates: `x, y = x - 1, y + 1`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
 
-## (SE) North
+## (SE) South-East
 
 If possible, this will move you one time to the south and one time to the east from your current coordinates. When moving south-eastward you're going one time lower on the y coordinates and one time upper on the x coordinates: `x, y = x + 1, y - 1`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
 
-## (SW) North
+## (SW) South-West
 
 If possible, this will move you one time to the south and one time to the west from your current coordinates. When moving south-westward you're going one time lower on the y coordinates and one time lower on the x coordinates: `x, y = x - 1, y - 1`. Note that sometimes you'll need one or multiple [keys](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#keys) to enter a location; keys are generic items that are used to unlock new places.
 
