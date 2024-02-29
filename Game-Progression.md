@@ -59,7 +59,7 @@
 - [x] Add the possibility to make effects infinite
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
 - [ ] Make the zone `location` key calculate itself
-- [ ] Update the `CONTRIBUTING.md` document to add a new part about code style
+- [x] Update the `CONTRIBUTING.md` document to add a new part about code style
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
