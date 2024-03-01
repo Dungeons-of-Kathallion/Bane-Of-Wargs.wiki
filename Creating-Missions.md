@@ -82,6 +82,7 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
   source: <source map point digit(int)>
   destination: <destination map point digit(int)>
   invisible: <true | false(bool)>
+  force accept: <true | false(bool)>
   to <offer | complete | fail>: # not required
     player attributes: <custom attributes(list)>
     visited locations: <map points digit(list)>
@@ -164,6 +165,11 @@ This is the map point where the player has to be to complete the mission if the 
 invisible: <true | false(bool)>
 ```
 This determine whether the mission get displayed on the player's diary or not. Useful for missions that are not tasks but here to activate events or spawn enemies at specific conditions.
+
+```html
+force accept: <true | false(bool)>
+```
+This make so that the player won't have the choice to accept this mission or not when offered.
 
 # Conditions
 
