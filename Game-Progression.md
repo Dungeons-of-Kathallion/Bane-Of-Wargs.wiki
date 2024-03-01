@@ -57,7 +57,7 @@
 - [x] Add the `generic_text_replacements` variable to the [re-usable game variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 - [x] Refactor the wiki so it's more themed
 - [x] Add the possibility to make effects infinite
-- [x] Create documentation about active effects player data dicts and how they work in the game engine
+- [ ] Create documentation about active effects player data dicts and how they work in the game engine
 - [x] Make the zone `location` key calculate itself
 - [x] Update the `CONTRIBUTING.md` document to add a new part about code style
 - [x] Update `Check Updates` menu option
