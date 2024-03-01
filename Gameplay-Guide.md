@@ -105,7 +105,7 @@ This command simply close the game and export and backup your game to a save.
 
 ## (K) Backup
 
-This command simply save your player data and preferences without closing the game.
+This command simply save your player data and preferences without closing the game. This also makes so that if you die, your save will be reset to the backup data.
 
 ## Utilities Items Commands
 
