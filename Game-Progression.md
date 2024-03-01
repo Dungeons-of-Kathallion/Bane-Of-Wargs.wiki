@@ -60,7 +60,8 @@
 - [ ] Create documentation about active effects player data dicts and how they work in the game engine
 - [x] Make the zone `location` key calculate itself
 - [x] Update the `CONTRIBUTING.md` document to add a new part about code style
-- [ ] Update `Check Updates` menu option
+- [x] Update `Check Updates` menu option
+- [ ] Upgrade the game data update process
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
