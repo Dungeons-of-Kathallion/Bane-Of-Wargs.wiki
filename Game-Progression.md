@@ -62,6 +62,7 @@
 - [x] Update the `CONTRIBUTING.md` document to add a new part about code style
 - [x] Update `Check Updates` menu option
 - [x] Upgrade the game data update process
+- [ ] Create a new class to handle basic functions to print stuff or ask input
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
