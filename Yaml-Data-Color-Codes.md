@@ -22,6 +22,7 @@ These special text code all begin with a `$` character, followed by a color name
 | `$WHITE`     | \033[0;37m                     |
 | `$BLACK`     | \033[0;30m                     |
 | `$BROWN`     | \033[38;2;244;164;96m          |
+| `$DARK_BROWN` | \033[38;2;139;69;19m          |
 | `$GRAY`      | \033[1;30m                     |
 | `$LIGHT_GRAY`| \033[38;2;192;192;192m         |
 
