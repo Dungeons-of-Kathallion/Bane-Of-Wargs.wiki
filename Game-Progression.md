@@ -63,6 +63,7 @@
 - [x] Update `Check Updates` menu option
 - [x] Upgrade the game data update process
 - [ ] Create a new class to handle basic functions to print stuff or ask input
+- [ ] Extreme specific checks for every data type
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
