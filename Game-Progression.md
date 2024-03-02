@@ -6,7 +6,7 @@
 - [x] Complete forges functionalities
 - [x] Complete hostel functionalities
 - [x] Complete plot functionalities
-- [ ] Complete church & exp functionalities
+- [x] Complete church & exp functionalities
 - [ ] Complete castles functionalities
 - [x] Add keys functionalities
 - [x] Add every raw materials
