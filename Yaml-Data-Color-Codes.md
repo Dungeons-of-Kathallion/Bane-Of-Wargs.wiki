@@ -13,7 +13,7 @@ These special text code all begin with a `$` character, followed by a color name
 |--------------|--------------------------------|
 | `$RED`       | \033[0;31m                     |
 | `$GREEN`     | \033[0;32m                     |
-| `$YELLOW`    | \033[0;33m                     |
+| `$YELLOW`    | \033[38;2;255;255;0m           |
 | `$ORANGE`    | \033[38;2;255;128;0m           |
 | `$BLUE`      | \033[0;34m                     |
 | `$PURPLE`    | \033[0;34m                     |
@@ -25,6 +25,7 @@ These special text code all begin with a `$` character, followed by a color name
 | `$DARK_BROWN` | \033[38;2;139;69;19m          |
 | `$GRAY`      | \033[1;30m                     |
 | `$LIGHT_GRAY`| \033[38;2;192;192;192m         |
+| `$KHAKI`     | \033[38;2;240;230;140m         |
 
 ## Testing
 
