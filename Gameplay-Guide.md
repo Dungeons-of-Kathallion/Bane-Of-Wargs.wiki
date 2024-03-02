@@ -82,8 +82,9 @@ This command lets you interact with the current zone you're in. Only the followi
 2. stable
 3. blacksmith
 4. forge
+5. church
 
-This commands lets you buy, sell items or drinks, but it also lets you train or deposit mounts in the case of the stable and sleep in the case of the hostel.
+This commands lets you buy, sell items or drinks, but it also lets you train or deposit mounts in the case of the stable and sleep in the case of the hostel. In the case of the church, it also lets you get some rest and restore some hp, or donate money to gain experience or exchange experience against max health points.
 
 ## (Y) Mounts
 
@@ -169,6 +170,6 @@ Your inventory has limited space. Each item takes 1 inventory slot, not less, no
 
 ## EXP (Experience)
 
-Also known as xp or experience, the EXP is a non-significant value that get higher and higher during your journey. You gain EXP from combats and other various stuff. It has currently no use case in the vanilla data, but in plugins it might by used to trade hearts.
+Also known as xp or experience, the EXP is a non-significant value that get higher and higher during your journey. You gain EXP from combats and other various stuff. You can alternatively gain EXP from donating to a church. The main use of the experience (for now), is to exchange it against max health points, in churches.
 
 # Traveling
