@@ -86,6 +86,12 @@ Here is the full syntax of a dialog definition:
       known enemies: <enemies id(list)>
       known npcs: <npcs id(list)>
     use drink: <drinks id(list)>
+    run scripts:
+      - script 0:
+        arguments: <arguments(list)>
+        script name: <script in scripts/ dir(str)>
+      - script 1:
+      [...]
 ```
 
 ### Full explanation of all attributes
@@ -119,6 +125,10 @@ Here is the full syntax of a dialog definition:
     * `known enemies` // Here you will list all enemies to be removed from the player diary.
     * `known npcs` // Here you will list all npcs to be removed from the player diary.
   * `use drink` // Here you will list all drinks the player will consume. It does the same action that when you buy a drink at an hostel or an npc.
+  * run scripts // here you'll enter the list of dictionaries that'll be used to run custom scripts, which are located in the `script/` directory
+    * script <digit> // digit can go from 1 to 120.
+      * `arguments` // here you'll enter the list of arguments, which are [game re-usable variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
+      * `script name` // the name of the script file, which's in the `script/` directory
 
 ### Full explanation of conversations
 
