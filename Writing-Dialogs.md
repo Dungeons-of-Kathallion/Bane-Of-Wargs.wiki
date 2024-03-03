@@ -126,7 +126,7 @@ Here is the full syntax of a dialog definition:
     * `known npcs` // Here you will list all npcs to be removed from the player diary.
   * `use drink` // Here you will list all drinks the player will consume. It does the same action that when you buy a drink at an hostel or an npc.
   * run scripts // here you'll enter the list of dictionaries that'll be used to run custom scripts, which are located in the `script/` directory
-    * script <digit> // digit can go from 1 to 120.
+    * `script <digit>` // digit can go from 1 to 120.
       * `arguments` // here you'll enter the list of arguments, which are [game re-usable variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
       * `script name` // the name of the script file, which's in the `script/` directory
 
