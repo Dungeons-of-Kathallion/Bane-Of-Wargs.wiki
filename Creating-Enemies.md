@@ -61,4 +61,4 @@ Full explanation of all attributes:
 * `description` // a small description of the enemy that is shown on the player diary.
   * `min spawning health` // the minimum amount of health this enemy can have when spawning
 
-_For more battle fights statistics explanation, check the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page._
+_For more battle fights statistics explanation, check the [Battle Fights Stats](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats) wiki page. Note that enemies dealt damage can vary a bit, depending on the game elapsed time in game; check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#combat) combat header to know more about it. _
