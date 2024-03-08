@@ -14,19 +14,20 @@ If you're in any linux distro, it should open with [`nano`](https://www.nano-edi
 ## Preferences
 Here is how to game [`preferences.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/preferences.yaml) configuration should look:
 
-```yaml
+```html
 latest preset:
-  plugin: <plugin name | none>
-  save: <save name>
-  type: <vanilla | plugin>
-speed up: <false | true>
-theme: <fade theme>
-title style: <digit (x<2 and x>3)
-auto update: <true | false>
+  plugin: <plugin name | none(str)>
+  save: <save name(str)>
+  type: <vanilla | plugin(str)>
+speed up: <false | true(bool)>
+theme: <fade theme(str)>
+title style: <digit(0<int<3)>
+auto update: <true | false(bool)>
+logging level: <level(0<int<4)>
 game data download:
-  branch: <commit | branch name | tag name>
-  org: <github account/organization name>
-  repository: <repository name>
+  branch: <commit | branch name | tag name(str)>
+  org: <github account/organization name(str)>
+  repository: <repository name(str)>
 ```
 
 * The `latest preset` dictionary should not be modified. It is automatically updated every time you launch the game. But if you're wondering how it works:
@@ -37,6 +38,7 @@ game data download:
 * `theme` // It's which [fade](https://pypi.org/project/fade/) to use for the game title in the main menu. You can find all possibilities here : https://pypi.org/project/fade/
 * `title style` // This parameter is deprecated and should not be modified. If you're wondering what it is for; if the `title style` key as a value of 3 as example, then it will use the `imgs/Title3` for the game title in the main menu.
 * `auto update` // If set to true, the game will always try to update your game config folder. This also makes the game update/download the required python module requirements at every launch of the program.
+* `logging level` // A value that determines the logging level: 1=full; 2=warnings+debug; 3=errors.
 * `game data download` // this defines from which branch/commit/tag, repository and github account the game data will be downloading at the beginning of the program, if `auto update` is set to true.
   * `branch` // the github commit or branch/tag name
   * `org` // the github account or organization name
