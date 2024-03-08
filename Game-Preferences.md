@@ -38,7 +38,7 @@ game data download:
 * `theme` // It's which [fade](https://pypi.org/project/fade/) to use for the game title in the main menu. You can find all possibilities here : https://pypi.org/project/fade/
 * `title style` // This parameter is deprecated and should not be modified. If you're wondering what it is for; if the `title style` key as a value of 3 as example, then it will use the `imgs/Title3` for the game title in the main menu.
 * `auto update` // If set to true, the game will always try to update your game config folder. This also makes the game update/download the required python module requirements at every launch of the program.
-* `logging level` // A value that determines the logging level: 1=full; 2=warnings+debug; 3=errors.
+* `logging level` // A value that determines the logging level: 1=full; 2=no info; 3=only errors.
 * `game data download` // this defines from which branch/commit/tag, repository and github account the game data will be downloading at the beginning of the program, if `auto update` is set to true.
   * `branch` // the github commit or branch/tag name
   * `org` // the github account or organization name
