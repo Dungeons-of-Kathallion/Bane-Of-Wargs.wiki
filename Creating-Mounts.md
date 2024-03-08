@@ -17,6 +17,7 @@ Warg:
   name: Warg
   plural: Wargs
   gold: 59.36
+  mph: 25
   feed:
     food:
     - Beef
@@ -34,6 +35,7 @@ Warg:
     level stat additions:
       agility addition: .025
       resistance addition: .015
+      mph addition: .25
   description: "Wargs are at first Yrch mounts but they can be tamed and then used to fight against Yrch. Wargs are fast and agile mounts."
 ```
 
@@ -44,6 +46,7 @@ And the full syntax:
   name: <displayed name(str)>
   plural: <displayed plural name(str)>
   gold: <base cost(float)>
+  mph: <speed(int)>
   feed:
     food: <items id(list)>
     feed needs: <coefficient(int)>
@@ -58,6 +61,7 @@ And the full syntax:
     level stat additions:
       agility addition: <agility stat addition per level(float)>
       resistance addition: <armor protection stat per level(float)>
+      mph addition: <mph stat per level(float)>
   description: <a clear and concise description(str)>
 ```
 
@@ -66,6 +70,7 @@ Full explanation of all attributes:
 * `name` // the name of this mount type.
 * `plural` // the plural name of this mount type.
 * `gold` // the base price in gold of this mount type. Can vary depending on the stable [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) where it is bought.
+* `mph` // this is the base speed of this mount. The more it's higher, the mount the player will travel faster. Check the [Traveling Time Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Traveling-Time-Handling) wiki page for more information.
 * feed
   * `food` // the list of items that the player can use to feed this mount.
   * `feed needs` // usually values between `1` and `5`. `1`-`2` being small mounts and `3`-`5` carnivore mounts. The more its higher, the more the player will have to feed them to gain exp.
@@ -80,4 +85,5 @@ Full explanation of all attributes:
   * level stats addition
     * `agility addition` // Usually tiny values around `.01`. The agility that this mount gain every time it levels up.
     * `resistance addition` // Usually tiny values around `.01`. The resistance that this mount gain every time it levels up.
+    * `mph addition` // Usually tiny values around `.15`. The mph that this mount gain every time it levels yp;
 * `description` // the description of the mount that is shown on `Y` menu.
