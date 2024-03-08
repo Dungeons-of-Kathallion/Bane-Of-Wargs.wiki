@@ -1,6 +1,7 @@
 ## Introduction
 
-Map points are specific map locations store in the [`map.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/map.yaml) file that are displayed as two coordinates: `x` and `y`. Where x is the east/west axes and y the south/north axes. Map points required 4 attributes to work, but there are other that are optional.
+Map points are specific map locations store in the [`map.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/map.yaml) file that are displayed as two coordinates: `x` and `y`. Where x is the east/west axes and y the south/north axes. Map points required 4 attributes to work, but there are other that are optional. Map points are considered to be 1 square mile by the game engine.
+
 Creating full maps from a text editor can be demanding and long. It's why I've created the [Bane Of Wargs Map Editor](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs-Map-Editor/tree/master), which uses a simple-to-use Libre Office Calc `.ods` document and a python script to parse that `.ods` file and generate a `map.yaml` file from that.
 
 A generic map point:
