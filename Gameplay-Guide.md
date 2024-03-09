@@ -90,12 +90,6 @@ This commands lets you buy, sell items or drinks, but it also lets you train or 
 
 The 'Y' command lets you checkout all your current mounts statistics and location. When executing this command, it will at first print out your current ridded mount name and mount type (if you have one). It will after print out every mount you current own. You can write the name of one of your mount to examine it; by doing that, you'll see your mount ascii art, its given name, its mount type, its map location (x, y), its stats (level, agility addition and resistance addition), its feeding items (the items that can be used to feed that mount) and finally its description. In that menu, you can also rename or abandon the selected mount if you wish.
 
-## (M) Map
-
-Firs thing you need to know about this command, is that while the map item is present in most plugins, it is an utility item, that uses a custom script provided by the vanilla data. What all that means if that the 'M' may be common but it's not always in a plugin.
-
-To use that command, you'll need need to have a `Map` item. When executing this command, it will print a map with all map points in the game data. The player's current map point is represented by a `¶` character, any other map points by a small representative character, depending on the map zone. You can find every possible character at the [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters) wiki page.
-
 ## (P) Pause
 
 This command simply pause the game by stopping the game day calculation process.
