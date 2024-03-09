@@ -25,6 +25,7 @@ inventory slots: <slots(int)>
 inventory slots remaining: <remaining slots(int)>
 elapsed time seconds: <elapsed time(float)>
 elapsed time game days: <elapsed time(float)>
+walked miles: <miles(int)>
 attributes: <attributes list(list)> # if you want none, put "- None" in the list alone
 active missions: <missions list(list)> # if you want none, put "[]" after the ":"
 done missions: <missions list(list)> # if you want none, put "- None" in the list alone
@@ -69,6 +70,7 @@ met npcs: <map points digit(list)> # if you want none, put "- None" in the list 
 * `inventory remaining` // this is the inventory slots that remains for the player. There is no need to enter any specific value, since it is calculated and update in the game loop. Just put 0.
 * `elapsed time seconds` // the time in seconds the player has spent playing. Used to calculate the game day.
 * `elapsed time game days` // this is the time in game day the player has spent playing. Used to caltulate the game current time(in-game night, morning, evening...).
+* `walked miles` // the game statistic that tells how many miles you've walked during your journey.
 * `attributes` // this is the list of attributes the player has got during its journey. They are obtained from dialogs and used by dialogs. This is mainly used to know if a dialog should be triggered or not. If you want none, put "- None" in the list alone. Check [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) to get more info about that.
 * `active missions` // this is the list of missions that the player has active. If you want none, put "[]" as a value.
 * `done missions` // this is the list of missions that the player has done. If you want none, put "- None" in the list alone.
