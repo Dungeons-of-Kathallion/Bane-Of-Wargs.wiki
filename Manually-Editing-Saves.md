@@ -131,11 +131,14 @@ Every map points that the player have been.
 #### Visited Zones
 All zones you have been during your journey. This is used by the game on your diary.
 
+### Walked Miles
+The statistic that tells how many miles you've walked during your journey.
+
 #### X
 Your current X coordinates.
 
-#### EXP
-Your current experience.
+#### XP
+Your current experience. Also known as exp
 
 #### Y
 Your current Y coordinates.
