@@ -440,7 +440,7 @@ This tells the game it's a map item
 ---
 
 ```html
-map: <name of file in imgs/ directory(str)>
+map: <name of file in imgs directory(str)>
 ```
 The name of the ASCII art file, without the `.txt` at the end, located in the `imgs/` directory. In this file you'll put the ASCII art that represents the map.
 
