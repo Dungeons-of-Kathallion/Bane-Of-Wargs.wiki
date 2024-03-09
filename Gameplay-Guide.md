@@ -135,7 +135,7 @@ If you want to know the actual formulas of this stats, you can check [this page]
 
 ## Armor Protection
 
-The armor protection, also known as 'resistance', is a stat that is here to reduce your damage taken in fights. It is usually a value between `.03` and `2.1`. Like the [agility[(#agility) statistic, the armor protection is calculated from every equipment you're equipped with, except that weapons don't have an armor protection stat.
+The armor protection, also known as 'resistance', is a stat that is here to reduce your damage taken in fights. It is usually a value between `.03` and `2.1`. Like the [agility](#agility) statistic, the armor protection is calculated from every equipment you're equipped with, except that weapons don't have an armor protection stat.
 
 The armor protection is a very complex stat and you should checkout [this page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Battle-Fight-Stats#armor-protection-formula) if you want to know more about it. To check your armor protection statistic, you can use the [(I) Inventory command](#i-inventory).
 
@@ -171,5 +171,9 @@ Your inventory has limited space. Each item takes 1 inventory slot, not less, no
 ## EXP (Experience)
 
 Also known as xp or experience, the EXP is a non-significant value that get higher and higher during your journey. You gain EXP from combats and other various stuff. You can alternatively gain EXP from donating to a church. The main use of the experience (for now), is to exchange it against max health points, in churches.
+
+## Walked Miles
+
+Every map points is considered 1 square mile big. Every time you moves to another map point, the game add one mile to the statistic. You can check this statistic in the [(D) Diary command](#d-diary).
 
 # Traveling
