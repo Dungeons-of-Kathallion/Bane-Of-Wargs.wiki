@@ -10,6 +10,7 @@
   * [Foods](#foods)
   * [Keys](#keys)
   * [Notes](#notes)
+  * [Maps](#maps)
   * [Metals](#metals)
   * [Primary Materials](#primary-materials)
   * [Misc](#misc)
@@ -44,6 +45,7 @@ There are currently 13 different categories of items in the game:
 - `Foods` // items that heal some health.
 - `Keys` // items that unlock new places of the map.
 - `Notes` // items that just display text.
+- `Maps` // items to display an ASCII art.
 - `Metals` // items that are used to upgrade equipment.
 - `Primary Materials` // items that are used to upgrade equipment.
 - `Misc` // random items like bones or wooden sticks.
@@ -425,6 +427,29 @@ This tells the game it's a key item.
 description: <a clear and concise description(str)>
 ```
 A clear and concise description of the note. Is displayed on the player's inventory management UI.
+
+## Maps
+
+Maps are useful items, that print to the UI a graphical map, that does not represent the map points, but only the representative map. Here are all attributes a map item can have and should have:
+
+```html
+type: "Map"
+```
+This tells the game it's a map item
+
+---
+
+```html
+map: <name of file in imgs/ directory(str)>
+```
+The name of the ASCII art file, without the `.txt` at the end, located in the `imgs/` directory. In this file you'll put the ASCII art that represents the map.
+
+---
+
+```html
+description: <a clear and concise description(str)>
+```
+A clear and concise description of the map. Is displayed on the player's inventory management UI.
 
 ## Metals
 
