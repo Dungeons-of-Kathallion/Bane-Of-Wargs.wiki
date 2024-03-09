@@ -4,7 +4,7 @@
 
 # Explanation
 
-First, you'll need to create your own ASCII art that represents the place you want this map to display, and that can be a challenge. You can checkout [this website](https://theasciicode.com.ar/), where you'll you find pretty much every ASCII character you'll need for that map. Note that that the ASCII art should be 55 characters in length. You can fin interesting ASCII art characters at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters). 
+First, you'll need to create your own ASCII art that represents the place you want this map to display, and that can be a challenge. You can checkout [this website](https://theasciicode.com.ar/), where you'll you find pretty much every ASCII character you'll need for that map. Note that that the ASCII art should be 53 characters in length. You can fin interesting ASCII art characters at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters). 
 
 <details>
 
