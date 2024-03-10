@@ -138,4 +138,4 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   * `drinks` // the list of [drinks id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) that're sold at this hostel. Put "- None" for none.
   * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this hostel. Put "- None" for none.
 * buys
-  * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that the player can sell at this hostel. Put "- None" for none.
+  * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're resold at this hostel. Put "- None" for none.
