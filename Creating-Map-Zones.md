@@ -46,3 +46,48 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * map
   * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
   * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+
+## Villages
+
+```html
+<zone id>:
+  name: <zone displayed name(str)>
+  description: <zone description(str)>
+  type: "village"
+  map:
+    map full: |  # the vanilla template but you can use anyone you'd like
+      x__________x
+      |          |
+      |          |
+      |          |
+      |          |
+      x__________x
+    map raw: |  # the vanilla template but you can use anyone you'd like
+      x__________x  # the map raw key isn't required, it's just to keep
+      |          |  # a clear map without the yaml data color codes
+      |          |  # that're in the map full key
+      |          |
+      |          |
+      x__________x
+  news: <texts(list)>
+  content:
+    hostels: <map zones id(list)>  # put "- None" for none
+    blacksmiths: <map zones id(list)>  # put "- None" for none
+    forges: <map zones id(list)>  # put "- None" for none
+    stables: <map zones id(list)>  # put "- None" for none
+    churches: <map zones id(list)>  # put "- None" for none
+```
+
+* `name` // here you'll enter the display name of the map zone.
+* `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
+* `type` // here you'll enter the map zone type: village.
+* map
+  * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+  * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `news` // a list of strings that gets displayed in the UI, as news.
+* content
+  * `hostels` // the list of map zones that are hostels, that're in the village.
+  * `blacksmiths` // the list of map zones that are blacksmiths, that're in the village.
+  * `forges` // the list of map zones that are forges, that're in the village.
+  * `stables` // the list of map zones that are stables, that're in the village.
+  * `churches` // the list of map zones that are churches, that're in the village.
