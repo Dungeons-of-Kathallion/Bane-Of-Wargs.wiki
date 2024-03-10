@@ -7,7 +7,7 @@ Yaml anchors are a feature of the [YAML](https://docs.ansible.com/ansible/latest
 You can create an anchor by doing this:
 
 ```yaml
-generic weapon &generic_weapon:
+generic weapon: &generic_weapon
   display name: "Generic Weapon"
   gold: 8.7
   [...]
