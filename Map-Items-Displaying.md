@@ -110,6 +110,12 @@ Then I've realize that maybe I'll need to cut the bottom a bit. After that, we a
 ≈≈≈≈≈≈≈≈≈¬≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞⇞
 ```
 
+And here's how it looks in-game:
+
+![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/69cb9a6e-57bc-404e-9424-09f0ae850222)
+
+![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/2f9fab9d-c821-45c9-8732-ebb04c98ed65)
+
 </details>
 
 To enhance the map ASCII art, the game engine add colors to add, like real maps: every `≈` characters, who're supposed to be oceans or lakes, will be printed with the `\033[38;2;250;223;199m` ANSI escape code. Human civilizations characters `⌂`,`⟰`,`⤊`,`±` are printed with the `\033[38;2;255;195;141m` ANSI escape code. Every other characters are printed with the `\033[38;2;255;208;166m` ANSI escape code.
