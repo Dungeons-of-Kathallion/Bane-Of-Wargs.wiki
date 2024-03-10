@@ -7,7 +7,7 @@ Yaml anchors are a feature of the [YAML](https://docs.ansible.com/ansible/latest
 You can create an anchor by doing this:
 
 ```yaml
-generic weapon: &generic_weapon:
+generic weapon &generic_weapon:
   display name: "Generic Weapon"
   gold: 8.7
   [...]
@@ -23,7 +23,7 @@ generic weapon upgrade 2:
 
 Now like this, the 'generic weapon upgrade 2' key will have a key 'new attribute' but it will also inherit the 'generic_weapon' anchor keys. So the 'generic weapon upgrade 2' dictionary actually looks like this for the parser:
 
-```python
+```yaml
 generic_weapon_upgrade_2 = {
   "new attributes": "this is a new attribute",
   "display name": "Generic Weapon",
