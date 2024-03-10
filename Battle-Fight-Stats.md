@@ -118,7 +118,7 @@ This formula will output a `True` boolean value if the random generated number f
 The third act of the agility stats is this next formula, defining how much the [defend formulas](#defend-formulas) works:
 
 ```python
-defend += random.randint(0, int(item[player["held item"]]["defend"])) * player_agility
+defend += random.randint(int(item[player["held item"]]["defend"]) / 2, int(item[player["held item"]]["defend"])) * player_agility
 ```
 
 So, in this formula, the player's agility stats will multiply the base defense health regeneration.
