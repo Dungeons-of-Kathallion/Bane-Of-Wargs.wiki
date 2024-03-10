@@ -95,23 +95,23 @@ So, this formula will output a `True` boolean value if the player's current agil
 The second act of the agility stats is the following formula, which determines if the player have the ability to dodge the enemy attack:
 
 ```python
-if round(random.uniform(.30, player_agility), 2) > enemy_agility / 1.15:
+if round(random.uniform(.30, player_agility), 2) > enemy_agility / 1.15 and random.uniform(0, 1) > .65:
     player_dodged = True
     print("You dodged your enemy attack!")
 ```
 
-This formula will output a `True` boolean value if the random generated number from .30 to the player's current agility stats is greater than the enemy's agility split by 1.15 .
+This formula will output a `True` boolean value if the random generated number from .30 to the player's current agility stats is greater than the enemy's agility split by 1.15 and also add a random change of 35% to that.
 
 This formula also exists in a second way, but for the enemy (determine if the enemy can dodge your attack:
 
 
 ```python
-if round(random.uniform(.30, enemy_agility), 2) > player_agility / 1.15:
+if round(random.uniform(.30, enemy_agility), 2) > player_agility / 1.15 and random.uniform(0, 1) > .65:
     enemy_dodged = True
     print("Your enemy dodged your attack!")
 ```
 
-This formula will output a `True` boolean value if the random generated number from .30 to the enemy's current agility stats is greater than the player's agility split by 1.15 .
+This formula will output a `True` boolean value if the random generated number from .30 to the enemy's current agility stats is greater than the player's agility split by 1.15 and also add a random change of 35% to that.
 
 ---
 
