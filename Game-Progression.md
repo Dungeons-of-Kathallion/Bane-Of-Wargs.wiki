@@ -65,6 +65,7 @@
 - [x] Upgrade the game data update process
 - [x] Create a new class to handle basic functions to print stuff or ask input
 - [ ] Extreme specific checks for every data type
+- [ ] Add selling map zones discounts
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
