@@ -35,7 +35,7 @@
 - [x] Allow dialogs actions to run custom scripts
 
 ## Smaller long-term goals
-- [ ] Update gameplay shots once v0.0.1 goals are all done
+- [x] Update gameplay shots once v0.0.1 goals are all done
 - [x] Enhance battle fights
 - [x] Make buying multiple metals at once possible in forges
 - [x] Enhance mounts
