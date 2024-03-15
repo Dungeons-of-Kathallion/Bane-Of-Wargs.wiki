@@ -62,7 +62,7 @@ This is the uuid of your current riding mount. There is no specific need to chan
 #### Defeated Enemies
 This is every map point that you have been, fighting enemies. This is used by the game to know if enemies should not be spawned. You can change this list to bypass some annoying enemies for example.
 
-### Difficulty Mode
+#### Difficulty Mode
 This is the integer that tells the game which difficulty mode you play. A value of 0 is for 'Easy', 1 for 'Normal' and 2 for 'Hard'.
 
 #### Done Missions
@@ -122,7 +122,7 @@ This is where you will find every orders you currently have collected yet. Usefu
 #### Start Dialog
 It is used by the game to know which dialog to execute on your start and if the game should or should not execute it.
 
-### Starting Date
+#### Starting Date
 The date where the player is supposed to begin its journey on the current save. Used to calculate actual game date.
 
 #### Taken Items
@@ -134,7 +134,7 @@ Every map points that the player have been.
 #### Visited Zones
 All zones you have been during your journey. This is used by the game on your diary.
 
-### Walked Miles
+#### Walked Miles
 The statistic that tells how many miles you've walked during your journey.
 
 #### X
