@@ -62,6 +62,9 @@ This is the uuid of your current riding mount. There is no specific need to chan
 #### Defeated Enemies
 This is every map point that you have been, fighting enemies. This is used by the game to know if enemies should not be spawned. You can change this list to bypass some annoying enemies for example.
 
+### Difficulty Mode
+This is the integer that tells the game which difficulty mode you play. A value of 0 is for 'Easy', 1 for 'Normal' and 2 for 'Hard'.
+
 #### Done Missions
 This is the list of missions the player has done.
 
