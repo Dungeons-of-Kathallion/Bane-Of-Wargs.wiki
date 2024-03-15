@@ -15,7 +15,32 @@ In this gameplay guide, I'll go over how to start a new game and creating saves,
 
 # Starting A New Game
 
-To start a new game, you'll need to create a new save. In order to do that, you need to first select the `Play Game` option on the game menu, then, select either `Play Plugin` or `Play Vanilla`, if you choose the `Play Plugin` option, you'll need to select a [plugin](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods). Then it will ask you what action you want to do, you can load a save if you've already created one, if you don't, then create a new save.
+To start a new game, you'll need to create a new save. In order to do that, you need to first select the `Play Game` option on the game menu, then, select either `Play Plugin` or `Play Vanilla`, if you choose the `Play Plugin` option, you'll need to select a [plugin](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods). Then it will ask you what action you want to do, you can load a save if you've already created one, if you don't, then create a new save. After the game's asked how you want your adventurer to be named, the game'll ask you what difficulty mode you want to play in. There're currently 3 possibilities in the current game engine: 'Easy', 'Normal' and 'Hard'.
+
+<details><summary>Difficulty Modes Changes</summary>
+
+- **Easy:**
+  - autosave with every step
+  - higher chance of running away in fights (15%)
+  - weaker enemies (10%)
+  - less enemy night spawning chance (10%)
+  - increased critical hit chance for player (5%)
+  - decreased critical hit chance for enemies (5%)
+- **Normal:**
+  - normal chance of running away in fights
+  - normal enemies damage
+  - normal enemy night spawning chance
+  - normal critical hit chance for player
+  - normal critical hit chance for enemies
+- **Hard:**
+  - autosave only when sleeping/resting in hostels/churches
+  - can't run away in fights
+  - stronger enemies (10%)
+  - increased enemy night spawning chance (10%)
+  - decreased critical hit chance for player (5%)
+  - increased critical hit chance for enemies (5%)
+
+</details>
 
 In the current version of Bane Of Wargs, the game is not saved automatically. Your save will be saved when exiting the game properly with the ['Q' command](#q-quit) or by running the ['K' command](#k-backup). The game also contains a backup of your save in case, in your save folder, located in your user's config folder. For linux users it's in the `~/.config/Bane-Of-Wargs/` directory.
 
