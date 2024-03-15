@@ -36,7 +36,7 @@
 
 ## Smaller long-term goals
 - [ ] Update gameplay shots once v0.0.1 goals are all done
-- [ ] Enhance battle fights
+- [x] Enhance battle fights
 - [x] Make buying multiple metals at once possible in forges
 - [x] Enhance mounts
 - [x] Enhance map
@@ -45,7 +45,7 @@
 - [x] Fix python code style
 - [x] Add github workflows to check things like spelling or syntax
 - [x] Create logging system
-- [ ] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
+- [x] Add and Enhance the documentation present in the github wiki and the `docs/` directory.
 - [x] Make custom term_menu function to make the program available on windows
 - [x] Add a way to display gameplay documentation from game
 - [x] Fix game yaml data warnings checks
