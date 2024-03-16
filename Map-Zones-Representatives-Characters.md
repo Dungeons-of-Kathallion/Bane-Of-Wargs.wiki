@@ -45,3 +45,4 @@ In this page, you'll find in a table every [map zone](https://github.com/Dungeon
 | Lake                  | `≈`             | 33        |
 | Sea                   | `≈`             | 34        |
 | Swamps                | `#`             | 35        |
+| Grocery Store         | `⟰`             | 36        |
