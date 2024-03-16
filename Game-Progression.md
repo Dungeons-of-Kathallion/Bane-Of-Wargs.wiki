@@ -22,7 +22,7 @@
 - [x] Make Windows compatible
 - [x] Add event keys that can be entered in dialog phrases (wait for a specific amount of time, ask for player input, if statements with conditions etc...)
 - [x] Add difficulty modes
-- [ ] Add ASCII art for every items
+- [ ] Add ASCII art for every item
 - [x] Add 'K' main command to save the game only
 - [x] Add the ability for map zones to define which enemy type to spawn at night
 - [x] Remove map printing time from the elapsed day
