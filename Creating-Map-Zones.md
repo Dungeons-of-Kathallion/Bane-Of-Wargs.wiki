@@ -77,6 +77,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
     forges: <map zones id(list)>  # put "- None" for none
     stables: <map zones id(list)>  # put "- None" for none
     churches: <map zones id(list)>  # put "- None" for none
+    groceries: <map zones id(list)>  # put "- None" for none
 ```
 
 * `name` // here you'll enter the display name of the map zone.
@@ -92,6 +93,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   * `forges` // the list of map zones that are forges, that're in the village. Put "- None" for none.
   * `stables` // the list of map zones that are stables, that're in the village. Put "- None" for none.
   * `churches` // the list of map zones that are churches, that're in the village. Put "- None" for none.
+  * `groceries` // the list of map zones that are groceries, that're in the village. Put "- None" for none.
 
 ## Hostels
 
