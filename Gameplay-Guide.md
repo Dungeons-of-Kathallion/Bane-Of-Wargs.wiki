@@ -110,8 +110,9 @@ This command lets you interact with the current zone you're in. Only the followi
 5. church
 6. castle
 7. grocery store
+8. harbor
 
-This commands lets you buy, sell items or drinks, but it also lets you train or deposit mounts in the case of the stable and sleep in the case of the hostel. In the case of the church, it also lets you get some rest and restore some hp, or donate money to gain experience or exchange experience against max health points. The particularity of the castle is that, for starters, you have the ability to rest, like in churches, but you can also do the same actions as in stables, blacksmiths, forges, grocery stores, at a single place. The grocery store's in some way special, because you can buy items here that are different from days to days, and you can sell any item you want, at a price near the base price of the item (you can sell it at lower or higher gold values).
+This commands lets you buy, sell items or drinks, but it also lets you train or deposit mounts in the case of the stable and sleep in the case of the hostel. In the case of the church, it also lets you get some rest and restore some hp, or donate money to gain experience or exchange experience against max health points. The particularity of the castle is that, for starters, you have the ability to rest, like in churches, but you can also do the same actions as in stables, blacksmiths, forges, grocery stores, at a single place. The grocery store's in some way special, because you can buy items here that are different from days to days, and you can sell any item you want, at a price near the base price of the item (you can sell it at lower or higher gold values). In harbors, you have to possibility to travel for a certain price and a certain traveling time, to another harbor, which's useful to travel to other islands, or other coasts of the island.
 
 ## (Y) Mounts
 
