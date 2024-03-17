@@ -67,7 +67,7 @@
 - [x] Create a new class to handle basic functions to print stuff or ask input
 - [ ] Extreme specific checks for every data type
 - [ ] Add selling map zones discounts
-- [ ] Add some kind of grocery store, where you wan buy/sell anything, at a random price
+- [x] Add some kind of grocery store, where you wan buy/sell anything, at a random price
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
