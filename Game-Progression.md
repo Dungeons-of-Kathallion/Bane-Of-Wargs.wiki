@@ -8,7 +8,7 @@
 - [x] Complete plot functionalities
 - [x] Complete church & exp functionalities
 - [ ] Complete castles functionalities
-- [ ] Complete harbors functionalities
+- [x] Complete harbors functionalities
 - [x] Add keys functionalities
 - [x] Add every raw materials
 - [x] Basic vanilla plot
