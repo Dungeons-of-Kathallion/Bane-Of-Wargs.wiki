@@ -118,4 +118,4 @@ And here's how it looks in-game:
 
 </details>
 
-To enhance the map ASCII art, the game engine add colors to add, like real maps: every `≈` characters, who're supposed to be oceans or lakes, will be printed with the `\033[38;2;250;223;199m` ANSI escape code. Human civilizations characters `⌂`,`⟰`,`⤊`,`±` are printed with the `\033[38;2;255;195;141m` ANSI escape code. Every other characters are printed with the `\033[38;2;255;208;166m` ANSI escape code.
+To enhance the map ASCII art, the game engine add colors to add, like real maps: every `≈` characters, who're supposed to be oceans or lakes, will be printed with the `\033[38;2;250;223;199m` ANSI escape code. Human civilizations characters `⌂`,`⟰`,`⤊`,`±` and `⇭` are printed with the `\033[38;2;255;195;141m` ANSI escape code. Every other characters are printed with the `\033[38;2;255;208;166m` ANSI escape code.
