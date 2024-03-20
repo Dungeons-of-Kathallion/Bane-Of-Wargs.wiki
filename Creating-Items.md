@@ -303,6 +303,7 @@ First, like others items you'll create a new dictionary in the `item.yaml` file:
 type: "Utility:
 key: <string of the text to enter to run the script(str)>
 script name: <the name of the script we'll create later(str)> # use '<name>.py'
+gold: <price(float)>
 arguments:
 - <argument id(str)>
 ```
@@ -417,9 +418,16 @@ A clear and concise description of the key. Is displayed on the player's invento
 Notes are useless items, but are used at papers found on the ground, that have text on it. This text in the description of the item, that can be read on the player's inventory management UI. Here are all attributes a note item can have and should have:
 
 ```html
-type: "Key"
+type: "Note"
 ```
 This tells the game it's a key item.
+
+---
+
+```html
+gold: <base cost(float)>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 
 ---
 
