@@ -118,6 +118,10 @@ This commands lets you buy, sell items or drinks, but it also lets you train or 
 
 The 'Y' command lets you checkout all your current mounts statistics and location. When executing this command, it will at first print out your current ridded mount name and mount type (if you have one). It will after print out every mount you current own. You can write the name of one of your mount to examine it; by doing that, you'll see your mount ascii art, its given name, its mount type, its map location (x, y), its stats (level, agility addition and resistance addition), its feeding items (the items that can be used to feed that mount) and finally its description. In that menu, you can also rename or abandon the selected mount if you wish.
 
+## (X) Effects
+
+The 'X' command lets you check if you have any active effects applied. Effects are got by consuming [consumables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#consumables), that're often potion or elixirs. Each active effect will be displayed with its information: what it does, its type, its duration time...
+
 ## (P) Pause
 
 This command simply pause the game by stopping the game day calculation process.
