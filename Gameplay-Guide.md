@@ -26,12 +26,14 @@ To start a new game, you'll need to create a new save. In order to do that, you 
   - less enemy night spawning chance (10%)
   - increased critical hit chance for player (5%)
   - decreased critical hit chance for enemies (5%)
+  - enemy spawning range from 1 to 3
 - **Normal:**
   - normal chance of running away in fights
   - normal enemies damage
   - normal enemy night spawning chance
   - normal critical hit chance for player
   - normal critical hit chance for enemies
+  - enemy spawning range from 1 to 5
 - **Hard:**
   - autosave only when sleeping/resting in hostels/churches
   - can't run away in fights
@@ -39,6 +41,7 @@ To start a new game, you'll need to create a new save. In order to do that, you 
   - increased enemy night spawning chance (10%)
   - decreased critical hit chance for player (5%)
   - increased critical hit chance for enemies (5%)
+  - enemy spawning range from 3 to 6
 
 </details>
 
