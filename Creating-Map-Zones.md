@@ -12,6 +12,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 - [Villages](#villages)
 - [Hostels](#hostels)
 - [Forges](#forges)
+- [Stables](#stables)
 - [Blacksmiths](#blacksmiths)
 - [Churches](#churches)
 - [Castles](#castles)
