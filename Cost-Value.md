@@ -1,5 +1,5 @@
 ## Introduction
-What is called a 'Cost Value' is a floating number, which will be used to modify the cost of an [item](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki) for example, in order to make buying stuff more interesting and it makes items more valuable depending on the place of the map.
+What is called a 'Cost Value' is a floating number, which will be used to modify the cost of an [item](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki) for example, in order to make buying stuff more interesting and it makes items more valuable depending on the place of the map. Note that on [map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones), the base price of an item can also be modified by the dropoff discount if the current map zone is having a sales discount.
 
 ## Explanation
 Here, we'll take this item as an example:
