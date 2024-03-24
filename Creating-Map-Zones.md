@@ -183,8 +183,8 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   cost value: <coefficient(float)>
   news: <texts(list)>
   forge:
-    buys: <items id(list)>  # # put "- None" for none
-    sells: <items id(list)>  # # put "- None" for none
+    buys: <items id(list)>  # put "- None" for none
+    sells: <items id(list)>  # put "- None" for none
 ```
 
 
