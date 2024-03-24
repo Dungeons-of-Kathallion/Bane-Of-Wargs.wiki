@@ -199,3 +199,54 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * forge
   * `buys` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this forge. Put "- None" for none.
   * `sells` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're bought at this forge. Put "- None" for none.
+
+## Stables
+
+```html
+<zone id>:
+  name: <zone displayed name(str)>
+  description: <zone description(str)>
+  type: "stable"
+  map:
+    map full: |  # the vanilla template but you can use anyone you'd like
+      x__________x
+      |          |
+      |          |
+      |          |
+      |          |
+      x__________x
+    map raw: |  # the vanilla template but you can use anyone you'd like
+      x__________x  # the map raw key isn't required, it's just to keep
+      |          |  # a clear map without the yaml data color codes
+      |          |  # that're in the map full key
+      |          |
+      |          |
+      x__________x
+  cost value: <coefficient(float)>
+  training gold: <gold payment(float)>
+  deposit gold: <gold payment(float)>
+  news: <texts(list)>
+  stable:
+    sells:
+      mounts: <mounts id(list)>  # put "- None" for none
+      drinks: <drinks id(list)>  # put "- None" for none
+      items: <items id(list)>  # put "- None" for none
+    stables: <stable types(list)>
+```
+
+* `name` // here you'll enter the display name of the map zone.
+* `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
+* `type` // here you'll enter the map zone type: forge.
+* map
+  * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+  * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this forge.
+* `training gold` // the amount of gold that's owed for training your mount here a whole game day. This can be lowered if there's a discount at this stable.
+* `deposit gold` // the amount of gold that's owed for depositing your mount here a whole game day. This can be lowered if there's a discount at this stable.
+* `news` // a list of strings that gets displayed in the UI, as news.
+* stable
+  * sells
+    * `mounts` // the list of [mounts id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts) that're sold at this stable. Put "- None" for none.
+    * `drinks` // the list of [drinks id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) that're sold at this stable. Put "- None" for none.
+    * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this stable. Put "- None" for none.
+  * `stables` // this is the list of 'stable types', that this stable has to offer. Checked with the [mount `required stable` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts#explanation).
