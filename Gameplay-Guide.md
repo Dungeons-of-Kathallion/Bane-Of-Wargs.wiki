@@ -157,6 +157,7 @@ Note that each combat stats have a special page, detailed with code and graphs. 
 6. health
 7. inventory slots
 9. EXP (experience)
+10. walked miles
 
 ## Agility
 
