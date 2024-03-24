@@ -1,16 +1,18 @@
-## HELP PAGES:
+## PLAYING BANE OF WARGS
 * [Running The Game](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Running-The-Game)
 * [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide)
-* [Game Preferences](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Preferences)
-* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
-* [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
+* [GitHub Discussions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/discussions)
 * [Building Source Code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/BUILDING.md)
+* [Game Preferences](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Preferences)
 
-## MOD/PLUGIN CREATION:
+## CONTRIBUTING TO THE BASE GAME
+* [GitHub PRs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pulls)
+* [Milestones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestones)
+* [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
+
+## DATA CREATION
 
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
-
-**Data Types Knowledge**
 * [Creating Starts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Starts)
 * [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
 * [Creating Enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies)
@@ -31,6 +33,7 @@
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
 * [Yaml Anchors](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors)
+* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
 * [Game Re-Usable Variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 * [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters)
 * [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days)
