@@ -75,7 +75,7 @@ Full explanation of all attributes:
   * `food` // the list of items that the player can use to feed this mount.
   * `feed needs` // usually values between `1` and `5`. `1`-`2` being small mounts and `3`-`5` carnivore mounts. The more its higher, the more the player will have to feed them to gain exp.
 * stable
-  * `required stable` // the name/type of stable that this mount can only be trained on.
+  * `required stable` // the name/type of stable that this mount can only be trained on. Checked with the [stable `stables` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones#stables).
   * `stable slot usage` // this is a deprecated attribute so just put any values here.
 * stats
   * `agility addition` // usually between `.01` and `.4`. `.01`-`.1` being slow mounts and `.2`-`.4` agile mounts. This is base value that this mount has on level 0.
