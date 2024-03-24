@@ -249,4 +249,4 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
     * `mounts` // the list of [mounts id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts) that're sold at this stable. Put "- None" for none.
     * `drinks` // the list of [drinks id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) that're sold at this stable. Put "- None" for none.
     * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this stable. Put "- None" for none.
-  * `stables` // this is the list of 'stable types', that this stable has to offer. Checked with the [mount `required stable` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts#explanation).
+  * `stables` // this is the list of 'stable types', that this stable has to offer. Checked with the [mount `required stable` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts#explanation). Only mounts that've one of the string in this list will be able to be trained and deposited at this stable.
