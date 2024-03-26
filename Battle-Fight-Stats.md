@@ -12,7 +12,7 @@
 
 There are many attributes and statistics that modifies and vary battle fights. These attributes directly interact into the fight, such as `damage`, `defense`, `protection` or `agility` stats. Each of these attributes are used and calculated differently, with different formulas, making it hard for contributors or plugins creators to understand how these stats really affects the game. In this page, I'll explain every attributes/battle stats one by one, in each of its use case, with math graphics to understand better.
 
-Note that you can find most of the formulas in the [`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) source code.
+Note that you can find most of the formulas in the [`source/battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) source code. Check the [Enemies Difficulty Increasing](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Enemies-Difficulty-Increasing) wiki page for further knowledge.
 
 
 ## Different Stats
