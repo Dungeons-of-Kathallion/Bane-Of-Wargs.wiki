@@ -300,8 +300,8 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   cost value: <coefficient(float)>
   news: <texts(list)>
   blacksmith:
-    buys: <items id(list)>
-    orders:
+    buys: <items id(list)>  # put "- None" for none
+    orders:  # put "- None" for none
       <item id>:
         gold: <payment(float)>
         time needed: <game days(float)>
@@ -323,8 +323,8 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this blacksmith.
 * `news` // a list of strings that gets displayed in the UI, as news.
 * blacksmith
-  * `buys` // a list of [item id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items), that're sold by the player at this blacksmith.
-  * orders  // this directory contain directories that determines the equipment pieces that can be ordered at this blacksmith
+  * `buys` // a list of [item id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items), that're sold by the player at this blacksmith. Put "- None" for none.
+  * orders  // this directory contain directories that determines the equipment pieces that can be ordered at this blacksmith. Put "- None" for none.
     * <item id> // the id of the item that's ordered
       * `gold` // this is the gold payment when you order this equipment
       * `time needed` // the waiting time in game days, that must pass before being able to collect that order
