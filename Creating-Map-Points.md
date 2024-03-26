@@ -40,7 +40,6 @@ point<digit(int)>:
     remove key: <true | false(bool)>
     required keys:
     - <key item id(str)>
-  enemy: <enemies number(int)> # not required
   enemy type: <enemy type(str)> # not requied
   dialog: <dialog id(str)> # not requied
   npc: # not requied
@@ -54,7 +53,6 @@ Full explanation of all attributes:
   * `map zone` // Here you will put the id of the [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones).
   * `blocked` // Here you will list all blocked directions at this location of the map.
   * `items` // Here you will list all items that the player will found on the ground and will be able to pick them up.
-  * `enemy` // The number of enemy the player will encounter when going on this location for the first time. This attribute requires the `enemy type` attribute to work
   * key
     * `remove key` // Here you will enter either `true` or `false`, depending on if you want the key to be removed from the player inventory after using it.
     * `required keys` // Here you will list every key that are required to enter this location
