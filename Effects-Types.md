@@ -201,11 +201,9 @@ consumable test:
     - effect 1:
       type: "enemy spawning"
       enemy list: <list(str)>
-      enemies number: <number(int)>
 ```
 
 * `enemy list` // here you enter the id of the [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to summon.
-* `enemies number` // here you enter the number of [enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) to spawn.
 
 ## EXP Change
 
