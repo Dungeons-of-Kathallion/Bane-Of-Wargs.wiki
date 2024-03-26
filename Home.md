@@ -14,7 +14,7 @@ You have the ability to create mods/plugins that you can load in the main menu a
 * [GitHub Discussions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/discussions)
 * [Building Source Code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/BUILDING.md)
 * [Game Preferences](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Preferences)
-* [The World Of Bane Of Wargs]https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Vanilla-World)
+* [The World Of Bane Of Wargs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Vanilla-World)
 
 ## CONTRIBUTING TO THE BASE GAME
 * [GitHub PRs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pulls)
