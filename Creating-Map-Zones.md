@@ -325,7 +325,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * blacksmith
   * `buys` // a list of [item id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items), that're sold by the player at this blacksmith. Put "- None" for none.
   * orders  // this directory contain directories that determines the equipment pieces that can be ordered at this blacksmith. Put "- None" for none.
-    * <item id> // the id of the item that's ordered
+    * `<item id>` // the id of the item that's ordered
       * `gold` // this is the gold payment when you order this equipment
       * `time needed` // the waiting time in game days, that must pass before being able to collect that order
       * `needed materials` // a list of [item id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items), that're required to be owned by the player to order that piece of equipment. These items will be removed from the player's inventory.
