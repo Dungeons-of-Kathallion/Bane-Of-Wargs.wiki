@@ -18,6 +18,7 @@ Cromha Minion:
   health:
     min spawning health: 6
     max spawning health: 9
+    max health level: 9
   agility: .87
   inventory:
   - Wooden Stick
@@ -39,6 +40,7 @@ And the full syntax:
   health:
     min spawning health: <minimum health(int)>
     max spawning health: <maximum health(int)>
+    max health level: <max health(int)>
   agility: <agility(float)>
   inventory:
   - <item id(str)>
