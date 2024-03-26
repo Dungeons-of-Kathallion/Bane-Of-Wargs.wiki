@@ -1,10 +1,12 @@
 # Introduction
 
-An enemy category or list is a list of [enemy ids](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) that's used in [map points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points) to make enemies spawn.
+An enemy category or list is a dictionary of [enemy ids](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) pools that're used in [map points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points) (and other places) to make enemies spawns.
 Enemies categories are found in the [`lists.yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/lists.yaml) file.
 So, an enemy category definition has only 2 attributes: an id and a list of strings that are the enemies ids. Here's an hint: you can add more of an enemy type than another, so you can choose the enemy type percentage rate.
 
 # Explanation
+
+In every enemy list, you find different entries, which're pools, that afterwards randomly pick enemies from himself. The game engine will go through every pools one by one, and run a random percentage calculation, until one of the pools get chosen. Once a pool's chosen, the game engine randomly determine how many enemies there'll be, following on the enemies rate dictionary. After that, it'll look through the enemies spawns dictionary and run a random percentage calculate, to determine if the current [enemy](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) should be picked up, until there're enough enemies.
 
 An example of an enemy category definition:
 
@@ -54,8 +56,6 @@ And the syntax:
     enemies spawns:
       <enemy id>: <spawning chance(float)>
 ```
-
-In every enemy list, you find different entries, which're pools, that afterwards randomly pick enemies from himself. The game engine will go through every pools one by one, and run a random percentage calculation, until one of the pools get chosen. Once a pool's chosen, the game engine randomly determine how many enemies there'll be, following on the enemies rate dictionary. After that, it'll look through the enemies spawns dictionary and run a random percentage calculate, to determine if the current [enemy](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) should be picked up, until there're enough enemies.
 
 * `<enemy list id>` // this is the id of your list.
   * `<entry id>` // this is the id of one of your entry. Also called pools, you can have as many as you want.
