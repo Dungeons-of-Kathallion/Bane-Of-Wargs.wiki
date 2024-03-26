@@ -335,3 +335,40 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   * discount
     * `max dropoff` // the maximum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at maximum). _Note that you need to take in count the map zone `cost value` coefficient._
     * `min dropoff` // the minimum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at minimum). _Note that you need to take in count the map zone `cost value` coefficient._
+
+## Churches
+
+```html
+<zone id>:
+  name: <zone displayed name(str)>
+  description: <zone description(str)>
+  type: "church"
+  map:
+    map full: |  # the vanilla template but you can use anyone you'd like
+      x__________x
+      |          |
+      |          |
+      |          |
+      |          |
+      x__________x
+    map raw: |  # the vanilla template but you can use anyone you'd like
+      x__________x  # the map raw key isn't required, it's just to keep
+      |          |  # a clear map without the yaml data color codes
+      |          |  # that're in the map full key
+      |          |
+      |          |
+      x__________x
+  news: <texts(list)>
+  rest hp restoring percentage: <percentage(float)>
+  exp exchange max health percentage: <percentage(float)>
+```
+
+* `name` // here you'll enter the display name of the map zone.
+* `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
+* `type` // here you'll enter the map zone type: church.
+* map
+  * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+  * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `news` // a list of strings that gets displayed in the UI, as news.
+* `rest hp restoring percentage` // this is the percentage of hp the player'll get restored every time he rests at this church. (a value of .3 will make the player get added 35% of its max health to its health points `player["health"] += player["max health"] * .3`.
+* `exp exchange max health percentage` // when the player will exchange exp in this church, he will get added `round(exp_given * exp_exchange_max_health_percentage)` max health point. This value is the percentage of exp that's kept to determine how many max health points should be added to the player.
