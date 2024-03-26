@@ -185,6 +185,12 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   forge:
     buys: <items id(list)>  # put "- None" for none
     sells: <items id(list)>  # put "- None" for none
+  discounts:
+    time space: <game days(float)>
+    chance: <percentage(float)>
+    discount:
+      max dropoff: <percentage(float)>
+      min dropoff: <percentage(float)>
 ```
 
 
@@ -199,6 +205,12 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * forge
   * `buys` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this forge. Put "- None" for none.
   * `sells` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're bought at this forge. Put "- None" for none.
+* discounts
+  * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
+  * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
+  * discount
+    * `max dropoff` // the maximum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at maximum). _Note that you need to take in count the map zone `cost value` coefficient._
+    * `min dropoff` // the minimum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at minimum). _Note that you need to take in count the map zone `cost value` coefficient._
 
 ## Stables
 
@@ -232,6 +244,12 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
       drinks: <drinks id(list)>  # put "- None" for none
       items: <items id(list)>  # put "- None" for none
     stables: <stable types(list)>
+  discounts:
+    time space: <game days(float)>
+    chance: <percentage(float)>
+    discount:
+      max dropoff: <percentage(float)>
+      min dropoff: <percentage(float)>
 ```
 
 * `name` // here you'll enter the display name of the map zone.
@@ -250,3 +268,9 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
     * `drinks` // the list of [drinks id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) that're sold at this stable. Put "- None" for none.
     * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this stable. Put "- None" for none.
   * `stables` // this is the list of 'stable types', that this stable has to offer. Checked with the [mount `required stable` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts#explanation). Only mounts that've one of the string in this list will be able to be trained and deposited at this stable.
+* discounts
+  * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
+  * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
+  * discount
+    * `max dropoff` // the maximum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at maximum). _Note that you need to take in count the map zone `cost value` coefficient._
+    * `min dropoff` // the minimum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at minimum). _Note that you need to take in count the map zone `cost value` coefficient._
