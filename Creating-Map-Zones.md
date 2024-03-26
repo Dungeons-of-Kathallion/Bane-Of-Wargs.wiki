@@ -408,13 +408,68 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 
 * `name` // here you'll enter the display name of the map zone.
 * `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
-* `type` // here you'll enter the map zone type: church.
+* `type` // here you'll enter the map zone type: grocery.
 * map
   * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
   * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
 * `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this blacksmith.
 * `news` // a list of strings that gets displayed in the UI, as news.
 * `items sold` // this is the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that can **possibly** get sold at this grocery store. Every day, the sold items get randomly picked up from this list to generate the sold items of that day.
+* discounts
+  * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
+  * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
+  * discount
+    * `max dropoff` // the maximum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at maximum). _Note that you need to take in count the map zone `cost value` coefficient._
+    * `min dropoff` // the minimum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at minimum). _Note that you need to take in count the map zone `cost value` coefficient._
+
+## Harbors
+
+```html
+<zone id>:
+  name: <zone displayed name(str)>
+  description: <zone description(str)>
+  type: "harbor"
+  map:
+    map full: |  # the vanilla template but you can use anyone you'd like
+      x__________x
+      |          |
+      |          |
+      |          |
+      |          |
+      x__________x
+    map raw: |  # the vanilla template but you can use anyone you'd like
+      x__________x  # the map raw key isn't required, it's just to keep
+      |          |  # a clear map without the yaml data color codes
+      |          |  # that're in the map full key
+      |          |
+      |          |
+      x__________x
+  news: <texts(list)>
+  travels:
+    <ticket name>:
+      destination: <map point(int)>
+      travel time: <seconds(float)>
+      cost: <ticket payment(float)>
+  discounts:
+    time space: <game days(float)>
+    chance: <percentage(float)>
+    discount:
+      max dropoff: <percentage(float)>
+      min dropoff: <percentage(float)>
+```
+
+* `name` // here you'll enter the display name of the map zone.
+* `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
+* `type` // here you'll enter the map zone type: harbor.
+* map
+  * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+  * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `news` // a list of strings that gets displayed in the UI, as news.
+* travels // this is a dictionary of dictionaries, that determines the different tickets you can buy at this harbor and their destinations.
+  * `<ticket name>` // the id of that dictionary is used as the name of the ticket in the UI.
+    * `destination` // this is the [map point](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points) digit were the player'll be transported.
+    * `travel time` // this is the travel time in seconds.
+    * `cost` // this is the gold payment of the ticket.
 * discounts
   * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
   * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
