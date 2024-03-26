@@ -148,9 +148,9 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * `news` // a list of strings that gets displayed in the UI, as news.
 * sells
   * `drinks` // the list of [drinks id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) that're sold at this hostel. Put "- None" for none.
-  * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this hostel. Put "- None" for none.
+  * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're bought by the player at this hostel. Put "- None" for none.
 * buys
-  * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're resold at this hostel. Put "- None" for none.
+  * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold by the player at this hostel. Put "- None" for none.
 * discounts
   * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
   * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
@@ -203,8 +203,8 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this forge.
 * `news` // a list of strings that gets displayed in the UI, as news.
 * forge
-  * `buys` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this forge. Put "- None" for none.
-  * `sells` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're bought at this forge. Put "- None" for none.
+  * `buys` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold by the player at this forge. Put "- None" for none.
+  * `sells` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're bought by the player at this forge. Put "- None" for none.
 * discounts
   * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
   * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
@@ -254,11 +254,11 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 
 * `name` // here you'll enter the display name of the map zone.
 * `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
-* `type` // here you'll enter the map zone type: forge.
+* `type` // here you'll enter the map zone type: stable.
 * map
   * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
   * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
-* `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this forge.
+* `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this stable.
 * `training gold` // the amount of gold that's owed for training your mount here a whole game day. This can be lowered if there's a discount at this stable.
 * `deposit gold` // the amount of gold that's owed for depositing your mount here a whole game day. This can be lowered if there's a discount at this stable.
 * `news` // a list of strings that gets displayed in the UI, as news.
@@ -268,6 +268,67 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
     * `drinks` // the list of [drinks id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) that're sold at this stable. Put "- None" for none.
     * `items` // the list of [items id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that're sold at this stable. Put "- None" for none.
   * `stables` // this is the list of 'stable types', that this stable has to offer. Checked with the [mount `required stable` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts#explanation). Only mounts that've one of the string in this list will be able to be trained and deposited at this stable.
+* discounts
+  * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
+  * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
+  * discount
+    * `max dropoff` // the maximum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at maximum). _Note that you need to take in count the map zone `cost value` coefficient._
+    * `min dropoff` // the minimum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at minimum). _Note that you need to take in count the map zone `cost value` coefficient._
+
+## Blacksmiths
+
+```html
+<zone id>:
+  name: <zone displayed name(str)>
+  description: <zone description(str)>
+  type: "blacksmith"
+  map:
+    map full: |  # the vanilla template but you can use anyone you'd like
+      x__________x
+      |          |
+      |          |
+      |          |
+      |          |
+      x__________x
+    map raw: |  # the vanilla template but you can use anyone you'd like
+      x__________x  # the map raw key isn't required, it's just to keep
+      |          |  # a clear map without the yaml data color codes
+      |          |  # that're in the map full key
+      |          |
+      |          |
+      x__________x
+  cost value: <coefficient(float)>
+  news: <texts(list)>
+  blacksmith:
+    buys: <items id(list)>
+    orders:
+      <item id>:
+        gold: <payment(float)>
+        time needed: <game days(float)>
+        needed materials: <items id(list)>
+  discounts:
+    time space: <game days(float)>
+    chance: <percentage(float)>
+    discount:
+      max dropoff: <percentage(float)>
+      min dropoff: <percentage(float)>
+```
+
+* `name` // here you'll enter the display name of the map zone.
+* `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
+* `type` // here you'll enter the map zone type: blacksmith.
+* map
+  * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+  * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `cost value` // the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) of this blacksmith.
+* `news` // a list of strings that gets displayed in the UI, as news.
+* blacksmith
+  * `buys` // a list of [item id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items), that're sold by the player at this blacksmith.
+  * orders  // this directory contain directories that determines the equipment pieces that can be ordered at this blacksmith
+    * <item id> // the id of the item that's ordered
+      * `gold` // this is the gold payment when you order this equipment
+      * `time needed` // the waiting time in game days, that must pass before being able to collect that order
+      * `needed materials` // a list of [item id](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items), that're required to be owned by the player to order that piece of equipment. These items will be removed from the player's inventory.
 * discounts
   * `time space` // this floating number signifies that a discount have a chance to **possibly** happen every `time space` game days.
   * `chance` // this is a percentage (floating number between 0 and 1), that determines the chance a discount has to happen every `time space` days.
