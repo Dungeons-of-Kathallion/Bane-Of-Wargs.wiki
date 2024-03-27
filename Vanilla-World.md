@@ -14,3 +14,5 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 > Oh! And also don't forget about the Ents! The Ents, these creatures are searching for the Entwives, because they've lost them. They now wander in today's forests, and sometimes turns corrupted.”
 >
 > extract of a game dialog
+
+## Stall Island
