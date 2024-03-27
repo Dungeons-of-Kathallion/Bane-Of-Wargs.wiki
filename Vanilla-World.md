@@ -1,6 +1,6 @@
 # Introduction
 
-In this wiki page, you'll learn about the vanilla word. We'll go over the different regions of the map and their "personality". Note that this is the planned vanilla plot, and some part of the documentation here may not be implemented by now, or may be chance in the future. Here's the representative map of the world, which's used in the vanilla game:
+In this wiki page, you'll learn about the vanilla word. We'll go over the different regions of the map and their "personality", and then the different cities and enemies that you'll find there. Note that this is the planned vanilla plot, and some part of the documentation here may not be implemented by now, or may be chance in the future. Here's the representative map of the world, which's used in the vanilla game:
 
 ![image](https://image.com/image.png)
 
@@ -34,3 +34,11 @@ The Stall Fields are a mostly agricultural region, with its humongous wheat fiel
 ### Goro Mounts
 
 This great region is split in 3 layers: the outer layer, which's called the Edge Of The Goro Mounts, the mid-layer, which's called the Goro Mounts, and the core layer, which's called the Goro Mounts Peaks. The outer layer, is a stony and desert region, where won't find any living there, if you don't take in count the stones giants. The mid-layer, is the home of many Dwarfs habitations, who're often built directly inside of the rock of the mountains. There's a famous and well-known dwarf stable there, it's called the Humil Dwarf Stable, which's named after the current dwarf king of the Goro Mounts. This stable is famous for selling and training bear mounts! The core layer, the peaks of the Goro Mounts is the location of the Humil Mines, the dwarfs mines of the king Humil.
+
+### Gerud Desert
+
+A huge arid desert: the Gerud Desert. This region is the second biggest region of the Stall Island, who covers most of the western part of the island. The Gerud Desert is for sure a not welcoming place: when traveling there, you'll find many south pillagers on your way, as well as desert undeads, trolls and mumakils. While the Gerud Desert might be a really dangerous place, there's the greatest town of the island there: Los Gerudos. This city has everything you'll ever need: an horse, donkey and camel stable, an hostel, a church, a forge, a blacksmith, and a great harbor. This's the most developed city in the Stall Island.
+
+### Badlands
+
+The Badlands is an extended part of the Gerud Desert, which's totally uninhabited by humans. This place is totally unwelcoming and you'll find nothing there, except enemies.
