@@ -29,4 +29,4 @@ The Californ Woods, is one of the greatest forest of the archipelago and probabl
 
 ### Stall Fields
 
-The Stall Fields are a mostly agricultural region, with its humongous wheat fields. This region is for the most part empty in civilization, but you'll find a small village: the Cocorico Village, which still has a decent hostel and blacksmith. The Stall Fields, is -- compared to the others regions -- a pretty safe place to be, due to the fact that common enemies like Orks, Goblins and wargs aren't really present in this region, because of the lack of human to raid.
+The Stall Fields are a mostly agricultural region, with its humongous wheat fields. This region is for the most part empty in civilization, but you'll find a small village: the Cocorico Village, which still has a decent hostel and blacksmith. The Stall Fields, is, compared to the others regions, a pretty safe place to be, due to the fact that common enemies like Orks, Goblins and wargs aren't really present in this region, because of the lack of human to raid.
