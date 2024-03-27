@@ -16,3 +16,11 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 > extract of a game dialog
 
 ## Stall Island
+
+This is where the player starts. This island is split in 7 different regions: the Forlindon Woods, the Californ Woods, the Stall Fields, the Goro Mounts, the Gerud Desert, the Badlands and the Mangrove Wastes. Each one of these regions have its own landscapes, civilization and danger. The Stall Island is the island of the archipelago that's the most varied environments and landscapes.
+
+The Forlindon Woods is the smallest and the quietest region of this island, this small forest is the home of a small town: the Ayar Town. The Forlindon Woods is the region of the island that's the most at north and west at the same time. The Forlindon Woods are a pretty safe place, except that some wargs can give you some trouble if you go too far in the woods at night time.
+
+The Californ Woods, is one of the greatest forest of the archipelago and probably in the world too. This forest occupies most of the west part of the island, being in contact with the Forlindon Woods, the Stall Fields, the Goro Mounts and the Mangrove Wastes. The New Hyru city is settled up in the west coasts of the Californ Woods, which're a place of beautiful beaches. The great Seaside Harbor is settled up in these coasts, as well as the Seaside Hostels. The Californ Woods were once inhabited by woods elves, but they've left this place, three centuries ago, to flee the evil forces: indeed, the Californ Woods are now a hazardous and risky place to go at night time: you'll find many Orks, wargs, Goblins, corrupted Ents and even giant spiders.
+
+The Stall Fields are a mostly agricultural region, with its humongous wheat fields. This region is for the most part empty in civilization, but you'll find a small village: the Cocorico Village, which still has a decent hostel and blacksmith. The Stall Islands, are -- compared to the others regions --
