@@ -11,7 +11,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 > “The elves are for sure the highest species, who're here in the world for milleniums, who're immortals. The dwarfs, who live in their great mines, in the highest mountains of the world, have the greatest blacksmiths and forges. The men are selfish, liars, men have been working with the evil forces in the past, but there's also good in them: they're team workers and they always care about each others. The orks and the goblins are evil creatures, who, in the past, were elves, who've been changed by the evil wizards.
 > 
 > And what about the Koreth? Well, they live in trees, that they cherish all their life. But what's the meaning of Korath? Well, it's the name they've given to themselves. They live far from other species and intend to avoid men contact.
-> Oh! And also don't forget about the Ents! The Ents, these creatures are searching for the Entwives, because they've lost them. They now wander in today's forests, and sometimes turns corrupted.”
+> Oh! And also don't forget about the Ents! The Ents, these creatures are searching for the Entwives, because they've lost them. They now wander in today's forests, and sometimes turns corrupted. While the dragons, the greatest creatures of the evil forces, reproduce themselves in the arid lands of the Rhun Island.”
 >
 > extract of a game dialog
 
