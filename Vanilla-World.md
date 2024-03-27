@@ -13,4 +13,4 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 > And what about the Koreth? Well, they live in trees, that they cherish all their life. But what's the meaning of Korath? Well, it's the name they've given to themselves. They live far from other species and intend to avoid men contact.
 > Oh! And also don't forget about the Ents! The Ents, these creatures are searching for the Entwives, because they've lost them. They now wander in today's forests, and sometimes turns corrupted.”
 >
-> extracted from a game plot dialog
+> extract of a game dialog
