@@ -35,7 +35,7 @@
 - [x] Make requirements.txt install when running game if preference `auto update` is set to true
 - [x] Allow dialogs actions to run custom scripts
 - [x] Add 'X' main command to check your active effects
-- [ ] Update enemies lists, so each entry is actually many enemies
+- [x] Update enemies lists, so each entry is actually many enemies
 
 ## Smaller long-term goals
 - [x] Update gameplay shots once v0.0.1 goals are all done
@@ -68,7 +68,7 @@
 - [x] Upgrade the game data update process
 - [x] Create a new class to handle basic functions to print stuff or ask input
 - [ ] Extreme specific checks for every data type
-- [ ] Add selling map zones discounts
+- [x] Add selling map zones discounts
 - [x] Add some kind of grocery store, where you wan buy/sell anything, at a random price
 
 ## Denied Features
