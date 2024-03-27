@@ -6,7 +6,7 @@
 * [Game Preferences](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Preferences)
 * [The World Of Bane Of Wargs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Vanilla-World)
 
-## CONTRIBUTING TO THE BASE GAME
+## CONTRIBUTING
 * [GitHub PRs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pulls)
 * [Milestones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestones)
 * [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
