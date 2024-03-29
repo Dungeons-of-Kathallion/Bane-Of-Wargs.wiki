@@ -32,6 +32,7 @@ These special text code all begin with a `$` character, followed by a color name
 | `$GRAY` | \033[1;30m |
 | `$LIGHT_GRAY` | \033[38;2;192;192;192m |
 | `$KHAKI` | \033[38;2;240;230;140m |
+| `$SILVER` | \033[38;2;245;245;245m |
 
 
 ## Testing
