@@ -45,7 +45,7 @@ To start a new game, you'll need to create a new save. In order to do that, you 
 
 </details>
 
-In the current version of Bane Of Wargs, the game is not saved automatically. Your save will be saved when exiting the game properly with the ['Q' command](#q-quit) or by running the ['K' command](#k-backup). The game also contains a backup of your save in case, in your save folder, located in your user's config folder. For linux users it's in the `~/.config/Bane-Of-Wargs/` directory.
+In the current version of Bane Of Wargs, the game is not saved automatically. Your save will be saved when exiting the game properly with the ['Q' command](#q-quit) or by running the ['K' command](#k-backup). The game also contains a backup of your save in case, in your save folder, located in your user's config folder. For linux users it's in the `~/.config/Bane-Of-Wargs/` directory. You also have the possibility to create your own backup of your save at certain points of the game, with the 'Manage Saves' menu.
 
 # Things To Do On A Map Point
 
