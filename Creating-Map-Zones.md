@@ -482,6 +482,8 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 
 ## Dungeons
 
+_Hint: check the [Gameplay Guide 'dungeons' header](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#dungeons) for an explanation of dungeons._
+
 ```html
 <zone id>:
   name: <zone displayed name(str)>
