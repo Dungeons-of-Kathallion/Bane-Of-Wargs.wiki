@@ -42,3 +42,7 @@ A huge arid desert: the Gerud Desert. This region is the second biggest region o
 ### Badlands
 
 The Badlands is an extended part of the Gerud Desert, which's totally uninhabited by humans. This place is totally unwelcoming and you'll find nothing there, except enemies.
+
+### Mangrove Wastes
+
+Similar to the Baldands, the Mangrove Wastes are desert lands, full of deep swamps, which're risky to travel with the huge amount of undeads there. Some elf legends say that once upon a time, a great battle between elves, men and orks occurred there; that long battle lasted for two months, two months of pain and deaths. Even if the elves happened to defeat the alliance of men and orks, many soldiers of every side were killed. That'd be why this ancient field of wheat, which was similar to the Stall Fields, became an huge swampy waste, due to the many dead bodies, that infected this place...
