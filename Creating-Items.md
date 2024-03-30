@@ -302,7 +302,7 @@ First, like others items you'll create a new dictionary in the `item.yaml` file:
 ```html
 type: "Utility:
 key: <string of the text to enter to run the script(str)>
-script name: <the name of the script we'll create later(str)> # use '<name>.py'
+script name: <the name of the script you will create later(str)> # use '<name>.py'
 gold: <price(float)>
 arguments:
 - <argument id(str)>
