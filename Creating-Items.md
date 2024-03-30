@@ -304,7 +304,7 @@ type: "Utility:
 key: <string of the text to enter to run the script(str)>
 script name: <the name of the script you will create later(str)> # use '<name>.py'
 gold: <price(float)>
-arguments:
+arguments:  # not required
 - <argument id(str)>
 ```
 Note: you can find the possible arguments at [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables). Note that you can also import from your utility script a game's [source code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/source) class and then use its functions or static variables. If your script doesn't require any argument, don't put the `argument` key in the item definition.
