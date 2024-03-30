@@ -18,6 +18,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 - [Castles](#castles)
 - [Grocery Stores](#grocery-stores)
 - [Harbors](#harbors)
+- [Dungeons](#dungeons)
 
 ## Generic Zones
 
