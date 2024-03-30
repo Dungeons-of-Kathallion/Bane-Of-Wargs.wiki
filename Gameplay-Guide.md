@@ -10,6 +10,7 @@
 * [Diary](#diary)
 * [Combat](#combat)
 * [Upgrading Your Equipment](#upgrading-your-equipment)
+* [Dungeons](#dungeons)
 
 In this gameplay guide, I'll go over how to start a new game and creating saves, loading plugins etc... Then what commands you can run while in a map point, what are the player stats, the some traveling tips & tricks. After, I'll go over inventory and mount management, after that tasks/missions, then some explanation of the diary and finally, the combat system and how to upgrade equipment. It's also recommended to check the [Vanilla World](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Vanilla-World) wiki page, to learn about the vanilla game data world and civilizations.
 
