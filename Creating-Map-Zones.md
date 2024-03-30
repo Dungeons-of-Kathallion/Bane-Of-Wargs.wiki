@@ -479,3 +479,70 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
   * discount
     * `max dropoff` // the maximum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at maximum). _Note that you need to take in count the map zone `cost value` coefficient._
     * `min dropoff` // the minimum dropoff percentage that can possibly happen (floating number between 0 and 1 ex: .35 means a -35% dropoff at minimum). _Note that you need to take in count the map zone `cost value` coefficient._
+
+## Dungeons
+
+```html
+<zone id>:
+  name: <zone displayed name(str)>
+  description: <zone description(str)>
+  type: "dungeon"
+  map:
+    map full: |  # the vanilla template but you can use anyone you'd like
+      x__________x
+      |          |
+      |          |
+      |          |
+      |          |
+      x__________x
+    map raw: |  # the vanilla template but you can use anyone you'd like
+      x__________x  # the map raw key isn't required, it's just to keep
+      |          |  # a clear map without the yaml data color codes
+      |          |  # that're in the map full key
+      |          |
+      |          |
+      x__________x
+  enemy spawning: <enemy list id(str)>
+  dungeon:
+    name: <display name(str)>
+    dungeon map: <path to imgs file(str)>
+    rooms number: <number of rooms(int)>
+    reward dialog: <ran dialog(str)>
+    rooms:
+      <room id>:
+        room type: <fight | boss-fight | enigma(str)>
+        room digit: <number of the room(int)>
+        room fight data:  # for 'fight' & 'boss-fight' types
+          enemy list spawn: <enemy list id(str)>
+          no run away: <false | true(bool)>
+          item reward: <items id(list)>  # not required
+          gold reward: <gold given(float)>  # not required
+        room enigma data:  # for 'enigma' type
+          script name: <script.py(str)>
+          arguments: <arguments id(str)>  # not required
+```
+
+* `name` // here you'll enter the display name of the map zone.
+* `description` // here you'll enter a clear and concise description of the map zone that'll be displayed in the [player's diary](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#d-diary).
+* `type` // here you'll enter the map zone type: dungeon.
+* map
+  * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
+  * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `enemy spawning` // this determines which [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to spawn at night when the player meets an enemy. This field isn't required: if you don't specify it, it's by the default the 'generic' enemy list id which'll be chosen.
+* dungeon
+  * `name` // the display name of the dungeon.
+  * `dungeon map` // the name of the file at the `imgs/` folder to [display as a map](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying).
+  * `rooms number` // the total number of rooms of this dungeon.
+  * `reward dialog` // the [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) to run when completing this dungeon.
+  * rooms
+    * `<room id>`
+      * `room type` // the type of this room, either 'fight', 'boss-fight' or 'enigma'.
+      * `room digit` // the number of this room.
+      * room fight data // only for rooms of types 'fight' or 'boss-fight'.
+        * `enemy list spawn` // the [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) id to use to make enemies spawn.
+        * `no run away` // determines if the player's able to flee from battle in this room. Either `true` or `false`.
+        * `item reward` // the list of [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) id to give to the player. This field isn't required.
+        * `gold reward` // the amount of gold to give to the player. This field isn't required.
+      * room enigma data // only for rooms of type 'enigma'.
+        * `script name` // the name of your custom script in the `scripts/` directory, **with the extension (.py)**.
+        * `arguments` // the list of [game re-usable variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables) to give to that script. This field isn't required.
