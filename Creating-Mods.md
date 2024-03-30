@@ -27,7 +27,7 @@ plugins/
 |-- Expample Plugin/
 |   |-- imgs/ # where you find all '.txt' files, for in-game ascii thumbnails
 |   |   |-- [...]
-|   |-- scripts/ # where you find all python scripts for utilities items
+|   |-- scripts/ # where you find all python scripts for utilities items, dialog custom events or dungeons enigma rooms
 |   |   |-- [...]
 |   |-- dialog.yaml # where you find all dialogs definitions
 |   |-- drinks.yaml # where you find all drinks definitions
