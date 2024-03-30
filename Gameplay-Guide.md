@@ -27,7 +27,7 @@ To start a new game, you'll need to create a new save. In order to do that, you 
   - less enemy night spawning chance (10%)
   - increased critical hit chance for player (5%)
   - decreased critical hit chance for enemies (5%)
-  - enemy spawning rage decreased
+  - enemy spawning range decreased
 - **Normal:**
   - normal chance of running away in fights
   - normal enemies damage
@@ -41,7 +41,7 @@ To start a new game, you'll need to create a new save. In order to do that, you 
   - increased enemy night spawning chance (10%)
   - decreased critical hit chance for player (5%)
   - increased critical hit chance for enemies (5%)
-  - enemy spawning rage increased
+  - enemy spawning range increased
 
 </details>
 
