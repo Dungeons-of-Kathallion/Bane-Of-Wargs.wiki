@@ -6,7 +6,7 @@ So, an enemy category definition has only 2 attributes: an id and a list of stri
 
 # Explanation
 
-In every enemy list, you find different entries, which're pools, that afterwards randomly pick enemies from himself. The game engine will go through every pools one by one, and run a random percentage calculation, until one of the pools get chosen. Once a pool's chosen, the game engine randomly determine how many enemies there'll be, following on the enemies rate dictionary. After that, it'll look through the enemies spawns dictionary and run a random percentage calculate, to determine if the current [enemy](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) should be picked up, until there're enough enemies.
+In every enemy list, you find different entries, which're pools, that afterwards randomly pick enemies from itself. The game engine will go through every pools one by one, and run a random percentage calculation, until one of the pools get chosen. Once a pool's chosen, the game engine randomly determine how many enemies there'll be, following on the enemies rate dictionary. After that, it'll look through the enemies spawns dictionary and run a random percentage calculate, to determine if the current [enemy](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) should be picked up, until there're enough enemies.
 
 An example of an enemy category definition:
 
