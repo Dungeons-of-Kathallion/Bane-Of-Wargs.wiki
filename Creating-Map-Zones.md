@@ -41,6 +41,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
       |          |
       |          |
       x__________x
+  enemy spawning: <enemy list id(str)>
 ```
 
 * `name` // here you'll enter the display name of the map zone.
@@ -49,6 +50,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
 * map
   * `map full` // here you'll enter a multi-string that is the map zone representative ASCII art-image. This can contain [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes).
   * `map raw` // this field is used in the vanilla game data to stores the map ASCII art without the [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes). This field isn't required.
+* `enemy spawning` // this determines which [enemy list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to spawn at night when the player meets an enemy. This field isn't required: if you don't specify it, it's by the default the 'generic' enemy list id which'll be chosen.
 
 ## Villages
 
