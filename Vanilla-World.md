@@ -65,4 +65,4 @@ The Shire is a land of men, which've moved here a few decades ago, for the purpo
 
 ### Death Mountain
 
-This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as before. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region.
+This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as in the past. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region.
