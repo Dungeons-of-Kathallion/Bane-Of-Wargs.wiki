@@ -510,6 +510,7 @@ _Hint: check the [Gameplay Guide 'dungeons' header](https://github.com/Dungeons-
     dungeon map: <path to imgs file(str)>
     rooms number: <number of rooms(int)>
     reward dialog: <ran dialog(str)>
+    no escape: <false | true(bool)>
     rooms:
       <room id>:
         room type: <fight | boss-fight | enigma(str)>
@@ -536,6 +537,7 @@ _Hint: check the [Gameplay Guide 'dungeons' header](https://github.com/Dungeons-
   * `dungeon map` // the name of the file at the `imgs/` folder to [display as a map](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying).
   * `rooms number` // the total number of rooms of this dungeon.
   * `reward dialog` // the [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) to run when completing this dungeon.
+  * `no escape` // determines if the player is able to exit this dungeon or not, until it's completed (let the player flee the dungeon).
   * rooms
     * `<room id>`
       * `room type` // the type of this room, either 'fight', 'boss-fight' or 'enigma'.
