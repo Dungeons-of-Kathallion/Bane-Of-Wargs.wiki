@@ -15,6 +15,8 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 >
 > extract of a game dialog
 
+---
+
 ## Stall Island
 
 This is where the player starts. This island is split in 7 different regions: the Forlindon Woods, the Californ Woods, the Stall Fields, the Goro Mounts, the Gerud Desert, the Badlands and the Mangrove Wastes. Each one of these regions have its own landscapes, civilization and danger. The Stall Island is the island of the archipelago that's the most varied environments and landscapes.
@@ -46,3 +48,21 @@ The Badlands is an extended part of the Gerud Desert, which's totally uninhabite
 ### Mangrove Wastes
 
 Similar to the Baldands, the Mangrove Wastes are desert lands, full of deep swamps, which're gnarly to travel with the huge amount of undeads there. Some elf legend says that once upon a time, a great battle between elves, men and orks occurred there; that long battle lasted for two months, two months of pain and deaths. Even if the elves happened to defeat the alliance of men and orks, many soldiers of every side were killed. That'd be why this ancient field of wheat, which was similar to the Stall Fields, became an huge swampy waste land, due to the many dead bodies, that infected this place, and now haunt it...
+
+---
+
+## Shire Island
+
+The Shire Island is the second largest island in the Kathallion Archipelago. This island is split in 3 regions: the Elf Lands, The Shire and the uninhabited Death Mountain. The Shire Island is inhabited for the most part by Elves, but also by men and some Orks. Even though of the presence of a green dragon in the Death Mountain, this island is probably the most peaceful of the archipelago.
+
+### Elf Lands
+
+These lands have been discovered by the elves centuries ago, and they still inhabit this region at this day. The Elf Lands region's characterized by its rare landscape: the "flatland" landscape. The "flatland" landscape is unique to this region and island, and it cannot be found anywhere else. The Elf Lands are wide lands, full with huge grass and great trees, with golden leaves, that seem to not stop, because of the flatness of these lands. It's considered by the elf has the most beautiful place of the world, similar to heavens. Plus, the sea that surrounds the island cannot be any more blue. In this region, you'll find the great elf castle of Almana, and its forge, which're famous around the foreign world, and the archipelago.
+
+### The Shire
+
+The Shire is a land of men, which've moved here a few decades ago, for the purpose of looking forward to working with the elves that were already present here for a long time. Any respectable blacksmith or forge man have already heard the stories about the great Almana Forge, in the Elf Lands, which's the greatest forge the elves have ever built, and the greatest forge the men have never built. Aside from that, The Shire is a small land of hills, which then lead to a peaceful beach. There's also a pretty nice village near the Shire Beaches. Some legend says that a beast known as the 'Shire Flying Beast', which'd be the last still living green dragon species, would be sleeping for decades under the Shire Hills, waiting for a brave hero to wake him up.
+
+### Death Mountain
+
+This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as before. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region.
