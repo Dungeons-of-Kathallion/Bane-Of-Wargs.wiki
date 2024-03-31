@@ -7,7 +7,7 @@
   * [Consumables](#consumables)
   * [Utilities](#utilities)
   * [Bags](#bags)
-  * [Foods](#foods)
+  * [Food](#food)
   * [Keys](#keys)
   * [Notes](#notes)
   * [Maps](#maps)
@@ -42,7 +42,7 @@ There are currently 13 different categories of items in the game:
 - `Consumables` // items like potions.
 - `Utilities` // items that have special actions like the map.
 - `Bags` // items that increase the player's inventory size.
-- `Foods` // items that heal some health.
+- `Food` // items that heal some health.
 - `Keys` // items that unlock new places of the map.
 - `Notes` // items that just display text.
 - `Maps` // items to display an ASCII art.
@@ -257,7 +257,7 @@ This is the list of the required items to upgrade up to the current weapon upgra
 
 ## Consumables
 
-Consumables are items that are consumed to gain health and sometimes, to gain extra max health bonuses and other effects. Check the [Gameplay guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#inventory-management) to know the effects that exists. Even if consumables are often potions in the vanilla game data, you could also make a cooked beef item be a consumable, even if it should be more in the [foods](#foods) category. Note consumables visual name are the dictionary id, unlike [weapons](#weapons) and [armor pieces](#armor-pieces). Here are all the attributes that a consumable can have and should have:
+Consumables are items that are consumed to gain health and sometimes, to gain extra max health bonuses and other effects. Check the [Gameplay guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#inventory-management) to know the effects that exists. Even if consumables are often potions in the vanilla game data, you could also make a cooked beef item be a consumable, even if it should be more in the [food](#food) category. Note consumables visual name are the dictionary id, unlike [weapons](#weapons) and [armor pieces](#armor-pieces). Here are all the attributes that a consumable can have and should have:
 
 ```html
 type: "Consumable"
@@ -353,9 +353,9 @@ description: <a clear and concise description(str)>
 ```
 A clear and concise description of the item. Is displayed on the player's inventory management UI.
 
-## Foods
+## Food
 
-Foods items are crucial to the player, restoring his health for a small cost, compared to [consumables](#consumables). Foods items have basically the same attributes as [consumables](#consumables), the only difference being is that foods item are not named 'consumables' and that're no effects applied when consuming food items. Here are all the attributes a food item can have and should have:
+Food items are crucial to the player, restoring his health for a small cost, compared to [consumables](#consumables). Food items have basically the same attributes as [consumables](#consumables), the only difference being is that food item are not named 'consumables' and that're no effects applied when consuming food items. Here are all the attributes a food item can have and should have:
 
 ```html
 type: "Food"
