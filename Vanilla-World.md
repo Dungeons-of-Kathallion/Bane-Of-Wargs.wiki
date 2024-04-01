@@ -67,6 +67,8 @@ The Shire is a land of men, which've moved here a few decades ago, for the purpo
 
 This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as in the past. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region.
 
+---
+
 ## Korath Island
 
 This island is named after the people who live here: the Koreth. This island is the only place in the archipelago where you'll be able to find any Korath being. The Koreth are not well-known and they don't have any contact with other civilizations. The Koreth live in tiny houses, built inside of trees, kinda like some birds. That's the only thing the other civilizations know about the Koreth. None has really ever seen a Korath, and even the greatest explorers and adventurers don't know much about them. Some legend says that the Koreth have taught the trees to talk and think, making them Ents.
