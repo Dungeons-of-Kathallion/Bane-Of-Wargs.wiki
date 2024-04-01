@@ -61,7 +61,7 @@ These lands have been discovered by the elves centuries ago, and they still inha
 
 ### The Shire
 
-The Shire is a land of men, which've moved here a few decades ago, for the purpose of looking forward to working with the elves that were already present here for a long time. Any respectable blacksmith or forge man have already heard the stories about the great Almana Forge, in the Elf Lands, which's the greatest forge the elves have ever built, and the greatest forge the men have never built. Aside from that, The Shire is a small land of hills, which then lead to a peaceful beach. There's also a pretty nice village near the Shire Beaches. Some legend says that a beast known as the 'Shire Flying Beast', which'd be the last still living green dragon species, would be sleeping for decades under the Shire Hills, waiting for a brave hero to wake him up.
+The Shire is a land of men, which've moved here a few decades ago, for the purpose of looking forward to working with the elves that were already present here for a long time. Any respectable blacksmith or forge man have already heard the stories about the great Almana Forge, in the Elf Lands, which's the greatest forge the elves have ever built, and the greatest forge the men have never built. Aside from that, The Shire is a small land of hills, which then leads to a peaceful beach. There's also a pretty nice village near the Shire Beaches. Some legend says that a beast known as the 'Shire Flying Beast', which'd be the last still living green dragon species, would be sleeping for decades under the Shire Hills, waiting for a brave hero to wake him up.
 
 ### Death Mountain
 
