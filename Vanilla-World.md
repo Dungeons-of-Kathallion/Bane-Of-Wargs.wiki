@@ -82,3 +82,9 @@ This region of the Korath Island is constituted of wheat fields and a white beac
 ### Koreth Canyons
 
 The Koreth Canyons is a rough terrain, which contains many faults and canyons, making this place uninhabitable, due to the eventual earthquakes. Despite its rough terrain, there's still a small forest that's located near the northern coasts, where a small Korath village takes place.
+
+---
+
+## Rhun Island
+
+TODO
