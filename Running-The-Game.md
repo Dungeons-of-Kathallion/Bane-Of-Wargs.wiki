@@ -1,10 +1,12 @@
 Running the game is very simple, you just need to install required modules and run the game through the command line!
 
 ### Step-By-Step
+
 1. Clone the repository
 2. Open up your usual terminal (if you never used any terminal, bro really?)
 3. Download all required python modules
 4. Run the `map.py` script
+5. Check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide)
 
 #### Bash Shell
 ```bash
