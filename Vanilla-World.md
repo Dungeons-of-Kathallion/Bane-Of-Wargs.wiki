@@ -11,7 +11,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 > “The elves are for sure the highest species, who're here in the world for milleniums, who're immortals. The dwarfs, who live in their great mines, in the highest mountains of the world, have the greatest blacksmiths and forges. The men are selfish, liars, men have been working with the evil forces in the past, but there's also good in them: they're team workers and they always care about each others. The orks and the goblins are evil creatures, who, in the past, were elves, who've been changed by the evil wizards.
 > 
 > And what about the Koreth? Well, they live in trees, that they cherish all their life. But what's the meaning of Korath? Well, it's the name they've given to themselves. They live far from other species and intend to avoid men contact.
-> Oh! And also don't forget about the Ents! The Ents, these creatures are searching for the Entwives, because they've lost them. They now wander in today's forests, and sometimes turns corrupted. While the dragons, the greatest creatures of the evil forces, reproduce themselves in the arid lands of the Rhun Island.”
+> Oh! And also don't forget about the Ents! The Ents, these creatures are searching for the Entwives, because they've lost them. They now wander in today's forests, and sometimes turns corrupted. While the dragons, the greatest creatures of the evil forces, breed in the arid lands of the Rhun Island.”
 >
 > extract of a game dialog
 
@@ -87,4 +87,12 @@ The Koreth Canyons is a rough terrain, which contains many faults and canyons, m
 
 ## Rhun Island
 
-TODO
+This island, is the most dangerous and risky one of the archipelago. This's the location where dragons breed, before attacking some dwarf mines or elf castle. The Rhun Island is split in 3 regions: the Rhun Lands, the Beleriand Fields and the Eryn Mountain. The Rhun Island is characterized by arid and desert lands, which're often desolated and old. The dragons have made this island pretty much uninhabitable for any species, except themselves, goblins and their cousins like orks of trolls. You're pretty sure to get attacked by a few dragons if you decide to go there. Only the bravest elf heroes would dare going there.
+
+A dwarf king had tried to conquer the northwestern part of the island, he decided to go himself, with a considerable amount of his army, to the island and settle a basic camp there, in order to develop mines and finally access to the huge amount of gold this island has, hidden under to ground.
+
+### Rhun Lands
+
+This region has the perfect conditions for dragons to breed, that's why they often stay on this part of the island, even though there's many other dragons in every corner of the island. The region of the Rhun Island is therefore full of dragons, waiting for their maturity to fly to any mountain, that's inhabited by either men, elves, dwarfs, and even orks, to then dislodge its inhabitants and sleep for the rest of their life there, until a brave hero come defy and kill them.
+
+### Beleriand Fields
