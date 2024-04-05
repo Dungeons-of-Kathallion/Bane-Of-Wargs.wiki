@@ -96,3 +96,9 @@ A dwarf king had tried to conquer the northwestern part of the island, he decide
 This region has the perfect conditions for dragons to breed, that's why they often stay on this part of the island, even though there's many other dragons in every corner of the island. The region of the Rhun Island is therefore full of dragons, waiting for their maturity to fly to any mountain, that's inhabited by either men, elves, dwarfs, and even orks, to then dislodge its inhabitants and sleep for the rest of their life there, until a brave hero come defy and kill them.
 
 ### Beleriand Fields
+
+The Beleriand Field is a large wasteland region, that's been inhabited in the past, but who's now uninhabited, since its inhabitants fled away from the dragons that were starting to gain territory on the island, and started attacking pretty much every city in the southwestern part of the island. Many men have tried to reconquer these lands, for the purpose of building and settling forts, in order to chase the dragons away; but they all died or escaped from the island. None really knows about what's present in this region; some men think they're now ork encampments, some elves think that it's just an arid land, where calm and hotness rules, and some dwarfs think there's many treasures hidden in dungeons in the Beleriand Lands.
+
+### Eryn Mountain
+
+Also known as the "Lonely Mountain", this mountain is famous for the fact that this mountain is a huge and single mountain, in the middle of the Beleriand Fields. For a long time, it's been inhabited by a dwarf king, renowned "Thorus", and it was a prosperous time. But then a day, a dragon, known as "Smauj", suddenly landed on the great mountain, making the pines of the near forest (that's now burned and non-existent), the Eryn Woods shake and convulse. Many brave soldiers tried to defeat the dragon, but that all died. The dragon is now probably sleeping in the mountain, on the great gold treasuries of the dwarf king.
