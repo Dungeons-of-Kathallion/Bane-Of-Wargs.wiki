@@ -109,6 +109,7 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
         known zones: <map zones id(list)>
         known npcs: <npcs id(list)>
         has items: <items id(list)>
+        random: <percentage(float)>
 ```
 
 ## Text Replacements
