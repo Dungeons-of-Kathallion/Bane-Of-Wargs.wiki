@@ -28,6 +28,7 @@ These pages generally describe the game syntax in accordance with the [yaml synt
 
 There may be possibility to choose either [`yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax) or [`toml`](https://toml.io/en/) in the future. Maybe also [`json`](https://www.w3schools.com/js/js_json_syntax.asp).
 
+* [Yaml Syntax](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax)
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
 * [Creating Starts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Starts)
 * [Creating Map Points](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Points)
