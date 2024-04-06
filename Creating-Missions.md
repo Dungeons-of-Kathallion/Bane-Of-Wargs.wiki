@@ -90,6 +90,7 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
     known zones: <map zones id(list)>
     known npcs: <npcs id(list)>
     has items: <items id(list)>
+    random: <percentage(float)>
   on <offer | complete | fail>: # not required
     dialog: <dialog id(str)>
     payment: <gold addition(float)>
@@ -184,7 +185,7 @@ Conditions can be checked at several times during a mission: when the mission is
 | `known zones`       | // the map zones that are required to be in the player diary                                      |
 | `known npcs`        | // the npcs that are required to be in the player diary                                           |
 | `has items`         | // the items that are required                                                                    |
-
+| `random`            | // the percentage of chance that the player has to get the mission offered, if all other conditions are good |
 # Mission Enemies
 
 Mission enemies are enemies that are spawned by a mission at a specific condition.
@@ -232,6 +233,7 @@ to <spawn | despawn>: # not required
   known zones: <map zones id(list)>
   known npcs: <npcs id(list)>
   has items: <items id(list)>
+  random: <percentage(float)>
 ```
 All the attributes that are required to make that mission enemy spawn or despawn. Check the [Conditions](#conditions) heading for conditions explanation.
 
