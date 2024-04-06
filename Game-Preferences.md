@@ -26,7 +26,7 @@ auto update: <true | false(bool)>
 logging level: <level(0<int<4)>
 game data download:
   branch: <commit | branch name | tag name(str)>
-  org: <github account/organization name(str)>
+  org: <github account or organization name(str)>
   repository: <repository name(str)>
 ```
 
