@@ -56,8 +56,8 @@ Here is the full syntax:
 * `cost value` // this is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
 * `speech` // here you'll list every phrases the NPC will output when encountered.
 * sells
-  * `drinks` // here you'll list every [drinks](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) you want this NPC to sell.
-  * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to sell.
+  * `drinks` // here you'll list every [drinks](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) you want this NPC to sell. Put "- None" for none.
+  * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to sell. Put "- None" for none.
 * buys
-  * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to buy.
+  * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to buy. Put "- None" for none.
 * `description` // here you'll put the description of the NPC that will display on the player's diary.
