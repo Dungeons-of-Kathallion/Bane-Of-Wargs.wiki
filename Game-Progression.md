@@ -38,7 +38,7 @@
 - [x] Add 'X' main command to check your active effects
 - [x] Update enemies lists, so each entry is actually many enemies
 - [x] Revamp plugin system
-- [ ] Handle game parsing errors
+- [x] Handle game parsing errors
 
 ## Smaller long-term goals
 - [x] Update gameplay shots once v0.0.1 goals are all done
