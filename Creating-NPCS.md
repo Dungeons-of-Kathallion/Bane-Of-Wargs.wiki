@@ -44,11 +44,11 @@ Here is the full syntax:
   name: <displayed name(str)>
   cost value: <cost value(float)>
   speech: <strings to display(list)>
-  sells: # not required
-    drinks: <drinks id(list)>
-    items: <items id(list)>
-  buys # not required
-    items: <items id(list)>
+  sells:
+    drinks: <drinks id(list)>  # put "- None" for none
+    items: <items id(list)>  # put "- None" for none
+  buys
+    items: <items id(list)>  # put "- None" for none
   descriptions: <a clear and concise description(str)>
 ```
 
