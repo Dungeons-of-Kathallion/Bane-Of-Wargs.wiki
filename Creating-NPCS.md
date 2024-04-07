@@ -59,5 +59,5 @@ Here is the full syntax:
   * `drinks` // here you'll list every [drinks](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks) you want this NPC to sell. Put "- None" for none.
   * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to sell. Put "- None" for none.
 * buys
-  * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to buy. Put "- None" for none.
+  * `items` // here you'll list every [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) you want this NPC to buy from the player. Put "- None" for none.
 * `description` // here you'll put the description of the NPC that will display on the player's diary.
