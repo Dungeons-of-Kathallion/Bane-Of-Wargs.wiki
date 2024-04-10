@@ -400,7 +400,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
       x__________x
   cost value: <coefficient(float)>
   news: <texts(list)>
-  sold items: <items id(list)>
+  items sold: <items id(list)>
   discounts:
     time space: <game days(float)>
     chance: <percentage(float)>
