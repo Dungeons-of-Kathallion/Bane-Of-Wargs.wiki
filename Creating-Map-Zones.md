@@ -42,7 +42,7 @@ The only zone types who change of yaml keys, are the interactive ones such as vi
       |          |
       |          |
       x__________x
-  enemy spawning: <enemy list id(str)>
+  enemy spawning: <enemy list id(str)>  # not required
 ```
 
 * `name` // here you'll enter the display name of the map zone.
