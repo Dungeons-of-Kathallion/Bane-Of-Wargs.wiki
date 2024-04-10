@@ -31,9 +31,9 @@ In this page, you'll find in a table every [map zone](https://github.com/Dungeon
 | Badlands Landforms    | `≡`             | 19        |
 | Flatlands             | `#`             | 20        |
 | Beach                 | `≡`             | 21        |
-| Plain Canyon          | `«`             | 22        |
-| Desert Canyon         | `«`             | 23        |
-| Rocky Canyon          | `«`             | 24        |
+| Plains Canyon         | `«`             | 22        |
+| Desert Canyons        | `«`             | 23        |
+| Rocky Canyons         | `«`             | 24        |
 | Back Rocky Canyon     | `«`             | 25        |
 | Village               | `⌂`             | 26        |
 | Hostel                | `⌂`             | 27        |
