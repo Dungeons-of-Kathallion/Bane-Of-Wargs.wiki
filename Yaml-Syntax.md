@@ -38,16 +38,16 @@ More complicated data structures are possible, such as lists of dictionaries, di
     name: Martin D'vloper
     job: Developer
     skills:
-      - python
-      - perl
-      - pascal
+    - python
+    - perl
+    - pascal
 - tabitha:
     name: Tabitha Bitumen
     job: Developer
     skills:
-      - lisp
-      - fortran
-      - erlang
+    - lisp
+    - fortran
+    - erlang
 ```
 
 Dictionaries and lists can also be represented in an abbreviated form if you really want to:
@@ -114,10 +114,10 @@ job: Developer
 skill: Elite
 employed: True
 foods:
-  - Apple
-  - Orange
-  - Strawberry
-  - Mango
+- Apple
+- Orange
+- Strawberry
+- Mango
 languages:
   perl: Elite
   python: Elite
