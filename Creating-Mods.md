@@ -2,6 +2,8 @@ As you may know, the engine of Bane Of Wargs is a variant of the original Dungeo
 
 Your mod should be placed in the `plugins/` directory, which is located in your game config folder. To get your game config folder, while in the game menu, select the `Preferences` button and it will open your preferences which are located in your system game config folder; just search for 'Bane-Of-Wargs' in your root user directory.
 
+How mods work is that their data gets merged with the vanilla game data. So note that you can use already existing vanilla enemies, items and everything, in your own mod data (for example you can re-use vanilla [enemies](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies) for your custom [enemy spawning pool](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories)).
+
 ---
 
 You can simply find your game directory by opening the python environment in your terminal, and running the `import appdirs`, then the `appdirs.user_config_dir(appname='Bane-Of-Wargs')` command. This will output your game directory.
