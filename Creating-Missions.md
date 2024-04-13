@@ -98,7 +98,6 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
     exp addition: <experience addition(float)>
   enemies: # not required
     <mission enemy id>:
-      enemy number: <enemies count(int)>
       enemy category: <enemy category(str)>
       location: <map point digit(int)>
       dialog: <dialog id(str)> # display this dialog on enemy death
@@ -193,7 +192,6 @@ Mission enemies are enemies that are spawned by a mission at a specific conditio
 
 ```html
 <mission enemy id>:
-  enemy number: <enemies count(int)>
   enemy category: <enemy category(str)>
   location: <map point digit(int)>
   dialog: <dialog id(str)> # display this dialog on enemy death
@@ -206,11 +204,6 @@ Mission enemies are enemies that are spawned by a mission at a specific conditio
     has items: <items id(list)>
     random: <percentage(float)>
 ```
-
-```html
-enemy number: <enemies number(int)>
-```
-This is how many enemies the player will have to fight. It must be an integer.
 
 ```html
 enemy category: <enemy category(str)>
