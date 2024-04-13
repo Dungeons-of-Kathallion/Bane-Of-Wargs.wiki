@@ -62,7 +62,7 @@ Here is the full syntax of a dialog definition:
     [...]
   - label 2: # required naming for making it work properly
     [...]
-  scene: <image name in the 'imgs' folder(str)> # not required
+  scene: <image name in the imgs folder(str)> # not required
   use actions: <true | false(bool)>
   actions: # not required
     add attributes: <custom attributes(list)>
