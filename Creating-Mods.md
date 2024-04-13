@@ -22,7 +22,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 You can find examples of mod data in the [`data/`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/data) directory. It's the vanilla content of the game.
 
-_Hint: you can run integration test of your plugin data with the following python script: https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/.github/code_checks/run_yaml_data_tests.py. Make a copy of your .yaml files and store them into a new directory called 'data'. You can then run the script and it'll tell you if anything's wrong._
+_Hint: you can run integration tests of your plugin data with the following python script: https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/.github/code_checks/run_yaml_data_tests.py. Make a copy of your .yaml files and store them into a new directory called 'data', and then download the [schemas](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/tree/master/schemas). You can then run the script and it'll tell you if anything's wrong._
 
 Each mod requires the following file to work:
 
