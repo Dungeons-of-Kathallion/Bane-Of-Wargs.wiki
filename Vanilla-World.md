@@ -105,4 +105,8 @@ Also known as the "Lonely Mountain", this mountain is famous for the fact that t
 
 # Cities And Towns
 
-The Kathallion Archipelago and its islands contain many different cities and towns, which have an interesting story of how they were built and how they got to develop. The following information can help you understand more about some of the game vanilla plot parts, but it's also a ton of interesting information.
+The Kathallion Archipelago and its islands contain many different cities and towns, which have an interesting story of how they were built and how they got to develop. The following information can help you understand more about some of the game vanilla plot parts, but it's also a ton of extra interesting information to have.
+
+## Ayar Town
+
+Ayar Town is the place of birth and live of the player.
