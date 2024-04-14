@@ -15,7 +15,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 >
 > extract of a game dialog
 
----
+# Regions
 
 ## Stall Island
 
@@ -102,3 +102,7 @@ The Beleriand Field is a large wasteland region, that's been inhabited in the pa
 ### Eryn Mountain
 
 Also known as the "Lonely Mountain", this mountain is famous for the fact that this mountain is a huge and single mountain, in the middle of the Beleriand Fields. For a long time, it's been inhabited by a dwarf king, renowned "Thorus", and it was a prosperous time. But then a day, a dragon, known as "Smauj", suddenly landed on the great mountain, making the pines of the near forest (that's now burned and non-existent), the Eryn Woods shake and convulse. Many brave soldiers tried to defeat the dragon, but that all died. The dragon is now probably sleeping in the mountain, on the great gold treasuries of the dwarf king.
+
+# Cities And Towns
+
+The Kathallion Archipelago and its islands contain many different cities and towns, which have an interesting story of how they were built and how they got to develop. The following information can help you understand more about some of the game vanilla plot parts, but it's also a ton of interesting information.
