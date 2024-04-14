@@ -91,7 +91,7 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
     known npcs: <npcs id(list)>
     has items: <items id(list)>
     random: <percentage(float)>
-  on <offer | complete | fail>: # not required
+  on <offer | complete | fail | abort>: # not required
     dialog: <dialog id(str)>
     payment: <gold addition(float)>
     fine: <gold removal(float)>
@@ -237,7 +237,7 @@ All the attributes that are required to make that mission enemy spawn or despawn
 A mission can also specify what happens at various key parts of the mission:
 
 ```html
-on <offer | complete | fail>: # not required
+on <offer | complete | fail | abort>: # not required
   dialog: <dialog id(str)>
   payment: <gold addition(float)>
   fine: <gold removal(float)>
@@ -248,6 +248,7 @@ There are 3 different events that can trigger a response of some sort:
 * `offer` // this is triggered when the mission gets offered
 * `complete` // this is triggered when the mission gets completed
 * `fail` // this is triggered when the mission gets failed
+* `abort` // this is triggered when the player aborts the mission from the (D) Diary menu
 
 Some of the events below usually only make sense for certain triggers. In particular, dialogs and payment can be shown when a mission is offered, but not in response to it being failed.
 
