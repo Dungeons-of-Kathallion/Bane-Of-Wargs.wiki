@@ -36,7 +36,7 @@ Warg:
       agility addition: .025
       resistance addition: .015
       mph addition: .25
-  description: "Wargs are at first Yrch mounts but they can be tamed and then used to fight against Yrch. Wargs are fast and agile mounts."
+  description: "Wargs are at first Yrch mounts but they can be tamed and then used to fight against Orks. Wargs are fast and agile mounts."
 ```
 
 And the full syntax:
