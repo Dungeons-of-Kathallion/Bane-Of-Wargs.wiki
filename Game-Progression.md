@@ -70,7 +70,7 @@
 - [x] Update `Check Updates` menu option
 - [x] Upgrade the game data update process
 - [x] Create a new class to handle basic functions to print stuff or ask input
-- [ ] Extreme specific checks for every data type
+- [x] Extreme specific checks for every data type
 - [x] Add selling map zones discounts
 - [x] Add some kind of grocery store, where you wan buy/sell anything, at a random price
 
