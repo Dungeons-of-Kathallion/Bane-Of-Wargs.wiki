@@ -109,4 +109,4 @@ The Kathallion Archipelago and its islands contain many different cities and tow
 
 ## Ayar Town
 
-Ayar Town is the place of birth and live of the player.
+Ayar Town is the place of birth and living of the player.
