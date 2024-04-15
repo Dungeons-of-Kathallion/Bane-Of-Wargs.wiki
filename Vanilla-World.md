@@ -15,7 +15,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 >
 > extract of a game dialog
 
-# Regions
+# Islands
 
 ## Stall Island
 
