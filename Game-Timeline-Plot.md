@@ -9,4 +9,4 @@ This document treats about the timelime of the vanilla game plot, with every imp
 - The player was born [date: **02-07-1162**]
 - Start of the player's journey (making the player 28 years old) [date: **04-12-1190**]
 - The player helps a man attacked by a warg in the Forlindon Woods, and gets the `Forlindon Woods Map` item
-- He shows the map to the sheriff of the Ayar Town, and he learns about the out world
+- He shows the map to the sheriff of the Ayar Town, and he learns about the outer world
