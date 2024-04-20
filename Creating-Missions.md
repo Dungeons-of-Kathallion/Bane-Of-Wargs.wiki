@@ -96,6 +96,7 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
     payment: <gold addition(float)>
     fine: <gold removal(float)>
     exp addition: <experience addition(float)>
+    add attributes: <custom attributes(list)>
   enemies: # not required
     <mission enemy id>:
       enemy category: <enemy category(str)>
@@ -242,6 +243,7 @@ on <offer | complete | fail | abort>: # not required
   payment: <gold addition(float)>
   fine: <gold removal(float)>
   exp addition: <experience addition(float)>
+  add attributes: <custom attributes(list)>
 ```
 
 There are 3 different events that can trigger a response of some sort:
@@ -272,3 +274,8 @@ This is how many gold will be removed from the player when it gets triggered.
 exp addition: <experience addition (float)>
 ```
 This is how many experience will be added to the player when it gets triggered.
+
+```html
+add attributes: <custom attributes>
+```
+This is the list of different [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) to add to the player.
