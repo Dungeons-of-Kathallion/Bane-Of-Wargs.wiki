@@ -122,3 +122,5 @@ The farmers then settled down there, near the early 988's ages and started build
 ### Los Gerudos Grand Hostel
 
 This hostel was founded near the 998's ages, y a known cowboy of the Los Gerudos region, Dale W. Marshall. This is the only place where you can buy the 'Gerudos Beer', who's famous for being one of the most high-priced alcohols, as its brewing uses various techniques and various rare ingredients. The 'Gerudos Beer' has its own distillery located in the Badlands, where the brewing conditions are perfect. The wheat grains used for beer-making are high-quality wheat grains coming from the Stall Fields, that have to travel the Goro Mounts to get to the distillery. During the brewing process, the brewers add a special spice to the yeast, which's the product of fermented Baldands cactuses, that they call 'Badlands cumin'. It's this spice who gives its amazing taste to the beer.
+
+### Los Gerudos Prison
