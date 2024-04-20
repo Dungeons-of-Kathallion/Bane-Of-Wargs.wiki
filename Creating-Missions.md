@@ -271,11 +271,11 @@ fine: <gold removal(float)>
 This is how many gold will be removed from the player when it gets triggered.
 
 ```html
-exp addition: <experience addition (float)>
+exp addition: <experience addition(float)>
 ```
 This is how many experience will be added to the player when it gets triggered.
 
 ```html
-add attributes: <custom attributes>
+add attributes: <custom attributes(list)>
 ```
 This is the list of different [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) to add to the player.
