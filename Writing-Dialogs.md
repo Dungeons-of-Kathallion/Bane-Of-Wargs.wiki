@@ -152,13 +152,13 @@ choice():
 
 create-variable(<variable_name>, <variable_value>) # creates a variables with a value and stores it in the dialog 'RAM' variables
 
-accept() # kill the player
+accept() # if this dialog was triggered by a mission 'to offer' statement, accept the mission and stops the dialog here. Does not run any related triggers.
 
-decline() # if this dialog was triggered by a mission 'to offer' statement, decline the mission and stops the dialog here
+decline() # if this dialog was triggered by a mission 'to offer' statement, decline the mission and stops the dialog here. Does not run any related triggers.
 
-defer() # same as decline, but the mission won't be declared as 'offered', so it can be offered again
+defer() # same as decline, but the mission won't be declared as 'offered', so it can be offered again. Does not run any related triggers.
 
-die()# if this dialog was triggered by a mission 'to offer' statement, accept the mission and stops the dialog here
+die() # kills the player. Does not run any related triggers.
 ```
 
 Created variables during the conversation process can be used in the dialog actions, by entering `$<variable>` as a value. It's highly recommended to check the [vanilla dialogs data](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/dialog.yaml) to really understand better.
