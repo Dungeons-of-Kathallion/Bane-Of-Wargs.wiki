@@ -159,6 +159,8 @@ decline() # if this dialog was triggered by a mission 'to offer' statement, decl
 defer() # same as decline, but the mission won't be declared as 'offered', so it can be offered again. Does not run any related triggers.
 
 die() # kills the player. Does not run any related triggers.
+
+display-image(<image name in imgs directory>) # displays an image from the `imgs/` directory, as a dialog scene
 ```
 
 Created variables during the conversation process can be used in the dialog actions, by entering `$<variable>` as a value. It's highly recommended to check the [vanilla dialogs data](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/dialog.yaml) to really understand better.
