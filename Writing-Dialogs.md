@@ -152,11 +152,11 @@ choice():
 
 create-variable(<variable_name>, <variable_value>) # creates a variables with a value and stores it in the dialog 'RAM' variables
 
-accept() # if this dialog was triggered by a mission 'to offer' statement, accept the mission and stops the dialog here. Does not run any related triggers.
+accept() # if this dialog was triggered by a mission 'to offer' statement, accept the mission and stops the dialog here. Runs any related triggers.
 
-decline() # if this dialog was triggered by a mission 'to offer' statement, decline the mission and stops the dialog here. Does not run any related triggers.
+decline() # if this dialog was triggered by a mission 'to offer' statement, decline the mission and stops the dialog here. Runs any related triggers.
 
-defer() # same as decline, but the mission won't be declared as 'offered', so it can be offered again. Does not run any related triggers.
+defer() # same as decline, but the mission won't be declared as 'offered', so it can be offered again. Runs any related triggers.
 
 die() # kills the player. Does not run any related triggers.
 
