@@ -69,7 +69,7 @@ Test Mission:
     - 4
   to complete:
     player attributes:
-    - has visited Cocorico Village
+    - 'has visited Cocorico Village'
   on complete:
     dialog: "Generic Mission completion dialog"
     payment: 17.6
