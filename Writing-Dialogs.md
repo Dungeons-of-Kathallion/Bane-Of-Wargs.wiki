@@ -57,6 +57,10 @@ Here is the full syntax of a dialog definition:
     visited locations: <map points digit(list)>
     known enemies: <enemies id(list)>
     known npcs: <npcs id(list)>
+    has items: <items id(list)>
+    has missions offered: <missions id(list)>
+    has missions active: <missions id(list)>
+    random: <percentage(float)>
   conversation:
   - label 1: # required naming for making it work properly
     [...]
@@ -100,6 +104,10 @@ Here is the full syntax of a dialog definition:
   * `visited locations` // Here you will list all required map point id (the number) for the player to have visited for the dialog to display. (it will look in the save [`visited points`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#visited-points) list)
   * `known enemies` // Here you will list all required enemies that the player have to already encountered for the dialog to display. (it will look in the save [`enemies list`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#enemies-list) list)
   * `known npcs` // Here you will list all required npcs that the player have already encountered for the dialog to display. (it will look in the save [`met npcs names`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves#met-npcs-names) list)
+  * `has items` // Here you will list all required [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) that the player have in its inventory for the dialog to display.
+  * `has active missions` // Here you will list all required active [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) that the player have in its inventory for the dialog to display.
+  * `has offered missions` // Here you will list all required offered [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) that the player have in its inventory for the dialog to display.
+  * `random` // The percentage of chance the player has to get this dialog displayed.
 * `conversation` // Here you will list all labels to be run with the functions in it.
 * `scene` // Here you will write the name of the scene ASCII thumbnail. Ex: imgs/`Example Scene.txt`. You can use the [yaml data color code](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
 * `use actions` true | false // Here you will put `false` or `true` whether you want the dialog to use actions or not.
