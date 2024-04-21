@@ -115,6 +115,8 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
         known zones: <map zones id(list)>
         known npcs: <npcs id(list)>
         has items: <items id(list)>
+        has missions active: <missions id(list)>
+        has missions offered: <missions id(list)>
         random: <percentage(float)>
 ```
 
@@ -237,6 +239,8 @@ to <spawn | despawn>: # not required
   known zones: <map zones id(list)>
   known npcs: <npcs id(list)>
   has items: <items id(list)>
+  has missions active: <missions id(list)>
+  has missions offered: <missions id(list)>
   random: <percentage(float)>
 ```
 All the attributes that are required to make that mission enemy spawn or despawn. Check the [Conditions](#conditions) heading for conditions explanation.
