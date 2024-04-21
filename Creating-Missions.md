@@ -94,6 +94,8 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
     known zones: <map zones id(list)>
     known npcs: <npcs id(list)>
     has items: <items id(list)>
+    has missions active: <missions id(list)>
+    has missions offered: <missions id(list)>
     random: <percentage(float)>
   on <offer | complete | fail | abort | accept>: # not required
     dialog: <dialog id(str)>
@@ -182,15 +184,17 @@ This make so that the player won't have the choice to accept this mission or not
 Conditions are values stored in the player save that can be set to be required for offering/failing/completing a mission. These values are things like visited locations, custom attributes added/removed by [dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs), met enemies, owned items etc...
 
 Conditions can be checked at several times during a mission: when the mission is supposed to be offered, when the mission is supposed to be completed and when the mission is supposed to be failed. Here are the 6 checks that can be ran:
-| Name                | Signification                                                                                     |
-|---------------------|---------------------------------------------------------------------------------------------------|
-| `player attributes` | // the [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) added the player that are required                                       |
-| `visited locations` | // the locations that needs to be visited, where you only specify one by one the map point number |
-| `known enemies`     | // the enemies that are required to be in the player diary                                        |
-| `known zones`       | // the map zones that are required to be in the player diary                                      |
-| `known npcs`        | // the npcs that are required to be in the player diary                                           |
-| `has items`         | // the items that are required                                                                    |
-| `random`            | // the percentage of chance that the player has to get the mission offered, if all other conditions are good |
+| Name                   | Signification                                                                                     |
+|------------------------|---------------------------------------------------------------------------------------------------|
+| `player attributes`    | // the [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) added the player that are required                                       |
+| `visited locations`    | // the locations that needs to be visited, where you only specify one by one the map point number |
+| `known enemies`        | // the enemies that are required to be in the player diary                                        |
+| `known zones`          | // the map zones that are required to be in the player diary                                      |
+| `known npcs`           | // the npcs that are required to be in the player diary                                           |
+| `has items`            | // the items that are required                                                                    |
+| `has missions active`  | // the active missions that are required                                                          |
+| `has missions offered` | // the offered missions that are required                                                         |
+| `random`               | // the percentage of chance that the player has to get the mission offered, if all other conditions are good |
 # Mission Enemies
 
 Mission enemies are enemies that are spawned by a mission at a specific condition.
