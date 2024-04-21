@@ -151,6 +151,14 @@ choice():
   - create-choice(<choice_name>, <action>) # create a selecting menu and defines functions to run if the player choose certain choices
 
 create-variable(<variable_name>, <variable_value>) # creates a variables with a value and stores it in the dialog 'RAM' variables
+
+accept() # kill the player
+
+decline() # if this dialog was triggered by a mission 'to offer' statement, decline the mission and stops the dialog here
+
+defer() # same as decline, but the mission won't be declared as 'offered', so it can be offered again
+
+die()# if this dialog was triggered by a mission 'to offer' statement, accept the mission and stops the dialog here
 ```
 
 Created variables during the conversation process can be used in the dialog actions, by entering `$<variable>` as a value. It's highly recommended to check the [vanilla dialogs data](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/data/dialog.yaml) to really understand better.
