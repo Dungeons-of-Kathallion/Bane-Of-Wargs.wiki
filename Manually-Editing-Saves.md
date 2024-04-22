@@ -128,7 +128,7 @@ The date where the player is supposed to begin its journey on the current save. 
 #### Taken Items
 The map points where you have collected items. Useful if you forgot an item.
 
-### Triggered Events
+#### Triggered Events
 The list of game events that've been triggered.
 
 #### Visited Points
