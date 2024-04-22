@@ -26,7 +26,7 @@ This event will be triggered if the player is present in the [map zone](https://
 ```html
 <event id>:
   repeat: <true | false(bool)>
-  source:  # you can actually use multiple keys and it'll still work
+  source:  # the more you have keys, the more checks there are
     map point: <map point ids(list)>
     map zone: <map zone ids(list)>
     region: <map zone types(list)>
