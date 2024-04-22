@@ -44,6 +44,7 @@ This event will be triggered if the player is present in the [map zone](https://
     give item: <item ids(list)>
     remove item: <item ids(list)>
     player health: <health change(int)>
+    player max health: <health change(int)>
     player gold: <gold change(float)>
     player exp: <exp change(float)>
     enemy spawn: <enemy pool list(str)>
@@ -104,6 +105,7 @@ actions:
   fail mission: <mission ids(list)>
   run dialog: <dialog id(str)>
   player health: <health change(int)>
+  player max health: <health change(int)>
   player gold: <gold change(float)>
   player exp: <exp change(float)>
   enemy spawn: <enemy pool list(str)>
@@ -114,6 +116,7 @@ Events actions are basically the same as [dialogs](https://github.com/Dungeons-o
 * `fail mission` // here you will list every [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) id that will get failed if the event gets triggered. Note that if you specify a mission that the player doesn't have, it'll just skip it. Also note that the 'to fail' conditions of the mission won't be ran, but the 'on fail' triggers will.
 * `run dialog` // here you will enter a [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) id to run when the event gets triggered.
 * `player health` // here you will enter the player's health modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
+* `player max health` // here you will enter the player's max health modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
 * `player gold` // here you will enter the player's gold modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
 * `player exp` // here you will enter the player's experience points#  modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
 * `enemy spawn` // here you will enter an [enemy pool list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to be spawned when the event gets triggered.
