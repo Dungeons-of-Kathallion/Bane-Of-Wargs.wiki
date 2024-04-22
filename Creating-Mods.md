@@ -36,6 +36,7 @@ plugins/
 |   |-- dialog.yaml # where you find all dialogs definitions
 |   |-- drinks.yaml # where you find all drinks definitions
 |   |-- enemies.yaml # where you find all enemies definitions
+|   |-- events.yaml # where you find all events definitions
 |   |-- items.yaml # where you find all items definitions
 |   |-- lists.yaml # where you find all enemy categories definitions
 |   |-- map.yaml # where you find all map points definitions
@@ -60,6 +61,7 @@ You will find information about every of these files in the following wiki pages
 * [Creating Drinks](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Drinks)
 * [Writing Dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs)
 * [Creating Missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions)
+* [Creating Events](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Events)
 * [Creating NPCS](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-NPCS)
 * [Creating Mounts](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mounts)
 
