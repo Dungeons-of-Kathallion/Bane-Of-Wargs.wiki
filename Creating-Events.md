@@ -111,7 +111,7 @@ actions:
 
 Events actions are basically the same as [dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) actions, but events have some more actions that are possible to have:
 
-* `fail mission` // here you will list every [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) id that will get failed if the event gets triggered.
+* `fail mission` // here you will list every [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) id that will get failed if the event gets triggered. Note that if you specify a mission that the player doesn't have, it'll just skip it.
 * `run dialog` // here you will enter a [dialog](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Writing-Dialogs) id to run when the event gets triggered.
 * `player health` // here you will enter the player's health modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
 * `player gold` // here you will enter the player's gold modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
