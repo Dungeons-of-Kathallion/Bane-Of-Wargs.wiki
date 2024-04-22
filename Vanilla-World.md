@@ -77,7 +77,7 @@ This small island (the smallest of the archipelago), is split in only 2 regions,
 
 ### Koreth Lands
 
-This region of the Korath Island is constituted of wheat fields and a white beach near the coasts. However, only a few Koreth live in the wheat fields, and none live in the white beaches. The Koreth lives in tiny villages, that're located in the woods that separate the white beaches and the wheat fields. Their villages are simply bridges made in between trees, that connect houses and other buildings.
+This region of the Korath Island is constituted of wheat fields and a white beach near the coasts. However, only a few Koreth live in the wheat fields, and none live in the white beaches. The Koreth live in tiny villages, that're located in the woods that separate the white beaches and the wheat fields. Their villages are simply bridges made in between trees, that connect houses and other buildings.
 
 ### Koreth Canyons
 
