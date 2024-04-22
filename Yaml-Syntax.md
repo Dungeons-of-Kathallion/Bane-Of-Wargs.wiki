@@ -63,10 +63,10 @@ These are called “Flow collections”.
 You can also specify a boolean value (true/false) in several forms:
 
 ```yaml
-used_key: true
-showed_dialog: yes
-closed_game: false
-finished_mission: no
+used key: true
+showed dialog: yes
+closed game: false
+finished mission: no
 ```
 
 Use lowercase ‘true’ or ‘false’ for boolean values in dictionaries if you want to be compatible with default yamllint options; even if `yes` and `no` can still be used.
@@ -74,12 +74,12 @@ Use lowercase ‘true’ or ‘false’ for boolean values in dictionaries if yo
 Values can span multiple lines using | or >. Spanning multiple lines using a “Literal Block Scalar” | will include the newlines and any trailing spaces. Using a “Folded Block Scalar” > will fold newlines to spaces; it is used to make what would otherwise be a very long line easier to read and edit. In either case the indentation will be ignored. Examples are:
 
 ```yaml
-include_newlines: |
+include newlines: |
             exactly as you see
             will appear these three
             lines of poetry
 
-fold_newlines: >
+fold newlines: >
             this is really a
             single line of text
             despite appearances
