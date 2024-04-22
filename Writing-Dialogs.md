@@ -123,7 +123,7 @@ Here is the full syntax of a dialog definition:
   * gold modification:
     * `diminution` // Here you will put an integer that will be removed from the player current gold
     * `augmentation` // Here you will put an integer that will be added to the player current gold
-  * `remove item` // Here you will list all items that should be removed from the player inventory if the player has one or more in his inventory.
+  * `remove item` // Here you will list all items that should be removed from the player inventory if the player has one or more in his inventory. Note that if the player doesn't own some of these items, it'll skip them.
   * add to diary:
     * `known zones` // Here you will list all zones to be added to the player diary.
     * `known enemies` // Here you will list all enemies to be added to the player diary.
