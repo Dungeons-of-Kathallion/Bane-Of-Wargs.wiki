@@ -129,9 +129,9 @@ Here is the full syntax of a dialog definition:
     * `known enemies` // Here you will list all enemies to be added to the player diary.
     * `known npcs` // Here you will list all npcs to be added to the player diary.
   * remove to diary:
-    * `known zones` // Here you will list all zones to be removed from the player diary.
-    * `known enemies` // Here you will list all enemies to be removed from the player diary.
-    * `known npcs` // Here you will list all npcs to be removed from the player diary.
+    * `known zones` // Here you will list all zones to be removed from the player diary. Note that if the player doesn't already have some of these in its knowledge, it'll skip them.
+    * `known enemies` // Here you will list all enemies to be removed from the player diary. Note that if the player doesn't already have some of these in its knowledge, it'll skip them.
+    * `known npcs` // Here you will list all npcs to be removed from the player diary. Note that if the player doesn't already have some of these in its knowledge, it'll skip them.
   * `use drink` // Here you will list all drinks the player will consume. It does the same action that when you buy a drink at an hostel or an npc.
   * run scripts // here you'll enter the list of dictionaries that'll be used to run custom scripts, which are located in the `script/` directory.
     * `script <digit>` // digit can go from 1 to 120.
