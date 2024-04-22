@@ -1,7 +1,8 @@
 # Table Of Contents
 
 * [Introduction](#introduction)
-* [Basic Events Characteristics](basic-events-characteristics)
+* [Basic Events Characteristics](#basic-events-characteristics)
+* [Characteristics Shared With Dialogs](#characteristics-shared-with-dialogs)
 
 ## Introduction
 
@@ -31,6 +32,11 @@ This event will be triggered if the player is present in the [map zone](https://
     map zone: <map zone ids(list)>
     region: <map zone types(list)>
     date: <MM-DD-YY(str)>
+    player attributes: <custom attributes(list)>
+    has items: <items id(list)>
+    has missions offered: <missions id(list)>
+    has missions active: <missions id(list)>
+    random: <percentage(float)>
   actions:
     fail mission: <mission ids(list)>
     run dialog: <dialog id(str)>
@@ -74,6 +80,11 @@ source:
   map zone: <map zone ids(list)>
   region: <map zone types(list)>
   date: <MM-DD-YY(str)>
+  player attributes: <custom attributes(list)>
+  has items: <items id(list)>
+  has missions offered: <missions id(list)>
+  has missions active: <missions id(list)>
+  random: <percentage(float)>
 ```
 
 This dictionary contains the conditions that are required to be met in order of the event to be triggered. You can have every of the condition types at the same time or neither, or a few of them, or a single one, it's up to you!
@@ -82,6 +93,11 @@ This dictionary contains the conditions that are required to be met in order of 
 * `map zone` // here you will list every [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) id that are good for the player to be on in order for the event to be triggered.
 * `region` // here you will list every [map zone type](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters) that are good for the player to be on in order for the event to be triggered.
 * `date` // the date that the player must be on in order for the event to be triggered using the US format: `<month>-<day>-<year>`.
+* `player attributes` // the list of [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) that the player must have in order to trigger the mission.
+* `has items` // the list of [items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items) id the player's inventory must contain in order to trigger the event.
+* `has missions offered` // the list of [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) id the player must have been offered in order to trigger the event.
+* `has missions active` // the list of [missions](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Missions) id the player must have active in order to trigger the event.
+* `random` // the percentage of chance added for the event to be triggered, if all other conditions are good.
 
 ```html
 actions:
@@ -101,3 +117,46 @@ Events actions are basically the same as [dialogs](https://github.com/Dungeons-o
 * `player gold` // here you will enter the player's gold modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
 * `player exp` // here you will enter the player's experience points#  modification to run when the event gets triggered. Use positive values for additions and negative values for subtractions.
 * `enemy spawn` // here you will enter an [enemy pool list](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Enemies-Categories) to be spawned when the event gets triggered.
+
+# Characteristics Shared With Dialogs
+
+```html
+actions:
+  add attributes: <custom attributes(list)>
+  give item: <item ids(list)>
+  remove item: <item ids(list)>
+  use drink: <drink ids(list)>
+  add to diary:
+    known zones: <map zones id(list)>
+    known enemies: <enemies id(list)>
+    known npcs: <npcs id(list)>
+  remove to diary:
+    known zones: <map zones id(list)>
+    known enemies: <enemies id(list)>
+    known npcs: <npcs id(list)>
+  run scripts:
+    - script 0:
+      arguments: <arguments(list)>
+      script name: <script in scripts dir(str)>
+    - script 1:
+    [...]
+```
+
+As you might have noticed, event actions share many common characteristics:
+
+* `add attributes` // Here you will list all the [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) that'll be added the player if this event gets triggered.
+* `give item` // Here you will list all items that will be given to the player. Note that if the player doesn't have enough inventory slots, the items will still be given.
+* `remove item` // Here you will list all items that should be removed from the player inventory if the player has one or more in his inventory.
+* `use drink` // Here you will list all drinks the player will consume. It does the same action that when you buy a drink at an hostel or an npc.
+* add to diary:
+  * `known zones` // Here you will list all zones to be added to the player diary.
+  * `known enemies` // Here you will list all enemies to be added to the player diary.
+  * `known npcs` // Here you will list all npcs to be added to the player diary.
+* remove to diary:
+  * `known zones` // Here you will list all zones to be removed from the player diary.
+  * `known enemies` // Here you will list all enemies to be removed from the player diary.
+  * `known npcs` // Here you will list all npcs to be removed from the player diary.
+* run scripts // here you'll enter the list of dictionaries that'll be used to run custom scripts, which are located in the `script/` directory.
+  * `script <digit>` // digit can go from 1 to 120.
+    * `arguments` // here you'll enter the list of arguments, which are [game re-usable variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables). Don't put this key if your script doesn't require any arguments.
+    * `script name` // the name of the script file, which's in the `script/` directory.
