@@ -54,7 +54,7 @@ Dictionaries and lists can also be represented in an abbreviated form if you rea
 
 ```yaml
 ---
-martin: {name: Martin D'vloper, job: Developer, skill: Elite}
+martin: {"name": "Martin D'vloper", "job": Developer, "skill": Elite}
 fruits: ['Apple', 'Orange', 'Strawberry', 'Mango']
 ```
 
