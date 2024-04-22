@@ -146,7 +146,7 @@ As you might have noticed, event actions share many common characteristics:
 
 * `add attributes` // Here you will list all the [custom attributes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Player-Custom-Attributes) that'll be added the player if this event gets triggered.
 * `give item` // Here you will list all items that will be given to the player. Note that if the player doesn't have enough inventory slots, the items will still be given.
-* `remove item` // Here you will list all items that should be removed from the player inventory if the player has one or more in his inventory.
+* `remove item` // Here you will list all items that should be removed from the player inventory if the player has one or more in his inventory. Note that if the player doesn't own some of these items, it'll skip them.
 * `use drink` // Here you will list all drinks the player will consume. It does the same action that when you buy a drink at an hostel or an npc.
 * add to diary:
   * `known zones` // Here you will list all zones to be added to the player diary.
