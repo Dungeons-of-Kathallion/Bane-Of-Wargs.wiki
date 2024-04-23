@@ -101,7 +101,7 @@ The Beleriand Field is a large wasteland region, that's been inhabited in the pa
 
 ### Eryn Mountain
 
-Also known as the "Lonely Mountain", this mountain is famous for the fact that this mountain is a huge and single mountain, in the middle of the Beleriand Fields. For a long time, it's been inhabited by a dwarf king, renowned "Thorus", and it was a prosperous time. But then a day, a dragon, known as "Smauj", suddenly landed on the great mountain, making the pines of the near forest (that's now burned and non-existent), the Eryn Woods shake and convulse. Many brave soldiers tried to defeat the dragon, but that all died. The dragon is now probably sleeping in the mountain, on the great gold treasuries of the dwarf king.
+Also known as the "Lonely Mountain", this mountain is famous for the fact that this mountain is a huge and single mountain, in the middle of the Beleriand Fields. For a long time, it's been inhabited by a dwarf king, renowned "Thorus", and it was a prosperous time. But then a day, a dragon, known as "Smauj", suddenly landed on the great mountain, making the pines of the near forest (that's now burned and non-existent), the Eryn Woods shake and convulse. Many brave soldiers tried to defeat the dragon, but they all died. The dragon is now probably sleeping in the mountain, on the great gold treasuries of the dwarf king.
 
 # Cities And Towns
 
