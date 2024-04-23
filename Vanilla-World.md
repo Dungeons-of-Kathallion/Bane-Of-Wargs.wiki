@@ -129,6 +129,23 @@ The basements of the prison are actually way more older than Los Gerudos itself,
 
 The mayor at this time then decided to turn this old disused wheat storage construction into a prison for criminals, as they were beginning to appear in the village. The prison counted 17 cells, and now 723 nowadays, which're all under the control of the family of sheriffs: the Hansons. From its start to nowadays, the prison have a particular system, which allows the citizens of Los Gerudos to work wit the sheriff on different missions, to help him with criminals, and get some money back. Beside that, criminals are also able to take part in certain sheriff missions, to contribute to the law enforcement, and get freedom after a few ones.
 
+### Los Gerudos Warehouse
+
+As the businesses of Los Gerudos were growing exponentially, the mayor and its counselors had to find a way to store many items and goods of the starting businesses and the citizens. Their solution was to build a great warehouse, where everyone could rent a storage cell, where they could then store everything they want in it. Like that, businesses and people could store their stuff and a low price, and the city could get money from the taxes of the storage cells. The warehouse at the beginning of the project measured 160 square feet, but during its building, it got up-scaled to 230 square feet, as the mayor realized the potential of the project. Many businesses like the Los Gerudos Grand Hostel, the Gerud Forges and the Gerud Harbr uses the warehouse for storage, and even the Los Gerudos Law Enforcement uses the warehouse to store its armament.
+
+### Los Gerudos Church
+
+As soon as Los Gerudos was officialized, the citizens hurried up to build a holy church, that would possibly be the greatest of the island. Indeed, the Los Gerudos Church – also known as "Kazad Dum", its dwarf name – is one of the great human civilization builds of all times, and the church is known in the whole Kathallion Archipelago and its near continents and archipelagos. Historians don't know exactly when the first brick was settled, but we know that it was finished the 15th of September, year 1001, and that its lasted about 3 whole years. The project was to build the church outer bricks in pink marble, and its inner bricks in white quartz, but the final decision was to build the outer bricks in yellow marble, mixed with cyan quarts stone, and its inner bricks in white quartz, mixed with porcelain; as the actual dwarf king Thorin the 2nd of the Goro Mounts decided to help the Los Gerudos city, and also ask for help of other dwarf kings from other islands. The Los Gerudos Church brick stones therefore come from various place of the world; and you can find in the north-western corner-part of the church a humongous wall where you can find the given name of every single brick, who participated to it, what are its materials, where every material comes from, and its date of build and delivery.
+
+### Gerud Forges
+
+
+### Gerud Armorer
+
+
+### Gerud Harbor
+
+
 ### Kathal Horses
 
 One of the greatest and most famous Los Gerudos ranch, who's run by the Kathals family. Located in the northern Los Gerudos, this ranch offers great quality horses as well as horse equipment, a wide open space suitable for horse training and great quality products. This stable is being ran by the same family for decades, pretty much since the birth of Los Gerudos. The Kathal Horses stable plays a major role in the Los Gerudos law enforcement, as the sheriff team uses this stable to train and practice for future missions. Recently, the stable has decided to now sell Camels and Donkeys, more for entertainment, because of the growing number of sightseers in the city, making it an amazing attraction.
