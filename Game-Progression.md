@@ -7,7 +7,6 @@
 - [x] Complete hostel functionalities
 - [x] Complete plot functionalities
 - [x] Complete church & exp functionalities
-- [ ] Complete castles functionalities
 - [X] Complete dungeons functionalities
 - [x] Complete harbors functionalities
 - [x] Add keys functionalities
@@ -77,3 +76,4 @@
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
 - [x] ~Add auto-completion to the main UI command input~
+- [x] ~Complete castles functionalities~
