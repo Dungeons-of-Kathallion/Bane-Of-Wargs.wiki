@@ -40,6 +40,10 @@ desert raids:
       hard: {"min": 1, "max": 2}
     enemies spawns:
       Desert Troll: 1
+
+# South Pillagers pool rate: 12/20
+# Mumakil pool rate: 3/20
+# Desert Troll pool rate: 4/20
 ```
 
 And the syntax:
