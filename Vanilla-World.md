@@ -139,6 +139,7 @@ As soon as Los Gerudos was officialized, the citizens hurried up to build a holy
 
 ### Gerud Forges
 
+The Gerud Forges is a series of three dwarf blast furnace, which are probably the most powerful furnaces in the world. They were originally built for the construction of the Los Gerudos Church, as the stones needed for the bricks were rare stones, that needed high-quality furnaces. The three forges were supposed to be dismantled after finishing the church project, but the dwarf offered the forges to the man in charge of the project: Harry J. Kane, the 17th of September, year 1001, 2 days after the project was finished and officialized. The first blast furnace, designed for generic stones has a heat of 2300° at its maximum, the second one for noble stones has a heat of 1700° at its maximum, and the third one for rough stones like obsidian has a heat of 3600° at its maximum. As the blast furnaces require high-pressurized water for cooling reasons, it has been built right next to the sea, on the Los Gerudos beaches.
 
 ### Gerud Armorer
 
