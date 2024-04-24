@@ -521,7 +521,7 @@ _Hint: check the [Gameplay Guide 'dungeons' header](https://github.com/Dungeons-
           item reward: <items id(list)>  # not required
           gold reward: <gold given(float)>  # not required
         room enigma data:  # for 'enigma' type
-          script name: <script.py(str)>
+          script name: <script py(str)>
           arguments: <arguments id(str)>  # not required
 ```
 
