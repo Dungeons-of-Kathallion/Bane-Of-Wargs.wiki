@@ -19,7 +19,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 
 ## Stall Island
 
-This is where the player starts. This island is split in 7 different regions: the Forlindon Woods, the Californ Woods, the Stall Fields, the Goro Mounts, the Gerud Desert, the Badlands and the Mangrove Wastes. Each one of these regions have its own landscapes, civilization and danger. The Stall Island is the island of the archipelago that's the most varied environments and landscapes.
+This is where the player starts. This island is split in 7 different regions: the Forlindon Woods, the Californ Woods, the Stall Fields, the Goro Mounts, the Gerud Desert, the Badlands and the Mangrove Wastes. Each one of these regions have its own landscapes, civilization and danger. The Stall Island is the island of the archipelago that's the most varied environments and landscapes. The Stall Island as a few outer small islands, that are considered to be a part of the Stall Island: the Paradise Island.
 
 ### Forlindon Woods
 
@@ -40,6 +40,10 @@ This great region is split in 3 layers: the outer layer, which's called the Edge
 ### Gerud Desert
 
 A huge arid desert: the Gerud Desert. This region is the second biggest region of the Stall Island, who covers most of the western part of the island. The Gerud Desert is for sure a not welcoming place: when traveling there, you'll find many south pillagers on your way, as well as desert undeads, trolls and mumakils. While the Gerud Desert might be a really dangerous place, there's the greatest town of the island there: Los Gerudos. This city has everything you'll ever need: an horse, donkey and camel stable, an hostel, a church, a forge, a blacksmith, and a great harbor. This's the most developed city in the Stall Island.
+
+### Paradise Island
+
+This Paradise Island is a small jungle island, located near the south-eastern coasts of the Gerud Desert. The small island is 8 square miles wide, and has a single harbor, that connect it to the Los Gerudos harbor. This island is more touristic than anything else.
 
 ### Badlands
 
