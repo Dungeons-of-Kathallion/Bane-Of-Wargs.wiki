@@ -148,7 +148,7 @@ The Gerud Forges is a series of three dwarf blast furnace, which are probably th
 ### Gerud Armorer
 
 
-### Gerud Harbor
+### Gerud And Paradise Harbors
 
 
 ### Kathal Horses
@@ -157,3 +157,4 @@ One of the greatest and most famous Los Gerudos ranch, who's run by the Kathals 
 
 ### Los Gerudos Grocery Store
 
+### Los Gerudos Distillery
