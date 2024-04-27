@@ -118,24 +118,37 @@ Let’s combine what we learned so far in an arbitrary YAML example. This really
 
 ```yaml
 ---
-# An employee record
-name: Martin D'vloper
-job: Developer
-skill: Elite
-employed: True
-foods:
-- Apple
-- Orange
-- Strawberry
-- Mango
-languages:
-  perl: Elite
-  python: Elite
-  pascal: Lame
-education: |
-  4 GCSEs
-  3 A-Levels
-  BSc in the Internet of Things
+# <- yaml supports comments, json does not
+# did you know you can embed json in yaml?
+# try uncommenting the next line
+# { foo: 'bar' }
+
+json:
+- rigid
+- better for data interchange
+yaml:
+- slim and flexible
+- better for configuration
+object:
+  key: value
+  array:
+  - null_value: null
+  - boolean: true
+  - integer: 1
+  - alias: aliases are like variables
+  - alias: aliases are like variables
+paragraph: |
+  Blank lines denote
+  paragraph breaks
+content: |-
+  Or we
+  can auto
+  convert line breaks
+  to save space
+alias:
+  bar: baz
+alias_reuse:
+  bar: baz 
 ```
 
 That’s all you really need to know about YAML to start reading Bane Of Wargs wiki pages.
