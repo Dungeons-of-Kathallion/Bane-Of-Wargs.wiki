@@ -13,7 +13,7 @@
 * [Milestones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestones)
 * [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
 
-## DATA CREATION
+## MODDING GUIDES
 
 * [Yaml Syntax](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax)
 * [Creating Mods](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Mods)
@@ -38,7 +38,6 @@
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
 * [Yaml Anchors](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors)
-* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
 * [Game Re-Usable Variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 * [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters)
 * [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days)
@@ -46,3 +45,7 @@
 * [Traveling Time Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Traveling-Time-Handling)
 * [Map Items Displaying](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying)
 * [Enemies Difficulty Increasing](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Enemies-Difficulty-Increasing)
+
+## ADDITIONAL GUIDES
+
+* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
