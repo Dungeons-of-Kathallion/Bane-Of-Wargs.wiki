@@ -50,15 +50,13 @@ More complicated data structures are possible, such as lists of dictionaries, di
     - erlang
 ```
 
-Dictionaries and lists can also be represented in an abbreviated form if you really want to:
+As yaml is a superscript of json, you can actually embed json in yaml, to save some space:
 
 ```yaml
 ---
 martin: {"name": "Martin D'vloper", "job": Developer, "skill": Elite}
 fruits: ['Apple', 'Orange', 'Strawberry', 'Mango']
 ```
-
-These are called “Flow collections”.
 
 You can also specify a boolean value (true/false) in several forms:
 
@@ -102,6 +100,18 @@ Alternatively, it can be enforced by including newline \n characters:
 
 ```yaml
 fold_same_newlines: "a b\nc d\n  e\nf\n"
+```
+
+Note that the the “Literal Block Scalar” | has a variant, which prevent a new line at the ending line:
+
+```yaml
+include newlines: |-
+            Some lines of various
+            information that
+            your probably don't care about
+
+include newlines real: "Some lines of various\ninformation that\nyou probably don't care about
+instead of: "Some lines of various\ninformation that\nyou probably don't care about
 ```
 
 Let’s combine what we learned so far in an arbitrary YAML example. This really has nothing to do with Bane Of Wargs, but will give you a feel for the format:
