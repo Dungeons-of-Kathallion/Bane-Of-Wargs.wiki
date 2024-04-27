@@ -23,9 +23,9 @@ You have the ability to create mods/plugins that you can load in the main menu a
 * [Milestones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestones)
 * [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
 
-## DATA CREATION
+## MODDING GUIDES
 
-These pages generally describe the game syntax in accordance with the [yaml syntax](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax).
+These pages generally describe the game syntax in accordance with the [yaml syntax](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax), and explain various aspects of the game engine, so you can mod the game the best possible!
 
 There may be possibility to choose either [`yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Syntax) or [`toml`](https://toml.io/en/) in the future. Maybe also [`json`](https://www.w3schools.com/js/js_json_syntax.asp).
 
@@ -52,7 +52,6 @@ There may be possibility to choose either [`yaml`](https://github.com/Dungeons-o
 * [Cost Value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value)
 * [Yaml Data Color Codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes)
 * [Yaml Anchors](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Anchors)
-* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
 * [Game Re-Usable Variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables)
 * [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters)
 * [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days)
@@ -60,3 +59,7 @@ There may be possibility to choose either [`yaml`](https://github.com/Dungeons-o
 * [Traveling Time Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Traveling-Time-Handling)
 * [Map Items Displaying](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying)
 * [Enemies Difficulty Increasing](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Enemies-Difficulty-Increasing)
+
+## ADDITIONAL GUIDES
+
+* [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
