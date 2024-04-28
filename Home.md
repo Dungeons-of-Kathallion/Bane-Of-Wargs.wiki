@@ -61,5 +61,6 @@ There may be possibility to choose either [`yaml`](https://github.com/Dungeons-o
 
 ## ADDITIONAL GUIDES
 
+* [Creating ASCII Art Items](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-ASCII-Art-Items)
 * [Creating ASCII Art Maps](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-ASCII-Art-Maps)
 * [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
