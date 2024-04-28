@@ -250,6 +250,6 @@ You'll often get a mission offered from some dialog, that introduces the mission
 * **name**: a simple name to differentiate different missions
 * **description**: a clear and concise description, that often gives you the goal of the mission (destination, stopovers, rewards...)
 * **destination**: the coordinates of the mission destination point. This is the coordinate you must go to complete the mission.
-* **stopovers**: sometimes, mission will have what is called 'stopovers'. Stopovers are intermediate destinations, that you must visit at least one before you can go the mission destination point to complete it.
+* **stopovers**: sometimes, mission will have what is called 'stopovers'. Stopovers are intermediate destinations, that you must visit at least once before you can go the mission destination point to complete it.
 
 Beside from that, missions can be failed, if certain conditions are met, which are often stated in the mission description (_for example, a mission where you have to escort people, you'd fail the mission if you encounter any ork on your way_). Failing a mission often has consequences, as fining you gold, losing items or other stuff like that, and again, it'll often be stated in the description. When checking out a mission in the [(D) Diary command](#d-diary) main command, you have the possibility to abort a mission, which like failing often has consequences, but the consequences are less often stated in the description, if not never.
