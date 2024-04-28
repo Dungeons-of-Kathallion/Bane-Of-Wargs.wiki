@@ -57,9 +57,9 @@ There may be possibility to choose either [`yaml`](https://github.com/Dungeons-o
 * [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days)
 * [Effects Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Handling)
 * [Traveling Time Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Traveling-Time-Handling)
-* [Map Items Displaying](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying)
 * [Enemies Difficulty Increasing](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Enemies-Difficulty-Increasing)
 
 ## ADDITIONAL GUIDES
 
+* [Creating ASCII Art Maps](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-ASCII-Art-Maps)
 * [Manually Editing Saves/How To Cheat Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Manually-Editing-Saves)
