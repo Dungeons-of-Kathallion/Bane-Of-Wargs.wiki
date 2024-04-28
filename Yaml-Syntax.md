@@ -119,9 +119,6 @@ Let’s combine what we learned so far in an arbitrary YAML example. This really
 ```yaml
 ---
 # <- yaml supports comments, json does not
-# did you know you can embed json in yaml?
-# try uncommenting the next line
-# { foo: 'bar' }
 
 json:
 - rigid
@@ -132,7 +129,8 @@ yaml:
 object:
   key: value
   array:
-  - null_value: null
+  - null value: null
+  - another null value:
   - boolean: true
   - integer: 1
   - alias: aliases are like variables
@@ -147,7 +145,7 @@ content: |-
   to save space
 alias:
   bar: baz
-alias_reuse:
+alias reuse:
   bar: baz 
 ```
 
