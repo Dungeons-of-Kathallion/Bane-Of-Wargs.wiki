@@ -110,8 +110,8 @@ include newlines: |-
             information that
             your probably don't care about
 
-include newlines real: "Some lines of various\ninformation that\nyou probably don't care about
-instead of: "Some lines of various\ninformation that\nyou probably don't care about
+include newlines real: "Some lines of various\ninformation that\nyou probably don't care about"
+instead of: "Some lines of various\ninformation that\nyou probably don't care about\n"
 ```
 
 Let’s combine what we learned so far in an arbitrary YAML example. This really has nothing to do with Bane Of Wargs, but will give you a feel for the format:
