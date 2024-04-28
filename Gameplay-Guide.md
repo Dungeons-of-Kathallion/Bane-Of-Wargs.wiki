@@ -6,7 +6,7 @@
 * [Traveling](#traveling)
 * [Inventory Management](#inventory-management)
 * [Mount Management](#mount-management)
-* [Tasks & Missions](#tasks-&-missions)
+* [Tasks & Missions](#tasks--missions)
 * [Diary](#diary)
 * [Combat](#combat)
 * [Upgrading Your Equipment](#upgrading-your-equipment)
@@ -240,3 +240,16 @@ Mounts are useful creatures, that simply upper your stats. In the current game, 
 Their given name, it's the nick that you've decided to give them when you bought them. You can change it whenever you want, through the [(Y) Mounts](#y-mounts) command, even if you're not riding it or you're not at the same location as the mount. The second stat is its level: every different mount type has its own maximum level. The more your mount is leveled, the more it'll have better statistics. The third stat is its agility addition, which's added to your [agility stat](#agility). The fourth one is its resistance addition, which's added to your [armor protection stat](#armor-protection). The fifth stat is its mph stat, which decrease your traveling time (_check the [Traveling](#traveling) part of this guide for further information_). The sixth stat is its feeding items, which're proper to every mount type; these items are the only ones you can use to feed your mount while training it (more information about training lower). The seventh stat is its feeding needs; the more this stat is higher, the more this mount has to be feed to gain experience and level points.
 
 You'll have to train your mount in order to level them up, and upper its stats. Training can be done in stables, using the [(Z) Map Zone Interaction](#z-map-zone-interaction) command, and it's the mount you're currently riding that'll be trained. Every stable has different stable equipment, therefore your mount will be able to be trained only in stables that have the correct stable equipment. Once you start the training process, you have two actions you can do: train your mount to gain exp and make the mount level up, or feed the mount for the same effects, certainly decreased, but instantaneous, while training takes time. Once you've finished training, you can choose to exit and stop the training process. You'll then have to pay the gold you owe to the stable, that's calculated depending on the stable costs (that can change if there's a discount at this time) and the time you've spend training your mount.
+
+# Tasks & Missions
+
+Missions are a key part of the game plot, as they make it progress, and make the player discover possibilities and gives him objectives. Missions are basically one or multiple tasks, regrouped together as a 'mission', that can be offered at a certain location, moment of the game or if the player has completed another mission, and that gives the player one or more tasks to do, as checking out a npc, going at a 'stopover' to collect stuff, kill one or more enemies, offering in exchange when completed, gold, experience, items or other missions for a an even great reward. _Note that sometimes you'll have the possibility to defer a mission, which will make it possible to get offered later if you have the same characteristics as the first time you got it offered._
+
+You'll often get a mission offered from some dialog, that introduces the mission and adds context, to finally ask you (or not in some cases) if you wanna accept the mission. Missions can be seen in the [(D) Diary command](#d-diary) main command, under the `Tasks` menu. Every mission has some visible characteristics, that can help the player completing it, or just adding more lore to the plot:
+
+* **name**: a simple name to differentiate different missions
+* **description**: a clear and concise description, that often gives you the goal of the mission (destination, stopovers, rewards...)
+* **destination**: the coordinates of the mission destination point. This is the coordinate you must go to complete the mission.
+* **stopovers**: sometimes, mission will have what is called 'stopovers'. Stopovers are intermediate destinations, that you must visit at least one before you can go the mission destination point to complete it.
+
+Beside from that, missions can be failed, if certain conditions are met, which are often stated in the mission description (_for example, a mission where you have to escort people, you'd fail the mission if you encounter any ork on your way_). Failing a mission often has consequences, as fining you gold, losing items or other stuff like that, and again, it'll often be stated in the description. When checking out a mission in the [(D) Diary command](#d-diary) main command, you have the possibility to abort a mission, which like failing often has consequences, but the consequences are less often stated in the description, if not never.
