@@ -73,7 +73,7 @@ thumbnail: |
   ╚════════════════════════════╝
 ```
 
-In the box, you'll put the ASCII art with [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) if you wish. Note that if you don't want to follow the vanilla art charts, you can use any kind of box with any width and height you if want. Note that as [map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones), you can also use the `thumbnail raw` key to save the ASCII art without the yaml data color code.
+In the box, you'll put the ASCII art with [yaml data color codes](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Yaml-Data-Color-Codes) if you wish. Note that if you don't want to follow the vanilla art charts, you can use any kind of box with any width and height you if want. Note that as [map zones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones), you can also use the `thumbnail raw` key to save the ASCII art without the yaml data color code. Find a complete guide to items ASCII art [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-ASCII-Art-Items).
 
 ## Weapons
 
@@ -457,7 +457,7 @@ This is the price in gold of the item. Note that this price vary following the [
 ```html
 map: <name of file in imgs directory(str)>
 ```
-The name of the ASCII art file, without the `.txt` at the end, located in the `imgs/` directory. In this file you'll put the ASCII art that represents the map. Check the [Map Items Displaying](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying) wiki page to know what content to put into that file.
+The name of the ASCII art file, without the `.txt` at the end, located in the `imgs/` directory. In this file you'll put the ASCII art that represents the map. Check the [Creating ASCII Art Map](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying) wiki page to know what content to put into that file.
 
 ---
 
