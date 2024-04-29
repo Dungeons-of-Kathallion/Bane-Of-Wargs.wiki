@@ -171,7 +171,7 @@ This final part of the guide will be the most important part, as every class and
 
 ## battle.py
 
-The [`battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) class handles all of the game combat UI. Here are all of its functions (_Note that you should use the [enemy_handling.py](#enemy_handling.py) class to make enemy spawn instead of battle.py):
+The [`battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) class handles all of the game combat UI. Here are all of its functions (_Note that you should use the [enemy_handling.py](#enemy_handling.py) class to make enemy spawn instead of battle.py_):
 
 | Name                    | Arguments                                                                                                                                                                                                                                                                                                                                                                     | Description                                                                                            |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
