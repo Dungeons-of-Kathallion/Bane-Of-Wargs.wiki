@@ -45,7 +45,7 @@ from terminal_handling import cout  # import game engine console functions
 def run():
     cout("Hello !")
     cout("How are you?")
-    choice = terminal_handling.show_menu(['Doing great!', 'Amazing!', 'fine'])  # display a choice menu with a list of choices, and store the choice to a `choice` variable
+    choice = terminal_handling.show_menu(['Doing great!', 'Amazing!', 'Fine'])  # display a choice menu with a list of choices, and store the choice to a `choice` variable
     
     if choice == 'Doing great!' or choice == 'Amazing!':
       cout("Perfect!")
@@ -65,7 +65,7 @@ from terminal_handling import cout  # import game engine console functions
 def run(player):
     cout("Hello !")
     cout("How are you?")
-    choice = terminal_handling.show_menu(['Doing great!', 'Amazing!', 'fine'])  # display a choice menu with a list of choices, and store the choice to a `choice` variable
+    choice = terminal_handling.show_menu(['Doing great!', 'Amazing!', 'Fine'])  # display a choice menu with a list of choices, and store the choice to a `choice` variable
     player["mood"] = choice  # store the choice to a new player attribute
     
     if choice == 'Doing great!' or choice == 'Amazing!':
