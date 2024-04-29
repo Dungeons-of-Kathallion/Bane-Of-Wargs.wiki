@@ -160,10 +160,10 @@ Now, a little bit more about game variables. Game variables are dictionaries, th
 
 This final part of the guide will be the most important part, as every class and their functions will be explained here, so that you know the main ones, and you're able to create custom scripts that interact with the game engine, and that uses useful functions.
 
-* [battle.py](#battle.py)
-* [check_yaml.py](#check_yaml.py)
-* [consumable_handling.py](#consumable_handling.py)
-* [data_handling.py](#data_handling.py)
+* [battle.py](#battlepy)
+* [check_yaml.py](#check_yamlpy)
+* [consumable_handling.py](#consumable_handlingpy)
+* [data_handling.py](#data_handlingpy)
 
 ## battle.py
 
