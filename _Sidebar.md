@@ -43,7 +43,6 @@
 * [Game Days](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Days)
 * [Effects Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Effects-Handling)
 * [Traveling Time Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Traveling-Time-Handling)
-* [Map Items Displaying](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Items-Displaying)
 * [Enemies Difficulty Increasing](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Enemies-Difficulty-Increasing)
 
 ## ADDITIONAL GUIDES
