@@ -164,10 +164,14 @@ This final part of the guide will be the most important part, as every class and
 * [check_yaml.py](#check_yamlpy)
 * [consumable_handling.py](#consumable_handlingpy)
 * [data_handling.py](#data_handlingpy)
+* [dialog_handling.py](#dialog_handlingpy)
+* [dungeon.py](#dungeonpy)
+* [enemy_handling.py](#enemy_handlingpy)
+* [event_handling.py](#event_handlingpy)
 
 ## battle.py
 
-The [`battle`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) class handles all of the game combat UI. Here are all of its functions (_Note that you should use the [enemy_handling.py](#enemy_handling.py) class to make enemy spawn instead of battle.py):
+The [`battle.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) class handles all of the game combat UI. Here are all of its functions (_Note that you should use the [enemy_handling.py](#enemy_handling.py) class to make enemy spawn instead of battle.py):
 
 | Name                    | Arguments                                                                                                                                                                                                                                                                                                                                                                     | Description                                                                                            |
 |-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
@@ -177,7 +181,7 @@ The [`battle`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/mast
 
 ## check_yaml.py
 
-The [`check_yaml`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/check_yaml.py) class won't be a class you'll use for custom scripting, as it contains the functions to run tests on the loaded game data. But if you're interested in contributing, it's good that you check yourself the class and analyze it.
+The [`check_yaml.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/check_yaml.py) class won't be a class you'll use for custom scripting, as it contains the functions to run tests on the loaded game data. But if you're interested in contributing, you might want to check yourself the class and analyze it.
 
 ## colors.py
 
@@ -204,3 +208,37 @@ The [`data_handling.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs
 | fsspec_download()             | `github_file`, `destination_point`, `download_branch`, `download_repo`, `download_org` | Download a file from path `github_file` to destination path `destination_point`, from github account `donload_org`, repo `download_repo`, and branch/tag `download_branch`                                                                                                                |
 | temporary_git_file_download() | `selected_file`, `url`                                                                 | Download a file from path `selected_file` from github url `url`, in a created temporary folder, and return the data of the file in a string                                                                                                                                               |
 | open_file()                   | `file_path`                                                                            | Open file from path `file_path` with default user terminal editor                                                                                                                                                                                                                         |
+
+## dialog_handling.py
+
+The [`dialog_handling.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/dialog_handling.py) class contains function to load dialog and their conversations. The only function you need to know about is the one to trigger a dialog:
+
+| Name           | Arguments                                                                                                                                                                                                                           | Description                                                                                                                             |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| print_dialog() | `current_dialog`, `dialog`, `preferences`, `text_replacements_generic`, `player`, `drinks`, `item`, `enemy`, `npcs`, `start_player`, `lists`, `zone`, `mission`, `mounts`, `start_time`, `map`, `save_file`, `mission_offered`=None | Triggers dialog `current_dialog`. Specify a mission id at `mission_offered` if you want conversation actions like 'accept()' to be ran |
+
+## dungeon.py
+
+The [`dungeon.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/dungeon.py) class handles the dungeon UI. It only contains one function, that starts the dungeon loop:
+
+| Name           | Arguments                                                                                                                                                                                                                                                                                                              | Description                                         |
+|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
+| dungeon_loop() | `player`, `current_dungeon`, `lists`, `enemy`, `start_player`, `item`, `start_time`, `preferences`, `npcs`, `drinks`, `zone`, `mounts`, `dialog`, `mission`, `map_location`, `text_replacements_generic`, `player_damage_coefficient`, `enemies_damage_coefficient`, `previous_player`, `save_file`, `map`, `map_zone` | Start dungeon loop of dungeon id `current_dungeon` |
+
+## enemy_handling.py
+
+The [`enemy_handling.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/enemy_handling.py) class handles enemy spawning actions:
+
+| Name                         | Arguments                                                                                                                                                                                                                                                                                                                    | Description                                                              |
+|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| generate_enemies_from_list() | `lists`, `list_enemies`, `player`                                                                                                                                                                                                                                                                                            | Randomly generate a list of enemies, with enemy pool list `list_enemies` |
+| spawn_enemy()                | `map_location`, `list_enemies`, `enemy`, `item`, `lists`, `start_player`, `map`, `player`, `preferences`, `drinks`, `npcs`, `zone`, `mounts`, `mission`, `dialog`, `player_damage_coefficient`, `text_replacements_generic`, `start_time`, `previous_player`, `save_file`, `enemies_damage_coefficient`, `no_run_away`=False | Summon enemy pool list `list_enemies`                                    |
+
+## event_handling.py
+
+The [`event_handling.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/event_handling.py) class handles events:
+
+| Name                      | Arguments                                                                                                                                                                                                                                                                                                    | Description                                                                                                        |
+|---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| event_triggering_checks() | `event_id`, `event`, `player`, `map`, `zone`                                                                                                                                                                                                                                                                 | Return a boolean value that tells if the event id `event_id` can be triggered at the current player circumstances  |
+| trigger_event()           | `event_id`, `event`, `player`, `mission`, `dialog`, `preferences`, `text_replacements_generic`, `drinks`, `item`, `enemy`, `npcs`, `start_player`, `lists`, `zone`, `mounts`, `start_time`, `map`, `save_file`, `map_location`, `player_damage_coefficient`, `previous_player`, `enemies_damage_coefficient` | Trigger event id `event_id` triggers                                                                               |
