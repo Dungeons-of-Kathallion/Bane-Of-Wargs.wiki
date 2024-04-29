@@ -162,4 +162,4 @@ As you might have noticed, event actions share many common characteristics:
 * run scripts // here you'll enter the list of dictionaries that'll be used to run custom scripts, which are located in the `script/` directory.
   * `script <digit>` // digit can go from 1 to 120.
     * `arguments` // here you'll enter the list of arguments, which are [game re-usable variables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables). Don't put this key if your script doesn't require any arguments.
-    * `script name` // the name of the script file, which's in the `script/` directory.
+    * `script name` // the name of the script file, which's in the `script/` directory. Find a full guide on custom scripting [here](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Custom-Scripting-Guide).
