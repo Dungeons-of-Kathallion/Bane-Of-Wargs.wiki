@@ -53,6 +53,6 @@ This means that:
 - Between 150 and 220 game days, the coefficient is equal to `1.45`
 - Between 220 and 300 game days, the coefficient is equal to `1.5`
 
-Here's a great graph that represents the coefficient:
+Here's a great graph that represents the coefficient (_Note that the player chosen difficulty also affects this stat_):
 
 ![ee](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/96299be4-8453-43c4-b356-10847dae0753)
