@@ -160,6 +160,11 @@ Now, a little bit more about game variables. Game variables are dictionaries, th
 
 This final part of the guide will be the most important part, as every class and their functions will be explained here, so that you know the main ones, and you're able to create custom scripts that interact with the game engine, and that uses useful functions.
 
+* [battle.py](#battle.py)
+* [check_yaml.py](#check_yaml.py)
+* [consumable_handling.py](#consumable_handling.py)
+* [data_handling.py](#data_handling.py)
+
 ## battle.py
 
 The [`battle`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/source/battle.py) class handles all of the game combat UI. Here are all of its functions (_Note that you should use the [enemy_handling.py](#enemy_handling.py) class to make enemy spawn instead of battle.py):
