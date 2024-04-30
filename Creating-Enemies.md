@@ -57,7 +57,7 @@ Full explanation of all attributes:
 * health
   * `min spawning health` // the minimum amount of health this enemy can have when spawning.
   * `max spawning health` // the maximum amount of health this enemy can have when spawning.
-  * `max health level` // similar to player max health.
+  * `max health level` // this is a deprecated attribute, you can leave any integer here.
 * `agility` // the more it's higher, the more the enemy has a chance to dodge the player attack. You often see values around .6/.8 for small enemies, around .4/.1 for big enemies and bosses and around 1/1.2 for fast enemies like Wargs or ghosts-like enemies.
 * `inventory` // the items that this enemy has a chance to drop when it is defeated.
 * `description` // a small description of the enemy that is shown on the player diary.
