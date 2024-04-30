@@ -20,4 +20,9 @@ When creating [utilities items](https://github.com/Dungeons-of-Kathallion/Bane-O
 | `mounts`       | The yaml data of the vanilla/plugin 'mounts.yaml' file     |
 | `start_time`   | The time of when the game has start. Useful if your utility script take time to do stuff and you want to remove that long time from the elapsed time in game      |
 | `generic_text_replacements`  | The dictionary that contains the [text replacements](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Text-Replacements) that can be used anywhere |
-| `preferences` | the preferences data of the player |
+| `preferences` | The preferences data of the player |
+| `map_location` | The current map point digit of the player |
+| `save_file` | The name of the adventurer (name of the save file without its suffix 'save_) |
+| `previous_player` | The last saved player save data (used to rest the save to the older state when the player dies) |
+| `player_damage_coefficient` | The damage coefficient of the player (usually 1 but gets modified by strength effects) |
+| `enemies_damage_coefficient` | The enemies damage coefficient (check [this wiki page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Enemies-Difficulty-Increasing)) |
