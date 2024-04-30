@@ -11,6 +11,8 @@
 ## CONTRIBUTING
 * [GitHub PRs](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/pulls)
 * [Milestones](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/milestones)
+* [Contribution Guidelines](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/CONTRIBUTING.md)
+* [Game Engine's Documentation](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/master/docs/ENGINE_FUNCTIONS.md)
 * [Goals (Game Progress)](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Progression)
 
 ## MODDING GUIDES
