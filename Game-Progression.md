@@ -38,6 +38,9 @@
 - [x] Update enemies lists, so each entry is actually many enemies
 - [x] Revamp plugin system
 - [x] Handle game parsing errors
+- [ ] Allow plugins to only load specific files
+- [ ] Allow plugins to disable some vanilla data
+- [ ] Allow plugins to totally disable vanilla data
 
 ## Smaller long-term goals
 - [x] Update gameplay shots once v0.0.1 goals are all done
