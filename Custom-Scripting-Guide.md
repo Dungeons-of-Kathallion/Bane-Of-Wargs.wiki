@@ -158,20 +158,20 @@ Now, a little bit more about game variables. Game variables are dictionaries, th
 
 Starting from [v0.24-alpha](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/releases/tag/0.24-alpha), 'custom-made' arguments can be specified like this:
 
-```html
+```yaml
 arguments:
 - player  # a regular argument
 - zone
 - custom_one_2: True     # a custom made one
 - custom_one_3: "hello"  # it can really be anything
 - custom_one_4: 8
-- custom_one_5: [1, 7, 8]
-- custom_one_6:
+- custom_one_5: [1, 7, 8]  # it can be a simplified list
+- custom_one_6:            # or a regular list
   - 1
   - 7
   - 8
-- custom_one_7: {"first key": "hi", "second key": "hi again"}
-- custom_one_8:
+- custom_one_7: {"first key": "hi", "second key": "hi again"}  # or a simplified dictionary
+- custom_one_8:                                                # or a regular one
   first key: "hi"
   second key: "hi again"
 ```
