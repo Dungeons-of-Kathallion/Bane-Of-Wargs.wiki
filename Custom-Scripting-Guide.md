@@ -223,7 +223,7 @@ The [`dungeon.py`](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/blob/
 
 | Name           | Arguments                                                                                                                                                                                                                                                                                                              | Description                                         |
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-| dungeon_loop() | `player`, `current_dungeon`, `lists`, `enemy`, `start_player`, `item`, `start_time`, `preferences`, `npcs`, `drinks`, `zone`, `mounts`, `dialog`, `mission`, `map_location`, `text_replacements_generic`, `player_damage_coefficient`, `enemies_damage_coefficient`, `previous_player`, `save_file`, `map` | Start dungeon loop of dungeon id `current_dungeon` |
+| dungeon_loop() | `player`, `current_dungeon`, `lists`, `enemy`, `start_player`, `item`, `start_time`, `preferences`, `npcs`, `drinks`, `zone`, `mounts`, `dialog`, `mission`, `map_location`, `text_replacements_generic`, `player_damage_coefficient`, `enemies_damage_coefficient`, `previous_player`, `save_file`, `map` | Starts dungeon loop of dungeon id `current_dungeon` |
 
 ## enemy_handling.py
 
