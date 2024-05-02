@@ -147,6 +147,7 @@ The Gerud Forges is a series of three dwarf blast furnace, which are probably th
 
 ### Gerud Armorer
 
+The Gerud Armorer is a pretty recent building, has it's been built in the year 1705. The building is a private property of the Dwarf King Humil, has a financed this project and his dwarfs built the actual building. Nevertheless, it's Donald L. Johnson who runs the armory and is in charge of everything in it. There are currently 4 employees at the Gerud Armorer: Kate M. Owens, who's in charge of the bank-related businesses, Howard R. Smith, who's in charge of advertizing and finding possible rich clients like kings, Richard F. Anderson the weaponsmith, and Feyman J. Miller, the blacksmith. The Gerud Armory's armor and weapons choices are very wide, as they sell men weapons, dwarf weapons and some old elf weapons.
 
 ### Gerud And Paradise Harbors
 
