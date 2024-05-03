@@ -156,7 +156,7 @@ Check the [Wiring Dialogs](https://github.com/Dungeons-of-Kathallion/Bane-Of-War
 
 Now, a little bit more about game variables. Game variables are dictionaries, that for the most part contain the game content data, as enemies, npcs, map points, map zones, etc... and other the player save data, the preferences etc... You'll often use these variables when creating variables, and you always have to list them in an `arguments` key, at the same location as the `script name` key (_you don't need an `arguments` key if your script doesn't require any_). [This page](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Game-Re%E2%80%90Usable-Variables) contains the list of every game variable, and its content. What I recommend you to do is to make a string that just prints to the console the content of every game variable, so you have more knowledge on how they are.
 
-Starting from [v0.24-alpha](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/releases/tag/0.24-alpha), 'custom-made' arguments can be specified like this:
+Starting from [v0.24-alpha](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/releases/tag/0.24-alpha-fix), 'custom-made' arguments can be specified like this:
 
 ```yaml
 arguments:
