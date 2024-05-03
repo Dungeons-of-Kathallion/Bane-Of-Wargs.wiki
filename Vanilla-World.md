@@ -151,6 +151,7 @@ The Gerud Armorer is a pretty recent building, has it's been built in the year 1
 
 ### Gerud And Paradise Harbors
 
+The Gerud Harbor and the Paradise Harbor are twinned harbors, that were built the same year, on year 1,235, in order to connect the Los Geruods city and its island: the Paradise Island. The Paradise Harbor – unlike many projects in Los Gerudos – wasn't financed by the dwarf king of the Goro Mounts, but by the city itself. Both harbors were built extremely fast, as they were done in 2 months; which is a great accomplishment for that time of the world. The Paradise Harbor is closed to the open world, has its only connection is the Gerud Harbor, making most of the island desert, fill of jungle and sometimes a lonely house. But the Paradise Island is very famous among sightseers. But the Gerud Harbor has strong links with the whole Kathallion Archipelago (it's connected with every harbor in the archipelago), and some other far islands. The Gerud Harbor is a place of wealth; and since the Los Gerudos Defense Vessels Department has bought the harbor, it keeps growing through the eastern Gerud coast, it is the main source of expansion of the Los Gerudos county, and many businesses start every day in the harbor district, as many immigrants come there to find work, wealth and sun.
 
 ### Kathal Horses
 
