@@ -23,7 +23,7 @@ Palace Enter:
   conversation:
     - label 1:
       - print(As you enter the beautiful palace, there is already someone waiting for you in the enter hall.)
-      - print(He walks towards you and start to talk:“Hey! I hope it wasn't too difficult to get here, because of all the monsters in the Kathallion Plains.”)
+      - print(He walks toward you and start to talk:“Hey! I hope it wasn't too difficult to get here, because of all the monsters in the Kathallion Plains.”)
       - print(He propose you to give you some gold. Do you want to accept it?)
       - ask-confirmation(confirmation_variable)
       - if(confirmation_variable, True):
