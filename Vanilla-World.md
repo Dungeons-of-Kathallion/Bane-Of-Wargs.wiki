@@ -21,7 +21,7 @@ Throughout the Kathallion Archipelago, one main language is spoken by every one:
 
 The dialect spoken in the Stall Island can be compared to the american Pacific Southwest dialect. Even though, a small portion of the island – located between the north frontier of the Goro Mounts and the Stall Seas, in the city of the Dwarf Harbor – tend to have an american General Southern dialect.
 
-Now about the Shire Island: the men who moved there were originally from the Stall Island, and they tended to have the Stall Island's global dialect. But as they moved to the Shire Island, looking forward to working with the elves already present there, they slowly adopted the elves' common english dialect, which can be compared to the General Canadian dialect.
+Now about the Shire Island: the men who moved there were originally from the Stall Island, and they tended to have the Stall Island's global dialect. But as they moved to the Shire Island, looking forward to working with the elves already present there, they slowly adopted the elves' common english dialect, which can be compared to the General Canadian dialect. They also tend to use "of the" instead of "'s" a lot more often.
 
 The Korath Island is subject to more indeterminacy. The island being inhabited by only the Koreth civilization – whose language isn't english – makes so that there isn't really any dialect spoken here, unless if you count the Koreth's english accent and habits as a dialect.
 
