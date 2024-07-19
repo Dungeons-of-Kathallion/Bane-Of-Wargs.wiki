@@ -15,6 +15,22 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 >
 > extract of a game dialog
 
+## Note about dialects
+
+Throughout the Kathallion Archipelago, one main language is spoken by every one: the english language, which is standard in all civilizations. But following on the civilization, species or location, people may talk in a different dialect, and use different nouns, jargon, expressions, phrasal verbs or phrasing. Dialects also include a particular accent, but you won't see that in the texts (simple logic).
+
+The dialect spoken in the Stall Island can be compared to the american Pacific Southwest dialect. Even though, a small portion of the island – located between the north frontier of the Goro Mounts and the Stall Seas, in the city of the Dwarf Harbor – tend to have an american General Southern dialect.
+
+Now about the Shire Island: the men who moved there were originally from the Stall Island, and they tended to have the Stall Island's global dialect. But as they moved to the Shire Island, looking forward to working with the elves already present there, they slowly adopted the elves' common english dialect, which can be compared to the General Canadian dialect.
+
+The Korath Island is subject to more indeterminacy. The island being inhabited by only the Koreth civilization – whose language isn't english – makes so that there isn't really any dialect spoken here, unless if you count the Koreth's english accent and habits as a dialect.
+
+Find interesting documentation about different english dialects:
+* [U.S. Dialects](https://robertspage.com/dialects.html)
+* [CANADA Dialects](https://www.dialectsarchive.com/canada)
+
+Theses dialects should reflect in the game's dialogs. Note that beside dialog (informational text) should be of an american english (at least the spelling). Note that the dwarfs and elves also have their own appropriate language, with the dwarf speak being based on the older ages' elf speak.
+
 # Islands
 
 ## Stall Island
