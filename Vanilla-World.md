@@ -117,7 +117,7 @@ The Koreth Canyons is a rough terrain, which contains many faults and canyons, m
 
 This island, is the most dangerous and risky one of the archipelago. This's the location where dragons breed, before attacking some dwarf mines or elf castle. The Rhun Island is split in 3 regions: the Rhun Lands, the Beleriand Fields and the Eryn Mountain. The Rhun Island is characterized by arid and desert lands, which're often desolated and old. The dragons have made this island pretty much uninhabitable for any species, except themselves, goblins and their cousins like orks of trolls. You're pretty sure to get attacked by a few dragons if you decide to go there. Only the bravest elf heroes would dare going there.
 
-A dwarf king had tried to conquer the northwestern part of the island, he decided to go himself, with a considerable amount of his army, to the island and settle a basic camp there, in order to develop mines and finally access to the huge amount of gold this island has, hidden under to ground.
+A dwarf king had tried to conquer the northwestern part of the island, he decided to go himself, with a considerable amount of his army, to the island and settle a basic camp there, in order to develop mines and finally access to the huge amount of gold this island has, hidden under the ground.
 
 ### Rhun Lands
 
