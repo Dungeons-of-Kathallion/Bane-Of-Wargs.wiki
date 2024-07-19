@@ -26,8 +26,8 @@ Now about the Shire Island: the men who moved there were originally from the Sta
 The Korath Island is subject to more indeterminacy. The island being inhabited by only the Koreth civilization – whose language isn't english – makes so that there isn't really any dialect spoken here, unless if you count the Koreth's english accent and habits as a dialect.
 
 Find interesting documentation about different english dialects:
-* [U.S. Dialects](https://robertspage.com/dialects.html)
-* [CANADA Dialects](https://www.dialectsarchive.com/canada)
+* [U.S.'s Dialects](https://robertspage.com/dialects.html)
+* [Canada's Dialects](https://www.dialectsarchive.com/canada)
 
 Theses dialects should reflect in the game's dialogs. Note that beside dialog (informational text) should be of an american english (at least the spelling). Note that the dwarfs and elves also have their own appropriate language, with the dwarf speak being based on the older ages' elf speak.
 
