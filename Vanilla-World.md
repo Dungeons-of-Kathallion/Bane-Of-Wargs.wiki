@@ -25,11 +25,15 @@ Now about the Shire Island: the men who moved there were originally from the Sta
 
 The Korath Island is subject to more indeterminacy. The island being inhabited by only the Koreth civilization – whose language isn't english – makes so that there isn't really any dialect spoken here, unless if you count the Koreth's english accent and habits as a dialect.
 
+Men of the Rhun Island uses the same dialect as the dwarfs of the island does: a dialect comparable to the british england dialect. They also tend to use "of the" instead of "'s" a lot more often. They also tend to make longer phrases.
+
 Find interesting documentation about different english dialects:
 * [U.S.'s Dialects](https://robertspage.com/dialects.html)
 * [Canada's Dialects](https://www.dialectsarchive.com/canada)
+* [Australia's English](https://en.wikipedia.org/wiki/Variation_in_Australian_English)
+* [U.K.'s Dialects](https://www.studiocambridge.co.uk/a-brief-guide-to-british-accents-and-dialects/)
 
-Theses dialects should reflect in the game's dialogs. Note that beside dialog (informational text) should be of an american english (at least the spelling). Note that the dwarfs and elves also have their own appropriate language, with the dwarf speak being based on the older ages' elf speak.
+Theses dialects should reflect in the game's dialogs. Note that beside dialog (informational text) should be of an american english (at least the spelling). Note that the dwarfs and elves also have their own appropriate language, with the dwarf speak being based on the older ages' elf speak. Finally, note that the orks and any other evil creatures uses a dialect similar to the Australian English. You could also consider the ents' english speak as a dialect, which is widely american english, but they tend to make really long sentences, composed of many different cultivated vocabulary, which can make them hard to understand sometimes.
 
 # Islands
 
