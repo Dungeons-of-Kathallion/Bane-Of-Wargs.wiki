@@ -14,7 +14,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 >
 >And the koreth... live in trees that they cherish... Korath is the name they gave to themselves... Hmm... Extincted beings... Ooh... And the ents, creatures searching for the entwives... they now wander in today's woods; and sometimes turn corrupted... Hmm... And the dragons; greatest creation of the evil, breeding in the arid lands of the Rhun Island.“
 >
-> extract of a game dialog
+> EXTRACT OF A GAME DIALOG
 
 ## Note about dialects
 
