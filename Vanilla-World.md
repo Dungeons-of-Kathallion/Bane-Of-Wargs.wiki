@@ -37,7 +37,7 @@ Theses dialects should reflect in the game's dialogs. Note that beside dialog (i
 
 ## Note about government and administrative related stuff
 
-The archipelago and its islands aren't claimed by any king, queen, emperor, president or any kind of government. Each city and its surroundings (can very depending on the city) have claimed lands, that follow a single government. Throughout the archipelago, every government as a similar system to the 1700s U.S.'s government and administrative kinds, with sheriffs, counties etc... Nevertheless, each city's got a different political system, that can vary from a total democracy, a federal government, a monarchic government etc...
+The archipelago and its islands aren't claimed by any king, queen, emperor, president or any kind of government. Each city and its surroundings (can very depending on the city) have claimed lands, that follow a single government. Throughout the archipelago, every government as a similar system to the 1800s U.S.'s government and administrative kinds, with sheriffs, counties etc... Nevertheless, each city's got a different political system, that can vary from a total democracy, a federal government, a monarchic government etc...
 
 # Islands
 
