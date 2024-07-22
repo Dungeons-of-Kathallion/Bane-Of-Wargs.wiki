@@ -18,7 +18,7 @@ The vanilla plot happens in the archipelago called "Kathallion". This archipelag
 
 ## Note about dialects
 
-Throughout the Kathallion Archipelago, one main language is spoken by every one: the english language, which is standard in all civilizations. But following on the civilization, species or location, people may talk in a different dialect, and use different nouns, jargon, expressions, phrasal verbs or phrasing. Dialects also include a particular accent, but you won't see that in the texts (simple logic).
+Throughout the Kathallion Archipelago, one main language is spoken by every one: the english language, which is standard in all civilizations. But following on the civilization, species or location, people may talk in a different dialect, and use different nouns, jargon, expressions, phrasal verbs and phrasings. Dialects also include a particular accent, but you won't see that in the texts (simple logic).
 
 The dialect spoken in the Stall Island can be compared to the american Pacific Southwest dialect. Even though, a small portion of the island – located between the north frontier of the Goro Mounts and the Stall Seas, in the city of the Dwarf Harbor – tend to have an american General Southern dialect. People from the Los Gerudos bay area use more familiar expressions for every-day talk, such as "a" abbreviations (want to--> wanna, let me-->lemme etc...), that they are from the lowest or highest classes.
 
