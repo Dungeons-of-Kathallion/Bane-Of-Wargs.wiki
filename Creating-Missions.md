@@ -107,7 +107,7 @@ And so on. Missions can become very complex and you'll see on the game vanilla d
     <mission enemy id>:
       enemy category: <enemy category(str)>
       location: <map point digit(int)>
-      dialog: <dialog id(str)> # display this dialog on enemy death
+      dialog: <dialog id(str)> # display this dialog on enemy death # not required
       to <spawn | despawn>: # not required
         player attributes: <custom attributes(list)>
         visited locations: <map points digit(list)>
