@@ -94,7 +94,7 @@ The Shire is a land of men, which've moved here a few decades ago, for the purpo
 
 ### Wasted Lands Of Kirgon
 
-The wasted lands of Kirgon is an abandoned region that was once governed by the elf king Kirgon, that fell into a battle with the evil forces. Since now, orks and other monstrous creatures with no names wander there, keeping people away from it. A mountain, called the Death Mountain sits on its center. This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as in the past. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region. The fort was probably once Kirgon's...
+The wasted lands of Kirgon is an abandoned region that was once governed by the elf king Kirgon, that fell into a battle with the evil forces. Since now, orks and other monstrous creatures with no names wander there, keeping people away from it. A mountain, called the Death Mountain sits on its center. This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as in the past. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region. The fort was probably once Kirgon's... A recent canyon has been found in the southeastern coast a few decades ago.
 
 ---
 
