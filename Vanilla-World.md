@@ -92,9 +92,9 @@ These lands have been discovered by the elves centuries ago, and they still inha
 
 The Shire is a land of men, which've moved here a few decades ago, for the purpose of looking forward to working with the elves that were already present here for a long time. Any respectable blacksmith or forge man have already heard the stories about the great Almana Forge, in the Elf Lands, which's the greatest forge the elves have ever built, and the greatest forge the men have never built. Aside from that, The Shire is a small land of hills, which then leads to a peaceful beach. There's also a pretty nice village near the Shire Beaches. Some legend says that a beast known as the 'Shire Flying Beast', which'd be the last still living green dragon species, would be sleeping for decades under the Shire Hills, waiting for a brave hero to wake him up.
 
-### Death Mountain
+### Wasted Lands Of Kirgon
 
-This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as in the past. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region.
+The wasted lands of Kirgon is an abandoned region that was once governed by the elf king Kirgon, that fell into a battle with the evil forces. Since now, orks and other monstrous creatures with no names wander there, keeping people away from it. A mountain, called the Death Mountain sits on its center. This lonely and pretty big mountain was an old fort of the evil forces, which're still present there, but not as many as in the past. The Death Mountain is known for its black rocks and its huge canyons that surround the mountain. Aside from that, it's a pretty desert region. The fort was probably once Kirgon's...
 
 ---
 
