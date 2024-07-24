@@ -142,6 +142,14 @@ Ayar Town is the place of birth and living of the player. Located in the center 
 
 ---
 
+## Cocorico Village
+
+---
+
+## New Hyru
+
+---
+
 ## Los Gerudos
 
 Los Gerudos is one of the most developed city of the Kathallion Archipelago and its actually well known in the outer archipelago. This city also has a particular and unique story behind it, with many legends, myths and tales that talk about it. Despite that, we don't known much that we're sure about this city; in the late 985's ages of the world, farmers from the Stall Fields had to find new lands, because of the evil forces growing up dangerously, so they first went to the dwarf castle mines in the Goro Mounts Peaks, but as the dwarf king had much to deal with, he wouldn't let the farmers enter. Therefore, they decided to travel to the Gerudo Desert, until they found a place where they could settle down, away from the evil forces, until they got defeated. The farmers trip is said to have lasted about 8 months, walking 125 miles by foot; but, no book or historian have precise data. It's said that the farmers found an habitable region near the western seaside of the Stall Island: the Gerud Valleys.
@@ -185,3 +193,25 @@ One of the greatest and most famous Los Gerudos ranch, who's run by the Kathals 
 ### Los Gerudos Grocery Store
 
 ### Los Gerudos Distillery
+
+---
+
+## Peregrine Town
+
+---
+
+## Boston Outpost
+
+---
+
+## Flori Outpost
+
+---
+
+## Eldin
+
+---
+
+## Oldon Village
+
+# Dungeons
