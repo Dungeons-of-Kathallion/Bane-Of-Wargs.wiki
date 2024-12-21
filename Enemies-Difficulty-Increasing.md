@@ -44,15 +44,21 @@ else:
 
 This means that:
 
-- Between 0 and 25 game days, the coefficient is equal to `.85`
-- Between 25 and 45 game days, the coefficient is equal to `.95`
-- Between 45 and 50 game days, the coefficient is equal to `1`
-- Between 50 and 80 game days, the coefficient is equal to `1.15`
-- Between 80 and 100 game days, the coefficient is equal to `1.25`
-- Between 100 and 150 game days, the coefficient is equal to `1.35`
-- Between 150 and 220 game days, the coefficient is equal to `1.45`
-- Between 220 and 300 game days, the coefficient is equal to `1.5`
+- Between 0 and 5 game days, the coefficient is equal to `.6`
+- Between 5 and 10 game days, the coefficient is equal to `.7`
+- Between 10 and 15 game days, the coefficient is equal to `.95`
+- Between 15 and 25 game days, the coefficient is equal to `1`
+- Between 25 and 45 game days, the coefficient is equal to `1.2`
+- Between 45 and 50 game days, the coefficient is equal to `1.3`
+- Between 50 and 80 game days, the coefficient is equal to `1.4`
+- Between 80 and 100 game days, the coefficient is equal to `1.525`
+- Between 100 and 130 game days, the coefficient is equal to `1.775`
+- Between 130 and 150 game days, the coefficient is equal to `1.975`
+- Between 150 and 180 game days, the coefficient is equal to `1.99`
+- Between 180 and 220 game days, the coefficient is equal to `2`
+- Between 220 and 250 game days, the coefficient is equal to `2.175`
+- Between 250 and beyond, the coefficient is equal to `2.225`
 
-Here's a great graph that represents the coefficient (_Note that the player chosen difficulty also affects this stat_):
+Here's a great graph that represents the coefficient (_Note that the player's chosen difficulty also affects this stat_):
 
-![ee](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/96299be4-8453-43c4-b356-10847dae0753)
+![image](https://github.com/user-attachments/assets/c9ec06c8-79b3-4696-bfc3-202d4573fa02)
