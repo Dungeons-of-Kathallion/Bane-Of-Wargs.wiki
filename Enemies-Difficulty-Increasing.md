@@ -74,4 +74,4 @@ This means that:
 
 Here's a great graph that represents the coefficient (_Note that the player's chosen difficulty also affects this stat_):
 
-![image](https://github.com/user-attachments/assets/514cca39-9cb2-4532-bb27-f862b1cfd36c)
+![image](https://github.com/user-attachments/assets/0bf957fa-4a5f-4dc7-bc7a-31b908bcb368)
