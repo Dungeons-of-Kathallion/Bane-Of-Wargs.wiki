@@ -241,6 +241,22 @@ Their given name, it's the nick that you've decided to give them when you bought
 
 You'll have to train your mount in order to level them up, and upper its stats. Training can be done in stables, using the [(Z) Map Zone Interaction](#z-map-zone-interaction) command, and it's the mount you're currently riding that'll be trained. Every stable has different stable equipment, therefore your mount will be able to be trained only in stables that have the correct stable equipment. Once you start the training process, you have two actions you can do: train your mount to gain exp and make the mount level up, or feed the mount for the same effects, certainly decreased, but instantaneous, while training takes time. Once you've finished training, you can choose to exit and stop the training process. You'll then have to pay the gold you owe to the stable, that's calculated depending on the stable costs (that can change if there's a discount at this time) and the time you've spend training your mount.
 
+Mounts have health stats, as much as you do. Depending on the mount type and its level, his max health may not be the same. A mount's health goes down in three cases: after a fight, after a training session, regularly every time a new day shines. A mount's feeding needs control how much a mount goes down in health each time it loses some: the higher the feeding needs, the higher the loss. When a mount's health goes down to 0, it dies. The game will warn you when its health goes under 50%, 25%, 10% and 5%. Here's how the three loss cases affect a mount's health:
+
+```math
+TRAINING => mounthealth = mounhealth - feedingneeds * 1.015
+```
+
+```math
+FIGHTING => mounthealth = mounthealth - feedingneeds * numberofenemies * 1.75
+```
+
+```math
+REGULAR DAY => mounthealth = mounthealth - feedingneeds * 2.15
+```
+
+For a mount to recover health, it must be deposited at a stable to rest. Each quarter of a day, the mount will recover 15% of its max health in points of health. It means that in approximately 7 quart of a day, or around 2 days, your mount will have its maximum health restored.
+
 # Tasks & Missions
 
 Missions are a key part of the game plot, as they make it progress, and make the player discover possibilities and gives him objectives. Missions are basically one or multiple tasks, regrouped together as a 'mission', that can be offered at a certain location, moment of the game or if the player has completed another mission, and that gives the player one or more tasks to do, as checking out a npc, going at a 'stopover' to collect stuff, kill one or more enemies, offering in exchange when completed, gold, experience, items or other missions for a an even great reward. _Note that sometimes you'll have the possibility to defer a mission, which will make it possible to get offered later if you have the same characteristics as the first time you got it offered._
