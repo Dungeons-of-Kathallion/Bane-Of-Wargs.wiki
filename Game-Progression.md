@@ -75,6 +75,7 @@
 - [x] Extreme specific checks for every data type
 - [x] Add selling map zones discounts
 - [x] Add some kind of grocery store, where you wan buy/sell anything, at a random price
+- [x] Add health to the mounts
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
