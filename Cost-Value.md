@@ -34,7 +34,7 @@ Also note that the more an item as a base value that is high, the more the cost 
 
 ![image](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/assets/87318892/c8792066-c73a-4a93-a345-b88e76065fcb)
 
-In this graph, the cost value is represented by the X value. You can see 3 items: one with a base value of `3.56`, one with a base value of `7.56` and one with a base value of `29.8`. As you can see, the more the base cost is high, the more the cost value affects the output price.
+In this graph, the cost value is represented by the X value. You can see 3 items: one with a base value of `3.56`, one with a base value of `7.56` and one with a base value of `29.8`. As you can see, the more the base cost is high, the more the cost value affect the output price.
 
 ## Where It's Used
 
