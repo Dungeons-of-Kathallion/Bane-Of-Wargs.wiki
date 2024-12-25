@@ -73,7 +73,7 @@ Full explanation of all attributes:
 * `mph` // this is the base speed of this mount. The more it's higher, the mount the player will travel faster. Check the [Traveling Time Handling](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Traveling-Time-Handling) wiki page for more information.
 * feed
   * `food` // the list of items that the player can use to feed this mount.
-  * `feed needs` // usually values between `1` and `5`. `1`-`2` being small mounts and `3`-`5` carnivore mounts. The more its higher, the more the player will have to feed them to gain exp.
+  * `feed needs` // usually values between `1` and `5`. `1`-`2` being small mounts and `3`-`5` carnivore mounts. The higher it is, the more the player will have to feed them to gain exp.
 * stable
   * `required stable` // the name/type of stable that this mount can only be trained on. Checked with the [stable `stables` key](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones#stables).
   * `stable slot usage` // this is a deprecated attribute so just put any values here.
