@@ -53,15 +53,19 @@ damage = round(damage)
 
 The enemy formula is more complicated than the player formula: the enemy damage is equal to a random integer from the enemy minimum damage attribute to the enemy maximum damage, minus the player defend stat times the player's armor protection times a random floating number between .5 and .9; which could be simplified as: `RandInt(enemy_min;enemy_max) * enemies_damage_coefficient - player_defend * (player_protection * RandFloat(.5;.9))`. The `enemies_damage_coefficient` is a variable that's define in the main.py class, which is calculated depending on the player elapsed time game days. It's made so that the more the player's experienced, the more the enemies will deal more damage. You can check the [Gameplay Guide](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#combat) wiki page about combat for more information.
 
-```
-        # x < 25days  => .85
-        # x < 45days  => .95
-        # x < 50days  => 1
-        # x < 80days  => 1.15
-        # x < 100days => 1.25
-        # x < 150days => 1.35
-        # x < 220days => 1.45
-        # x < 300days => 1.5
+# x < 5days  => .6
+# x < 10days  => .7
+# x < 15days  => .95
+# x < 25days  => 1
+# x < 45days => 1.2
+# x < 50days => 1.3
+# x < 80days => 1.4
+# x < 100days => 1.525
+# x < 130days => 1.775
+# x < 150days => 1.975
+# x < 180days => 1.99
+# x < 220days => 2
+# x > 220days => 2.225
 ```
 
 ```math
