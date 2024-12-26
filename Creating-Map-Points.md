@@ -51,7 +51,7 @@ Full explanation of all attributes:
   * `y` // Here you will enter the x coordinates.
     // X and Y coordinates must be specific to only one map point.
   * `map zone` // Here you will put the id of the [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones).
-  * `blocked` // Here you will list all blocked directions at this location of the map.
+  * `blocked` // Here you will list all blocked directions at this location of the map. Note that directions that lead to a [map zone](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Map-Zones) of type sea, lake, canyon etc. are automatically blocked by the game engine for sanity reasons.
   * `items` // Here you will list all items that the player will found on the ground and will be able to pick them up.
   * key
     * `remove key` // Here you will enter either `true` or `false`, depending on if you want the key to be removed from the player inventory after using it.
