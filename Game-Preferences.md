@@ -34,7 +34,7 @@ game data download:
   * `type` // It's whether you opened the game with vanilla of plugin data.
 * `speed up` // If it is set to True, all text with speech text effects will not have speech text effects and the game loading screen will not appear. It has been made for contributors.
 * `theme` // It's which [fade](https://pypi.org/project/fade/) to use for the game title in the main menu. You can find all possibilities here : https://pypi.org/project/fade/
-* `title style` // This parameter is deprecated and should not be modified. If you're wondering what it is for; if the `title style` key as a value of 3 as example, then it will use the `imgs/Title3` for the game title in the main menu.
+* `title style` // If you're wondering what it is for; if the `title style` key as a value of 3 as example, then it will use the `imgs/Title3.txt` for the game title in the main menu.
 * `auto update` // If set to true, the game will always try to update your game config folder. This also makes the game update/download the required python module requirements at every launch of the program.
 * `logging level` // A value that determines the logging level: 1=full; 2=no info; 3=only errors.
 * `game data download` // this defines from which branch/commit/tag, repository and github account the game data will be downloading at the beginning of the program, if `auto update` is set to true.
