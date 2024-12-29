@@ -28,6 +28,8 @@ To start a new game, you'll need to create a new save. In order to do that, you 
   - increased critical hit chance for player (5%)
   - decreased critical hit chance for enemies (5%)
   - enemy spawning range decreased
+  - catching runaway enemies is easier
+  - healing in camps is faster
 - **Normal:**
   - normal chance of running away in fights
   - normal enemies damage
@@ -42,6 +44,8 @@ To start a new game, you'll need to create a new save. In order to do that, you 
   - decreased critical hit chance for player (5%)
   - increased critical hit chance for enemies (5%)
   - enemy spawning range increased
+  - catching runaway enemies is harder
+  - healing in camps is slower
 
 </details>
 
@@ -127,6 +131,10 @@ The 'Y' command lets you checkout all your current mounts statistics and locatio
 ## (X) Effects
 
 The 'X' command lets you check if you have any active effects applied. Effects are got by consuming [consumables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#consumables), that're often potion or elixirs. Each active effect will be displayed with its information: what it does, its type, its duration time...
+
+## (C) Camp
+
+The 'C' command lets you settle a camp, allowing you to safely pass night without encountering any enemy if there are no civilization zones near you. When in the camping UI, you can either rest to pass time, or heal some health. Your difficulty mode affects how fast healing is.
 
 ## (P) Pause
 
