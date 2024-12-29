@@ -37,6 +37,7 @@ And the full syntax:
     min damage: <minimum damage(int)>
     max damage: <maximum damage(int)>
     critical chance: <critical hit chance(float)> # a percentage
+    one shot: <true | false(bool)>
   health:
     min spawning health: <minimum health(int)>
     max spawning health: <maximum health(int)>
@@ -53,7 +54,8 @@ Full explanation of all attributes:
 * damage.
   * `min damage` // the minimum amount of damage that this enemy can deal to the player.
   * `max damage` // the maximum amount of damage that this enemy can deal to the player.
-  * `critical chance` // the percentage of chance the enemy has to deal a critical hit
+  * `critical chance` // the percentage of chance the enemy has to deal a critical hit.
+  * `one shot` // if set to 'true', the enemy will die upon its first attack.
 * health
   * `min spawning health` // the minimum amount of health this enemy can have when spawning.
   * `max spawning health` // the maximum amount of health this enemy can have when spawning.
