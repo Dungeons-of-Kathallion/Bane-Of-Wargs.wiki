@@ -76,6 +76,8 @@
 - [x] Add selling map zones discounts
 - [x] Add some kind of grocery store, where you wan buy/sell anything, at a random price
 - [x] Add health to the mounts
+- [x] Add camping features
+- [ ] Add fishing features
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
