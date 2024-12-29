@@ -33,6 +33,7 @@ And the full syntax:
 ```html
 <enemy id>:
   plural: <plural name(str)>
+  never run away: <true | false(bool)> # not required
   damage:
     min damage: <minimum damage(int)>
     max damage: <maximum damage(int)>
@@ -51,6 +52,7 @@ And the full syntax:
 Full explanation of all attributes:
 
 * `plural` // The plural of the enemy name to show when your encounter multiple of this enemy
+* `never run away` // if set to 'true', this enemy will never try to run away from the player no matter what. If not specified, default value is 'false'.
 * damage.
   * `min damage` // the minimum amount of damage that this enemy can deal to the player.
   * `max damage` // the maximum amount of damage that this enemy can deal to the player.
