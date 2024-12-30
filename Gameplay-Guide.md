@@ -6,6 +6,7 @@
 * [Traveling](#traveling)
 * [Inventory Management](#inventory-management)
 * [Mount Management](#mount-management)
+* [Fishing](#fishing)
 * [Tasks & Missions](#tasks--missions)
 * [Diary](#diary)
 * [Combat](#combat)
