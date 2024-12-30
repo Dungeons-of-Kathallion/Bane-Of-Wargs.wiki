@@ -416,7 +416,7 @@ This is how fast a fish come to be caught. E.x. If this value is set to 1.5, the
 ```html
 preferred types: <fishes(list)>
 ```
-This is the list of type of fishes that are more likely to be caught using this lure. Here you will put id of items you want to be more likely to be caught, whether they're foods, fishes or chestplates!
+This is the list of type of fishes that are more likely to be caught using this lure. Here you will put id of items you want to be more likely to be caught, whether they're foods, fishes or chestplates! Note that it's the map zone you're fishing in that defines the items you can catch when fishing.
 
 ---
 
