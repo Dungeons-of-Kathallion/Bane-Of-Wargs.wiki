@@ -35,6 +35,7 @@ As said sooner, items are classed in categories depending on their use, need or 
   type: <item category(str)>
   description: <a short description of the item(str)>
   gold: <the value in gold of the item(float)>
+  fishing weight: <fishing weight(int)>  # not required
 ```
 
 There are currently 13 different categories of items in the game:
