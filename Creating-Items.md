@@ -7,6 +7,8 @@
   * [Consumables](#consumables)
   * [Utilities](#utilities)
   * [Bags](#bags)
+  * [Fishing Rods](#fishing-rods)
+  * [Lures](#lures)
   * [Food](#food)
   * [Keys](#keys)
   * [Notes](#notes)
@@ -42,6 +44,8 @@ There are currently 13 different categories of items in the game:
 - `Consumables` // items like potions.
 - `Utilities` // items that have special actions like the map.
 - `Bags` // items that increase the player's inventory size.
+- `Fishing Rods` // items that allow the player to go fishing.
+- `Lure` // goes with fishing rods in order to go fishing.
 - `Food` // items that heal some health.
 - `Keys` // items that unlock new places of the map.
 - `Notes` // items that just display text.
@@ -338,6 +342,81 @@ This tells the game it's a bag item.
 inventory slots: <slots(int)>
 ```
 This is how much inventory slots will be added when having this item in the inventory. Note that because of the game engine, the bag itself takes an inventory slot. So if a bag have a key `inventory slots` of a value of 6, it will actually only add 5 inventory slots, so keep that in mind.
+
+---
+
+```html
+gold: <base cost(float)>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <a clear and concise description(str)>
+```
+A clear and concise description of the item. Is displayed on the player's inventory management UI.
+
+
+## Fishing Rods
+
+Fishing rods are utilities item -- though not [utilities](#utilities) type of item -- that allow the player to go fishing at map point close to a sea or lake map zone. Fishing rods define how fast fish are caught, and also how easy it's to catch a fish without losing it. Though, fishing rods must be combined with a lure in the [fishing ui](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#fishing) for in order to work. Here are all the attributes that a bag item can have and should have:
+
+```html
+type: "Fishing Rod"
+```
+This tells the game it's a fishing rod item.
+
+---
+
+```html
+speed coefficient: <coefficient(float)>
+```
+This is how fast a fish come to be caught. E.x. If this value is set to 1.5, then it'll 150% faster than normal. Be aware that this is combined with the lure's speed coefficient.
+
+---
+
+```html
+rod strength: <coefficient(float)>
+```
+This is how much of weight of fish the rod can catch without possibly losing the fish. A lower strength is between .3/.45, a medium one between .5/.7 and a higher is between .75/1.15.
+
+---
+
+```html
+gold: <base cost(float)>
+```
+This is the price in gold of the item. Note that this price vary following the [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value) from where you buy/sell it.
+
+---
+
+```html
+description: <a clear and concise description(str)>
+```
+A clear and concise description of the item. Is displayed on the player's inventory management UI.
+
+## Lures
+
+Lures are items that're combined with a fishing rod in the [fishing ui](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Gameplay-Guide#fishing), so to catch fish. Lures define how fast fish is caught and which type of fishes are more likely to be caught rather than others. Here are all the attributes that a bag item can have and should have:
+
+```html
+type: "Lure"
+```
+This tells the game it's a lure item.
+
+---
+
+```html
+speed coefficient: <coefficient(float)>
+```
+This is how fast a fish come to be caught. E.x. If this value is set to 1.5, then it'll 150% faster than normal. Be aware that this is combined with the fishing rod's speed coefficient.
+
+---
+
+```html
+preferred types: <fishes(list)>
+```
+This is the list of type of fishes that are more likely to be caught using this lure. Here you will put id of items you want to be more likely to be caught, whether they're foods, fishes or chestplates!
 
 ---
 
