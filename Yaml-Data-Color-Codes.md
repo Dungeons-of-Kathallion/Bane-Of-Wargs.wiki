@@ -20,12 +20,12 @@ These special text code all begin with a `$` character, followed by a color name
 | `$BLUE` | \033[0;34m |
 | `$DARK_BLUE` | \033[38;2;0;0;128m |
 | `$LIGHT_BLUE` | \033[38;2;30;144;255m |
-| `$PURPLE` | \033[0;34m |
+| `$PURPLE` | \033[0;35m |
 | `$PINK` | \033[38;2;255;0;127m |
 | `$CYAN` | \033[0;36m |
 | `$WHITE` | \033[38;2;255;255;255m |
 | `$BLACK` | \033[0;30m |
-| `$LIGHT_BLACK` | \033[38;2;46;46;46 |
+| `$LIGHT_BLACK` | \033[38;2;46;46;46m |
 | `$BROWN` | \033[38;2;244;164;96m |
 | `$TAN` | \033[38;2;210;180;140m |
 | `$DARK_BROWN` | \033[38;2;139;69;19m |
