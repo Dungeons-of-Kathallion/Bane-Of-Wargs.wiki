@@ -53,6 +53,9 @@ This is the player resistance stat. There is no need to change that value becaus
 #### Attributes
 These are custom attributes that are given to the player by dialogs and other events, to unlock new ones. You'll have to look in the vanilla/plugin data to know which attributes to add to get stuff unlocked.
 
+### Caught fishes
+A directory that contains information for the player's fishing diary.
+
 #### Cheat
 Every time you die, you can enter a cheat code. If you enter the right one, you will revive but, this `cheat` attribute will be raiser by one. If it is every at 3, the save will be destroyed (deleted). So make sure to have it low if you're used to cheating.
 
