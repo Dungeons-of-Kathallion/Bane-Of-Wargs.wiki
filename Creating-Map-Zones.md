@@ -9,7 +9,7 @@ _Note that it's recommended to check the [Map Zones Representatives Characters](
 The only zone types who change of yaml keys, are the interactive ones such as villages, hostels, forges, blacksmiths, churches and finally castles. Every other zone types (that you'll find at the [Map Zones Representatives Characters](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Map-Zones-Representatives-Characters) wiki page) defines the same. Here's a little index where you'll easily access to every zone type definition:
 
 - [Generic Zones](#generic-zones)
-- [Seas & Lakes](#seas-&-lakes)
+- [Seas & Lakes](#seas--lakes)
 - [Villages](#villages)
 - [Hostels](#hostels)
 - [Forges](#forges)
