@@ -78,6 +78,7 @@
 - [x] Add health to the mounts
 - [x] Add camping features
 - [ ] Add fishing features
+- [ ] In the diary, make so that overseas map zones don't display their actual distance but just that they're overseas
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
