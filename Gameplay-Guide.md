@@ -101,6 +101,8 @@ Sometimes, a message will appear telling you there is/are item(s) on the ground.
 
 The diary is an useful interactive menu where you can checkout the full information of every places, monsters or people you've encountered during your journey. You can also checkout your currently active [missions](#tasks-&-missions). When checking visited places, it will print the little ascii art, the name and the description of the place; if this place is an interactive one (an hostel, a stable etc...), it will print its location (x and y coordinates) and all its sales and buys. When checking for an encountered monster, it will print out its name ad plural name, its average damage and health, its agility, its possible item drops and the monster's description. It will also print out the enemy's ascii art. Finally, when checking out an NPC, it will print its ascii art, its name, its [cost value](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Cost-Value), its sales and buys, and its description.
 
+Through the diary menu, you can also view your [fishing](#fishing) stats: the different fishes you caught, how many you caught, how much they're worth in gold etc...
+
 When checking for active [missions](#tasks-&-missions), it'll print out the mission's name, description, destination and stopovers.
 
 ## (I) Inventory
@@ -132,6 +134,10 @@ The 'Y' command lets you checkout all your current mounts statistics and locatio
 ## (X) Effects
 
 The 'X' command lets you check if you have any active effects applied. Effects are got by consuming [consumables](https://github.com/Dungeons-of-Kathallion/Bane-Of-Wargs/wiki/Creating-Items#consumables), that're often potion or elixirs. Each active effect will be displayed with its information: what it does, its type, its duration time...
+
+## (F) Fish
+
+The 'F' command lets you enter the fishing UI and start fishing, well, fish! You must on a map point that's next to a sea or lake map point for in order to fish. Check [fishing](#fishing) to learn more about that mechanic.
 
 ## (C) Camp
 
@@ -265,6 +271,12 @@ REGULAR DAY => mounthealth = mounthealth - feedingneeds * 2.15
 ```
 
 For a mount to recover health, it must be deposited at a stable to rest. Each quarter of a day, the mount will recover 15% of its max health in points of health. It means that in approximately 7 quart of a day, or around 2 days, your mount will have its maximum health restored.
+
+# Fishing
+
+Fishing is a great entertainment if you're looking to chill, make some money and experience points. Fishing requires you at least on fishing rod item and one lure item. Fishing rods and lure can be bought at pretty much any town or village, and their hostel, grocery store or even stables sometimes. Fishing also requires you to be on a map point next to a sea or lake map point. To start fishing. run the ['F' command](#f-fishing). Each different fishing rod and lure has a different speed coefficient, determining how fast a fish gets on, how much of an heavy fish you can handle, and which are the fish you're more likely to attract or not. Once a fish gets on, the menu is pretty similar to the [combat UI](#combat), where you can either pull to remove energy from the fish but spending stamina, or defend to gain stamina back, while the fish may also gain stamina back.
+
+Fishing allows you to farm for food, but also money as fish can be pretty valuable, and also as well gain experience points to then exchange them with max health points at churches map zones. You can view your many fishing stats in you [diary](#diary).
 
 # Tasks & Missions
 
