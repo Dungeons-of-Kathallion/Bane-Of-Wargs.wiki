@@ -80,7 +80,7 @@
 - [ ] Add fishing features
 - [ ] In the diary, make so that overseas map zones don't display their actual distance but just that they're overseas
 - [ ] Add an "orders" tab to the diary, with new stats (yay!), and also allow the player to check their orders from anywhere
-- [ ] Display travel time on harbor tickets
+- [x] Display travel time on harbor tickets
 
 ## Denied Features
 - [x] ~Make so that items can take more than 1 inventory slot~
